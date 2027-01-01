@@ -49,10 +49,14 @@ Run `python3 scripts/build_agents.py` from the repository root to regenerate the
 | --- | --- |
 | `reviewed_category` | Best supported category or `unknown`. Count only a known category different from the original as a correction. |
 | `rebrand_of` | Another census repository confirmed to be the same product under a different name, otherwise `unknown`. |
-| `readme_commit` | Full Git commit ID for the reviewed root README.md and license snapshot. |
+| `readme_commit` | Full Git commit ID for the README and license snapshot. Git IDs can contain 40 or 64 lowercase hexadecimal characters. |
 | `activity_commit`, `committed_at` | Commit ID and UTC timestamp used for the activity check. |
 | `activity_branch` | Optional branch name when using a different commit from the default branch tip. |
-| `install_source` | Optional path to installation documentation at the same revision when the command comes from outside the root README. |
+| `readme_path` | Optional repository-relative README path. Defaults to `README.md`. |
+| `license_path` | Optional repository-relative path to license text read at the snapshot. |
+| `install_source` | Optional path to installation documentation at the same revision when the command comes from outside the reviewed README. |
+| `install_lines` | Optional ordered list of one-based source line numbers for the installation excerpt. Markdown wrappers, comments and blank lines may be omitted. |
+| `evidence_lines` | Optional object mapping a channel, access label or `headless` to a one-based README line containing supporting evidence. Coverage is partial. |
 | `evidence_notes` | Optional context about licensing, earlier names or setup prerequisites. |
 
-For source inspection, open `https://github.com/{repo}/blob/{readme_commit}/README.md` or substitute the documented installation path. For activity, open `https://github.com/{repo}/commit/{activity_commit}`. Review dates and decisions describe the recorded snapshot.
+For source inspection, open `https://github.com/{repo}/blob/{readme_commit}/README.md` or substitute the recorded README, license or installation path. Append `#L{number}` to inspect a cited line. For activity, open `https://github.com/{repo}/commit/{activity_commit}`. Review dates and decisions describe the recorded snapshot.

@@ -4,7 +4,9 @@ A [Remark Labs](https://github.com/Remark-Labs) directory of open-source persona
 
 **Initial status — 860 candidates, judged from descriptions, not yet verified, complete to roughly 10+ stars on GitHub.**
 
-**Pilot update —** [50 README reviews](docs/PILOT.md) are complete. Of those, 39 qualify, 9 fail the rules and 2 remain unresolved. The other 810 await review. No installation commands were run.
+**Review update, 2027-01-01 UTC** — [858 READMEs reviewed](docs/CENSUS.md). Of those, 656 qualify, 173 fail and 29 remain unresolved. [Two candidates lack a README](docs/blocked.md). No installation commands were run.
+
+For a list of qualifying agents, filter the website data on `verified === true && qualifies === "yes"`. Setup excerpts are untrusted upstream text. Read the linked project documentation before using them.
 
 The [candidate list](data/agents.csv) preserves the original judgments. A listing alone does not establish that an agent qualifies or that its installation instructions are safe.
 

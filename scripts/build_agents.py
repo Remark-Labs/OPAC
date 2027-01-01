@@ -41,7 +41,7 @@ def validate(repo, review):
     require(review["headless"] in {"yes", "no", "unknown"}, "headless")
     require(review["reviewed_category"] in CATEGORIES | {"unknown"}, "reviewed_category")
     for key in ("readme_commit", "activity_commit"):
-        require(re.fullmatch("[0-9a-f]{40}", review[key]), key)
+        require(re.fullmatch(r"(?:[0-9a-f]{40}|[0-9a-f]{64})", review[key]), key)
     checked = date.fromisoformat(review["verified_at"])
     committed = datetime.fromisoformat(review["committed_at"].replace("Z", "+00:00")).date()
     require(committed <= checked, "committed_at")
