@@ -1,0 +1,145 @@
+import type { ReactNode } from "react";
+import {
+  ArrowUpRight,
+  BadgeCheck,
+  Box,
+  Brain,
+  Cpu,
+  MessageSquare,
+  Monitor,
+  MousePointer2,
+  Smartphone,
+  SquareTerminal,
+  FlaskConical,
+} from "lucide-react";
+export const root = "https://github.com/Remark-Labs/OPAC";
+export const levels = ["Listed", "Verified", "Tested"] as const;
+export type Level = (typeof levels)[number];
+export const categories = {
+  desktop: ["Desktop", Monitor],
+  "own-computer": ["Own computer", Box],
+  "computer-use": ["Computer use", MousePointer2],
+  messaging: ["Messaging", MessageSquare],
+  harness: ["Harness", SquareTerminal],
+  phone: ["Phone", Smartphone],
+  "second-brain": ["Second brain", Brain],
+} as const;
+export type Category = keyof typeof categories;
+export interface Agent {
+  name: string;
+  repo: string;
+  category: Category;
+  stars: number;
+  description: string;
+  language: string;
+  license: string;
+  last_push: string;
+  level: Level;
+  activity: string;
+  benchmarks: string[];
+  excluded: boolean;
+  reason: string;
+}
+export type Data = { agents: Agent[]; source: string };
+export const number = (n: number) => n.toLocaleString("en-US");
+export const date = (iso: string) =>
+  new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+export const url = (a: Agent) => "/agents/" + a.repo + "/";
+export function CategoryLabel({ value }: { value: Category }) {
+  const [label, Icon] = categories[value] ?? [value, Cpu];
+  return (
+    <span className="inline-flex items-center gap-2">
+      <Icon size={16} className="text-secondary" />
+      {label}
+    </span>
+  );
+}
+export function LevelIcon({ level }: { level: Level }) {
+  return level === "Listed" ? (
+    <span className="size-1.5 rounded-full bg-current mx-1" />
+  ) : level === "Verified" ? (
+    <BadgeCheck size={15} />
+  ) : (
+    <FlaskConical size={15} />
+  );
+}
+export function Badge({ level }: { level: Level }) {
+  return (
+    <span className={"badge " + level}>
+      <LevelIcon level={level} />
+      {level}
+    </span>
+  );
+}
+export function Layout({
+  children,
+  source,
+  active,
+}: {
+  children: ReactNode;
+  source: string;
+  active: string;
+}) {
+  const links = [["/", "Directory"]];
+  return (
+    <>
+      <a href="#main" className="skip">
+        Skip to content
+      </a>
+      <header className="border-b">
+        <div className="wrap mast">
+          <a
+            href="/"
+            className="flex items-center gap-2 text-[22px] tracking-[-.045em] font-bold"
+          >
+            <img width="30" height="30" src="/mark.svg" alt="" />
+            OPAC
+          </a>
+          <nav aria-label="Main">
+            {links.map(([href, label]) => (
+              <a
+                key={href}
+                href={href}
+                aria-current={active === label ? "page" : undefined}
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+          <a
+            className="ml-auto inline-flex items-center gap-2 font-medium"
+            href={root}
+          >
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 16 16"
+              fill="currentColor"
+            >
+              <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.94-2.7-.94-.36-.93-.89-1.17-.89-1.17-.73-.49.05-.48.05-.48.8.06 1.22.83 1.22.83.71 1.23 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.74-3.66 3.94.29.25.54.73.54 1.48v2.18c0 .21.15.46.55.38A8 8 0 0 0 8 0Z" />
+            </svg>
+            GitHub <ArrowUpRight size={14} />
+          </a>
+        </div>
+      </header>
+      <main id="main" className="wrap">
+        {children}
+      </main>
+      <footer className="wrap flex flex-wrap justify-between gap-4 py-7 mt-12 border-t text-secondary text-[13px]">
+        <span>OPAC · A Remark Labs project</span>
+        <a
+          className="inline-flex gap-1 items-center"
+          href={root + "/blob/main/" + source}
+        >
+          View source data <ArrowUpRight size={14} />
+        </a>
+      </footer>
+    </>
+  );
+}
