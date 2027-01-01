@@ -2,6 +2,23 @@
 @source "./";
 @theme {
   --font-sans: "Inter Variable", sans-serif;
+  --color-canvas: #101114;
+  --color-ink: #f1f2f5;
+  --color-secondary: #a6abb7;
+  --color-primary: #90b5ff;
+  --color-muted: #191b20;
+  --color-line: #2b2e36;
+  --color-control: #414650;
+  --color-tint: #182844;
+  --color-pale: #314d7c;
+}
+:root {
+  color-scheme: dark;
+  background: var(--color-canvas);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-canvas: #ffffff;
   --color-ink: #181a1f;
   --color-secondary: #5b626e;
   --color-primary: #245cdb;
@@ -16,7 +33,7 @@
     border-color: var(--color-line);
   }
   body {
-    @apply text-ink bg-white text-sm antialiased;
+    @apply text-ink bg-canvas text-sm antialiased;
     font-variant-numeric: tabular-nums;
   }
   button,
@@ -54,7 +71,7 @@
   position: absolute;
   top: -80px;
   left: 16px;
-  background: white;
+  background: var(--color-canvas);
   padding: 12px;
   z-index: 1;
 }
@@ -575,5 +592,43 @@ h2 svg {
   }
   .search input::placeholder {
     font-size: 13px;
+  }
+}
+
+.appearance {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+}
+.appearance label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--color-secondary);
+}
+.appearance label:hover {
+  color: var(--color-ink);
+}
+.appearance label:has(:checked) {
+  background: var(--color-tint);
+  color: var(--color-primary);
+}
+.appearance label:has(:focus-visible) {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+@media (max-width: 880px) and (min-width: 761px) {
+  .mast {
+    gap: 20px;
+  }
+  nav {
+    gap: 16px;
   }
 }
