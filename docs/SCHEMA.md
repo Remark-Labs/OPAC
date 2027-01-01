@@ -43,6 +43,10 @@ For confirmed listings, filter on `verified === true && qualifies === "yes"`. Ke
 
 Run `python3 scripts/build_agents.py` from the repository root to regenerate the snapshot offline. Run `python3 scripts/build_agents.py --check` to validate the reviews and check that the committed snapshot matches. The builder reads data only and never runs recorded commands.
 
+Run `python3 -m unittest discover -s scripts` to test the contract offline. Run both checks before submitting a change. Validation checks evidence references for consistency and format. Source accuracy still requires inspecting upstream text at the recorded revision.
+
+Keep the CSV header in the order shown above. Update the builder, contract and tests together before adding review fields. The builder rejects duplicate keys, unexpected fields and unknown repository references to prevent silent data loss.
+
 [reviews.json](../data/reviews.json) is a separate object keyed by CSV `repo`. Add a record only after reviewing the README. Its presence sets `verified` to true. The other nine review fields above are copied into the website snapshot. These additional audit fields stay in the review file.
 
 | Key | Meaning |
@@ -50,8 +54,8 @@ Run `python3 scripts/build_agents.py` from the repository root to regenerate the
 | `reviewed_category` | Best supported category or `unknown`. Count only a known category different from the original as a correction. |
 | `rebrand_of` | Another census repository confirmed to be the same product under a different name, otherwise `unknown`. |
 | `readme_commit` | Full Git commit ID for the README and license snapshot. Git IDs can contain 40 or 64 lowercase hexadecimal characters. |
-| `activity_commit`, `committed_at` | Commit ID and UTC timestamp used for the activity check. |
-| `activity_branch` | Optional branch name when using a different commit from the default branch tip. |
+| `activity_commit`, `committed_at` | Full commit ID and UTC timestamp in `YYYY-MM-DDTHH:MM:SSZ` format for the activity check. |
+| `activity_branch` | Branch name required when the activity commit differs from the source revision. |
 | `readme_path` | Optional repository-relative README path. Defaults to `README.md`. |
 | `license_path` | Optional repository-relative path to license text read at the snapshot. |
 | `install_source` | Optional path to installation documentation at the same revision when the command comes from outside the reviewed README. |

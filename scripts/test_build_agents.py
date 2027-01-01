@@ -1,0 +1,152 @@
+"""Regression tests for the offline website data contract."""
+
+import csv
+import io
+import json
+import tempfile
+import unittest
+from contextlib import redirect_stdout
+from pathlib import Path
+from unittest.mock import patch
+
+import build_agents as builder
+
+
+REPO = "sample/one"
+REVIEW = {
+    **builder.DEFAULTS,
+    "qualifies": "yes",
+    "qualifies_reason": "A personal assistant with an interactive terminal.",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "verified_at": "2027-01-01",
+    "readme_commit": "a" * 40,
+    "activity_commit": "a" * 40,
+    "committed_at": "2026-10-03T00:00:00Z",
+}
+
+
+class ReviewTests(unittest.TestCase):
+    def test_activity_cutoff_is_inclusive_and_fixed_at_review(self):
+        builder.validate(REPO, REVIEW)
+        stale = {**REVIEW, "committed_at": "2026-10-02T23:59:59Z"}
+        with self.assertRaisesRegex(ValueError, "90-day activity"):
+            builder.validate(REPO, stale)
+        builder.validate(REPO, {**stale, "qualifies": "no"})
+
+    def test_commit_identity_and_alternate_branch(self):
+        for size in (40, 64):
+            oid = "a" * size
+            builder.validate(REPO, {**REVIEW, "readme_commit": oid, "activity_commit": oid})
+        alt = {**REVIEW, "activity_commit": "b" * 40}
+        with self.assertRaisesRegex(ValueError, "activity_branch"):
+            builder.validate(REPO, alt)
+        builder.validate(REPO, {**alt, "activity_branch": "dependabot/example"})
+
+    def test_rejects_unusable_metadata(self):
+        for field, value in [
+            ("readme_commit", "a" * 41), ("verified_at", "20270101"),
+            ("committed_at", "2027-01-02T00:00:00Z"), ("committed_at", "2026-10-10"),
+            ("qualifies", True), ("qualifies_reason", "  "), ("verified", True),
+            ("headless", "unsure"), ("reviewed_category", "chat"),
+            ("channels", ["CLI", "unknown"]), ("access_requested", []),
+            ("channels", ["Web", "Web"]), ("parent_project", REPO.upper()),
+            ("readme_path", "../README.md"), ("license_path", "/LICENSE"),
+            ("install_source", "https://example.org/setup"), ("rebrand_of", None),
+        ]:
+            with self.subTest(field=field, value=value), self.assertRaises(ValueError):
+                builder.validate(REPO, {**REVIEW, field: value})
+
+    def test_evidence_labels_and_lines(self):
+        review = {**REVIEW, "install_command": "example", "channels": ["Web"],
+                  "install_lines": [2, 4], "evidence_lines": {"Web": 7}}
+        builder.validate(REPO, review)
+        for change in [
+            {"install_lines": [2, 1]}, {"install_lines": [False]},
+            {"install_lines": [1, 1]}, {"install_command": "unknown"},
+            {"evidence_lines": {"CLI": 7}}, {"evidence_lines": {"Web": 0}},
+            {"evidence_lines": {"headless": 5}}, {"evidence_lines": {"unknown": 1}},
+        ]:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                builder.validate(REPO, {**review, **change})
+
+
+class BuildTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent)
+        self.addCleanup(tmp.cleanup)
+        self.data = Path(tmp.name)
+        self.reviews = self.data / "reviews.json"
+        self.reviews.write_text("{}", encoding="utf-8")
+        self.write_rows(REPO, "sample/two")
+
+    def write_rows(self, *repos):
+        with (self.data / "agents.csv").open("w", encoding="utf-8", newline="") as dest:
+            writer = csv.DictWriter(dest, fieldnames=builder.CSV_FIELDS)
+            writer.writeheader()
+            for repo in repos:
+                writer.writerow(dict(repo=repo, category="desktop", stars="42",
+                                     description="Quoted, multi-line\ntext — 同名"))
+
+    def build(self):
+        with redirect_stdout(io.StringIO()):
+            return builder.build(self.data)
+
+    def test_snapshot_keeps_originals_and_commands_as_text(self):
+        command = 'echo "$(example)"\nexample --flag'
+        review = {**REVIEW, "install_command": command, "rebrand_of": "sample/two"}
+        self.reviews.write_text(json.dumps({REPO: review}), encoding="utf-8")
+        with patch("os.system", side_effect=AssertionError), patch(
+                "subprocess.Popen", side_effect=AssertionError):
+            reviewed, pending = self.build()
+        self.assertEqual(reviewed["repo"], REPO)
+        self.assertEqual(reviewed["stars"], 42)
+        self.assertEqual(reviewed["description"], "Quoted, multi-line\ntext — 同名")
+        self.assertEqual(reviewed["category"], "desktop")
+        self.assertEqual(reviewed["install_command"], command)
+        public = {"name", "repo", "category", "stars", "last_push", "license", "language",
+                  "live_90d", "benchmarks", "description", "review", "verified", "qualifies",
+                  "qualifies_reason", "verified_at", "headless", "parent_project", "channels",
+                  "access_requested", "install_command", "uninstall_command"}
+        self.assertEqual(set(reviewed), public)
+        self.assertEqual(set(pending), public)
+        self.assertIs(reviewed["verified"], True)
+        self.assertIs(pending["verified"], False)
+        for key, value in builder.DEFAULTS.items():
+            self.assertEqual(pending[key], value)
+
+    def test_rejects_duplicate_or_unmatched_records(self):
+        for text in ['{"sample/one": null}', '{"sample/one": {}, "sample/one": {}}',
+                     '{"other/repo": {}}', '[]']:
+            self.reviews.write_text(text, encoding="utf-8")
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                self.build()
+        self.reviews.write_text("{}", encoding="utf-8")
+        self.write_rows(REPO, REPO.upper())
+        with self.assertRaisesRegex(ValueError, "Duplicate CSV"):
+            self.build()
+
+    def test_invalid_repository_key(self):
+        self.write_rows("missing-owner")
+        with self.assertRaisesRegex(ValueError, "Invalid CSV repository"):
+            self.build()
+
+    def test_rebrands_must_name_a_different_candidate(self):
+        for target in (REPO, "missing/repo"):
+            self.reviews.write_text(json.dumps({REPO: {**REVIEW, "rebrand_of": target}}),
+                                    encoding="utf-8")
+            with self.subTest(target=target), self.assertRaisesRegex(ValueError, "rebrand_of"):
+                self.build()
+
+    def test_malformed_csv_cannot_change_the_contract(self):
+        source = self.data / "agents.csv"
+        original = source.read_text(encoding="utf-8")
+        for text in (original.replace("name,repo", "name,name"), original + "short,row\n",
+                     original + "," * len(builder.CSV_FIELDS) + "\n"):
+            source.write_text(text, encoding="utf-8")
+            with self.assertRaises(ValueError):
+                self.build()
+
+
+if __name__ == "__main__":
+    unittest.main()
