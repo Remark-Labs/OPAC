@@ -11,6 +11,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [5pyj29s7cm-tech/lumicore](https://github.com/5pyj29s7cm-tech/LumiCore/blob/c4e0a9c359ed00df52552d27808803c10afe98fa/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [5unnykum4r/grip-ai](https://github.com/5unnykum4r/grip-ai/blob/3bcc61929e9e3d609b5c048ab8023bab87ac80f3/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [7757/fan-browser-agent](https://github.com/7757/Fan-Browser-Agent/blob/08dbbdbf920479759da656c54945148c523f1583/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [777genius/agent-teams-ai](https://github.com/777genius/agent-teams-ai/blob/32639c0b999b2d73afed892af02675e6f3de66b1/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [777genius/os-ai-computer-use](https://github.com/777genius/os-ai-computer-use/blob/b4ed6f2baa639eb51e580d22d3f8a25a9bfc21f4/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [8treenet/goraven](https://github.com/8treenet/goraven/blob/e9f6fa9caffa5328d3793cd0fdd893adb58893af/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [aandbcct/dotclaw](https://github.com/aandbcct/dotClaw/blob/40e6d4401899914c5bcca35eb90a75ba08cddebe/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -19,11 +20,13 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [abenalisrandolph/riverse-ai-agent](https://github.com/abenalisrandolph/riverse-ai-agent/blob/27ff988d84b6b02d393efa0b3849adf97be67bb5/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [abhishek764/opensky](https://github.com/Abhishek764/opensky/blob/75002a00b4d245dcd97bd37e02e21ddf28975c2f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [abhishekbarali/speakoflow](https://github.com/AbhishekBarali/SpeakoFlow/blob/0d8c8cb8e21b53e22f77ade12a9f32509f1f8910/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [abshamidrees/second-tongue](https://github.com/abshamidrees/second-tongue/blob/d36f22636a3485c4158943499dc69cc52b9aa754/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [abuzar-ansarii/jarvis](https://github.com/AbuZar-Ansarii/Jarvis/blob/c1f5fb51e1752db9e0465c05afcf2690986f742b/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [abuzar-ansarii/ultron](https://github.com/AbuZar-Ansarii/Ultron/blob/1f16aa19e15e160fd434132c965aded489029a9d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive/blob/01903331d21f0cc3815e046718e47863a84d8f06/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [achetronic/magec](https://github.com/achetronic/magec/blob/5e790ac31bdc136543db1c86fc73c7c9958369fd/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [adelphidata/borg](https://github.com/adelphidata/borg/blob/6a7374a9fb326d670cd0d640b538f8f1c59ec4d0/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [aden-hive/hive](https://github.com/aden-hive/hive/blob/7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [afk-surf/comma](https://github.com/AFK-surf/Comma/blob/0026ec1fcde4c350a438618c060c95ee2ff54a3e/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero/blob/bba5a51b2577faca38e34af8a6a3dfc70bfad720/README.md) | yes | — | No reviewed input binding |
 | [agentark-ai/agentark](https://github.com/agentark-ai/AgentArk/blob/4d2e9f5a58464f532ba0cc5f2924f284d8ffd5b5/README.md#L241) | yes | — | No reviewed input binding |
