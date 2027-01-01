@@ -552,3 +552,13 @@ Checked 26 unresolved census IDs from **ace-052/jarvis** through **yyhdbl/agentc
 [Component and interface evidence](../decisions.md) resolved three reviews. WrenAI qualifies and adds one [screen-free entry without a reviewed input binding](../../bench/coverage.md). Ace-052’s Jarvis and llamananodemo fail. Totals are 1,250 candidates, 759 qualifying, 468 failing, 20 reviewed unsure and three unverified. No installation, model call or benchmark trial.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the five deferred IDs starting at **dot-factory/dotfactory** on changed evidence. Recheck the 23 unresolved census entries starting at **actionbook/actionbook** as evidence changes. Keep discovery paused until the queue is empty, then resume inclusively at 2027-01-01T04:07:57Z.
+
+## 2027-01-01 12:04 UTC · Required desktop components and service access
+
+Resumed at **dot-factory/dotfactory** and checked all five queued IDs through **vine-77/jarvis**. Dotfactory still returned 404. The other four repositories each have one unchanged branch and the three available READMEs matched byte for byte. The Android archive remained unopened. No new interface evidence. All five discovery URLs and [retry conditions](../blocked.md) are intact.
+
+Checked all 23 unresolved IDs from **actionbook/actionbook** through **yyhdbl/agentcrew**. All 745 branch tips, default revisions and license identifications matched the prior snapshot. All 20 recorded activity commits and timestamps matched branch tips. Three repositories still lack READMEs. Rechecked pinned text for 11 reviews and traced DoroPet’s required runtime through the Python binding and the vendor’s [proprietary license](https://github.com/Live2D/CubismNativeSamples/blob/ddb345b8caad8687cdcc429b9c771fc787ba28a1/Core/LICENSE.md#L1-L5).
+
+DoroPet moves from unsure to no. Removed its mismatched setup excerpt and recorded the Windows screen requirement. Added [evidence](../decisions.md) for Actionbook, Eliza, Godmode, AelionBot, AgentPilot, Dabot, EveClaw, Sugabots, LlamaAgents and AgentCrew. All ten remain unsure. The three new screen-free findings are outside qualifying coverage. Totals are 1,250 candidates, 759 qualifying, 469 failing, 19 reviewed unsure and three unverified. No installations, model calls or benchmark trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the five deferred IDs from **dot-factory/dotfactory** on changed evidence. Recheck the 22 unresolved census entries from **actionbook/actionbook** as evidence changes. Start discovery only when the queue is empty, resuming inclusively at 2027-01-01T04:07:57Z.
