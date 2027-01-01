@@ -584,3 +584,13 @@ Checked all 21 unresolved census IDs from **actionbook/actionbook** through **yy
 [Four reviews gained evidence](../decisions.md). Headless changed from unknown to yes for Dabai and E2B Cookbook and to no for Halo. KAIRO gained two access disclosures. All remain unsure. Totals remain 1,251 candidates, 1,248 reviews, 759 qualifying, 471 failing, 18 reviewed unsure and three unverified. No installations, model calls or benchmark trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the four deferred IDs from **dot-factory/dotfactory** and the 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-01 13:33 UTC · Task servers and desktop dependencies
+
+Checked all four deferred discoveries from **dot-factory/dotfactory** through **vine-77/jarvis**. Dotfactory returned 404 and the owner listed no public repositories. The three other repositories each have one unchanged branch and no tags or releases. Capy Brisa’s profile and the empty JARVIS README matched the prior snapshot. SG AI Android still contains only an unopened ZIP. All four discovery URLs and [retry conditions](../blocked.md) are intact.
+
+Checked all 21 unresolved census IDs from **actionbook/actionbook** through **yyhdbl/agentcrew**. Inspected 748 branch tips and matched all 18 recorded activity commits and timestamps. Three trees still lack READMEs. All 18 READMEs were byte-identical to the previous pass. Halo’s default branch advanced to [the January 1 commit](https://github.com/openkursar/hello-halo/commit/4de1998b769c35af58ed03ee7c8e46efe09026f1). Its additional branch and the new default carry the same license. Updated both review pins.
+
+[Seven reviews changed](../decisions.md). Three server routes support screen-free operation and two assistants require a graphical session. Recorded access and setup caveats including Porch Light’s gateway mismatch and Altair’s required command token. Totals remain 1,251 candidates, 1,248 reviewed, 759 qualifying, 471 failing, 18 reviewed unsure and three unverified. No qualifying coverage change, installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the four deferred IDs from **dot-factory/dotfactory** and 21 unresolved entries from **actionbook/actionbook** on changed evidence. Keep discovery paused until the queue is empty, then resume inclusively from 2027-01-01T04:07:57Z.
