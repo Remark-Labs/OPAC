@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 1,193 candidates, **739 qualify, 421 fail, 31 remain unsure after review and two lack READMEs**. The discovery queue has **62 unjudged candidates**, including seven awaiting upstream evidence. The 1,191 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 629 have a setup excerpt, 32 have removal steps, 113 document headless use, 12 require a screen and 614 are unknown. No installation was tested.
+Of 1,248 candidates, **753 qualify, 462 fail, 31 remain unsure after review and two lack READMEs**. The discovery queue has **seven unjudged candidates**, all awaiting upstream evidence. The 1,246 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 643 have a setup excerpt, 33 have removal steps, 119 document headless use, 12 require a screen and 622 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -54,3 +54,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Discovery batch 10](jobs/verification.md) added 30 reviews through RocketRide. Six qualify and 24 fail. All six qualifying agents have setup excerpts. Three document screen-free operation, two require a graphical session and one has unknown graphical requirements. Three former repository paths were confirmed.
 - 2027-01-01 UTC · [Discovery batch 11](jobs/verification.md) examined 30 entries through MemoSync and added 29 reviews. Six qualify, 22 fail and LlamaAgents remains unsure. SG AI Android stays queued. All six qualifying agents have setup excerpts. Four document screen-free use and two have unknown graphical requirements. Eight former paths were confirmed.
 - 2027-01-01 UTC · [Discovery batch 12](jobs/verification.md) added 30 reviews through data-to-paper. Seven qualify and 23 fail. All seven qualifying agents document setup, three support screen-free use and four have unknown graphical requirements. Lunaria also documents removal. Six repository redirects were confirmed.
+- 2027-01-01 UTC · [Discovery batch 13](jobs/verification.md) finished the snapshot through PrivateGPT. Of the 55 IDs ahead of the cursor, 54 received reviews and Vine-77/JARVIS remains queued. Newly published DeskLab material resolved one earlier blocker. Of the 55 new reviews, 14 qualify and 41 fail. All 14 qualifying agents have setup excerpts, one has removal steps, six document screen-free use and eight have unknown graphical requirements. Five former paths were confirmed.
