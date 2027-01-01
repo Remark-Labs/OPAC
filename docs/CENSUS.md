@@ -1,4 +1,10 @@
-# README review of the census
+# OPAC census
+
+## Current snapshot · 2027-01-01 UTC
+
+Of 860 candidates, **658 qualify, 180 fail, 20 remain unsure after review and two lack READMEs**. The queue is empty. The 858 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 554 have a setup excerpt, 29 have removal steps, 46 document headless use, four require a screen and 608 are unknown. No installation was tested.
+
+## Original README review
 
 The 2027-01-01 UTC snapshot covers all 860 candidates. **656 qualify under the [inclusion rules](INCLUSION.md)** based on documentation, licensing and repository activity. No installations were tested.
 
@@ -29,3 +35,8 @@ No two rows were confirmed as the same product under different names. That leave
 - [Studio1-OSS/OpenDuet](https://github.com/Studio1-OSS/OpenDuet/blob/d0427239699dfe2d4609b0d2c93161ce0e425f18/README.md) and [Studio1-OSS/OpenCrewBot](https://github.com/Studio1-OSS/OpenCrewBot/blob/4784e3abd96fc62ac5fd7a08f025102771a5bbaa/README.md) share setup text and examples. Their recorded histories are separate and neither README confirms a rename.
 
 This is a dated review of the original candidate set. It cannot establish how many qualifying agents were omitted during discovery, especially among newer or less-starred projects.
+
+## Operations log
+
+- 2027-01-01 UTC · Merge bootstrap introduced protections and checks. Counts unchanged at 860 candidates, 656 qualifying, 173 failing, 29 reviewed unsure and two missing READMEs.
+- 2027-01-01 UTC · Revisited 31 unresolved candidates. Asky and the Windows version of Jarvis qualify. Seven failed on scope, licensing or missing implementation. The other 20 reviewed cases remain unsure and both missing READMEs are still absent. The Windows route removed one category correction. See the [verification log](jobs/verification.md).

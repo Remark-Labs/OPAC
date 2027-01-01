@@ -1,0 +1,4 @@
+# Verification log
+
+- 2027-01-01 UTC · Initial queue empty. Checked all 31 unsure IDs in order through yyhdbl/agentcrew using GitHub default tips and recursive trees. Read pinned README and license evidence with targeted excerpts and linked setup guides. No installations. Of 29 READMEs, 26 source revisions were unchanged and Asky, Felti and qntx/bot advanced. Both missing README trees in blocked.md were unchanged. The IMAI tree was truncated but both root files were available.
+- Accepted niall-young/asky and aryan-0001/jarvis-ai. Excluded 0xmaxma/claude-gateway, alpunlu12-commits/jarvis, babikov/doka-site, copilotkit/openbot, ganson-labs/felti-app, groundedcoreai/nexusdesk and qntx/bot. The remaining 20 reviews retain their evidence gaps. Current 658 yes, 180 no, 20 reviewed unsure, two unverified. Next take the discovery queue first, then check unresolved sources for changes.
