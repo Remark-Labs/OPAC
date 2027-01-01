@@ -90,7 +90,8 @@ class BuildTests(unittest.TestCase):
 
     def build(self):
         with redirect_stdout(io.StringIO()):
-            return builder.build(self.data)
+            return builder.audit_export(self.data, json.loads(
+                self.reviews.read_text(), object_pairs_hook=builder.unique_object))
 
     def test_snapshot_keeps_originals_and_commands_as_text(self):
         command = 'echo "$(example)"\nexample --flag'
@@ -146,6 +147,69 @@ class BuildTests(unittest.TestCase):
             source.write_text(text, encoding="utf-8")
             with self.assertRaises(ValueError):
                 self.build()
+
+
+class SourceTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.data = Path(tmp.name)
+        for name in builder.FILES:
+            self.write(name, [])
+        self.row = dict.fromkeys(builder.CSV_FIELDS, "")
+        self.row.update(id=REPO, repo=REPO, category="desktop", stars=1, aliases=[],
+                        archived="unknown", last_commit="unknown", baseline=None,
+                        verified=False, **builder.DEFAULTS)
+        self.write("agents", [self.row])
+        self.write("reviews", [dict(id=REPO, **REVIEW)])
+        self.run_build(write=True)
+
+    def write(self, name, rows):
+        (self.data / (name + ".json")).write_text(builder.canonical(rows))
+
+    def run_build(self, **kwargs):
+        with redirect_stdout(io.StringIO()):
+            return builder.build(self.data, **kwargs)
+
+    def test_checks_projection_and_csv_bytes(self):
+        self.assertTrue(self.run_build()[0]["verified"])
+        self.write("agents", [self.row])
+        with self.assertRaisesRegex(ValueError, "agents.json"):
+            self.run_build()
+        self.run_build(write=True)
+        (self.data / "agents.csv").write_bytes(b"changed")
+        with self.assertRaisesRegex(ValueError, "agents.csv"):
+            self.run_build()
+
+    def test_invalid_sources(self):
+        for name, rows in [
+            ("agents", [self.row] * 2),
+            ("agents", [dict(self.row, repo="renamed/repo")]),
+            ("agents", [dict(self.row, stars=True)]),
+            ("reviews", [dict(id="missing/repo", **REVIEW)]),
+            ("queue", [dict(id=REPO, repo=REPO, description="", found_at="2027-01-01",
+                            suspected_clone=False, source="https://github.com/")]),
+            ("results", [dict(id="unbound")]),
+        ]:
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                before = (self.data / (name + ".json")).read_bytes()
+                self.write(name, rows)
+                try:
+                    self.run_build(write=True)
+                finally:
+                    (self.data / (name + ".json")).write_bytes(before)
+
+    def test_rename_and_canonical_order(self):
+        renamed = dict(self.row, aliases=["sample/new"], repo="sample/New")
+        self.write("agents", [renamed, dict(self.row, id="a/a", repo="a/a")])
+        self.run_build(write=True)
+        path = self.data / "agents.json"
+        lines = path.read_text().splitlines()
+        self.assertEqual(len(lines), 4)
+        self.assertEqual(json.loads(lines[1][:-1])["id"], "a/a")
+        path.write_text("[\n" + lines[2] + ",\n" + lines[1][:-1] + "\n]\n")
+        with self.assertRaisesRegex(ValueError, "noncanonical"):
+            self.run_build()
 
 
 if __name__ == "__main__":
