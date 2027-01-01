@@ -29,3 +29,7 @@ No two rows were confirmed as the same product under different names. That leave
 - [Studio1-OSS/OpenDuet](https://github.com/Studio1-OSS/OpenDuet/blob/d0427239699dfe2d4609b0d2c93161ce0e425f18/README.md) and [Studio1-OSS/OpenCrewBot](https://github.com/Studio1-OSS/OpenCrewBot/blob/4784e3abd96fc62ac5fd7a08f025102771a5bbaa/README.md) share setup text and examples. Their recorded histories are separate and neither README confirms a rename.
 
 This is a dated review of the original candidate set. It cannot establish how many qualifying agents were omitted during discovery, especially among newer or less-starred projects.
+
+## Operations log
+
+- 2027-01-01 UTC · Merge bootstrap introduced protections and checks. Counts unchanged at 860 candidates, 656 qualifying, 173 failing, 29 reviewed unsure and two missing READMEs.
