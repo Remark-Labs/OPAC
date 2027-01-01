@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 1,248 candidates, **758 qualify, 465 fail, 23 remain unsure after review and two lack READMEs**. The discovery queue has **seven unjudged candidates**, all awaiting upstream evidence. The 1,246 reviews support 145 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 648 have a setup excerpt, 33 have removal steps, 121 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
+Of 1,250 candidates, **758 qualify, 466 fail, 23 remain unsure after review and three lack READMEs**. The discovery queue has **five unjudged candidates**, all awaiting upstream evidence. The 1,247 reviews support 145 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 648 have a setup excerpt, 33 have removal steps, 121 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -56,3 +56,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Discovery batch 12](jobs/verification.md) added 30 reviews through data-to-paper. Seven qualify and 23 fail. All seven qualifying agents document setup, three support screen-free use and four have unknown graphical requirements. Lunaria also documents removal. Six repository redirects were confirmed.
 - 2027-01-01 UTC · [Discovery batch 13](jobs/verification.md) finished the snapshot through PrivateGPT. Of the 55 IDs ahead of the cursor, 54 received reviews and Vine-77/JARVIS remains queued. Newly published DeskLab material resolved one earlier blocker. Of the 55 new reviews, 14 qualify and 41 fail. All 14 qualifying agents have setup excerpts, one has removal steps, six document screen-free use and eight have unknown graphical requirements. Five former paths were confirmed.
 - 2027-01-01 UTC · [Rechecked all 33 unresolved entries](jobs/verification.md). Five now qualify and three fail, leaving 23 reviewed unsure and two missing READMEs. All five additions have setup excerpts, two document screen-free use and three have unknown screen requirements. Souz adds one qualifying category correction. The seven deferred discovery records are unchanged.
+- 2027-01-01 UTC · [Rechecked seven deferred discoveries and 25 unresolved census entries](jobs/verification.md). Two browser interfaces could be classified. Jarvis Ultimate fails the task requirement and Deofolgifu’s Ultron lacks a README. Five discoveries remain queued. Qualifying counts and coverage are unchanged.
