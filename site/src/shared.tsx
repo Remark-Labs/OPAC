@@ -90,7 +90,10 @@ export function Layout({
   source: string;
   active: string;
 }) {
-  const links = [["/", "Directory"]];
+  const links = [
+    ["/", "Directory"],
+    ["/about/", "About"],
+  ];
   return (
     <>
       <a href="#main" className="skip">
