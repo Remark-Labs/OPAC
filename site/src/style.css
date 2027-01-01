@@ -1,0 +1,334 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "Inter Variable", sans-serif;
+  --color-ink: #181a1f;
+  --color-secondary: #5b626e;
+  --color-primary: #245cdb;
+  --color-muted: #f7f8fa;
+  --color-line: #e3e5ea;
+  --color-control: #d7dbe2;
+  --color-tint: #eff5ff;
+  --color-pale: #ccddff;
+}
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+  body {
+    @apply text-ink bg-white text-sm antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+  button,
+  a {
+    cursor: pointer;
+  }
+  a:hover,
+  button:not([data-slot]):hover {
+    color: var(--color-primary);
+  }
+  :focus-visible,
+  label:has(select:focus-visible) {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+  h1 {
+    font-size: clamp(32px, 3.45vw, 44px);
+    font-weight: 600;
+    letter-spacing: -0.05em;
+    line-height: 1.14;
+    text-wrap: balance;
+  }
+  svg {
+    flex-shrink: 0;
+  }
+  .lucide {
+    stroke-width: 1.75;
+  }
+}
+.wrap {
+  width: min(1200px, 100% - clamp(40px, 9vw, 96px));
+  margin-inline: auto;
+}
+.skip {
+  position: absolute;
+  top: -80px;
+  left: 16px;
+  background: white;
+  padding: 12px;
+  z-index: 1;
+}
+.skip:focus {
+  top: 12px;
+}
+.mast {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  min-height: 64px;
+}
+nav {
+  display: flex;
+  gap: 28px;
+  color: var(--color-secondary);
+  font-weight: 500;
+}
+nav a {
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-height: 64px;
+}
+nav [aria-current] {
+  color: var(--color-primary);
+}
+nav [aria-current]:after {
+  content: "";
+  height: 2px;
+  position: absolute;
+  inset: auto 0 -1px;
+  background: currentColor;
+}
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 56px 0 44px;
+}
+.intro {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--color-secondary);
+  margin-top: 12px;
+  letter-spacing: -0.012em;
+}
+.hero img {
+  position: absolute;
+  right: 0;
+  width: 34%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.counts {
+  display: flex;
+  align-items: center;
+  margin-top: 24px;
+}
+.counts button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-secondary);
+  height: 20px;
+}
+.counts strong {
+  color: var(--color-ink);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.counts button[aria-pressed="true"],
+.counts button[aria-pressed="true"] strong {
+  color: var(--color-primary);
+}
+.counts button + button {
+  border-left: 1px solid var(--color-control);
+  padding-left: 20px;
+  margin-left: 20px;
+}
+.filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 176px 170px 142px 144px;
+  gap: 12px;
+}
+.control {
+  @apply flex items-center min-w-0 gap-2.5 px-3.5 h-11 rounded-md border border-control font-medium;
+}
+.control svg {
+  color: var(--color-secondary);
+}
+.control input {
+  min-width: 0;
+  width: 100%;
+  outline: none;
+  font-weight: 400;
+}
+.control input::placeholder {
+  color: var(--color-secondary);
+  opacity: 1;
+}
+.control:focus-within {
+  border-color: var(--color-primary);
+  outline: 2px solid var(--color-pale);
+  outline-offset: 1px;
+}
+.control:hover {
+  border-color: var(--color-secondary);
+}
+.control.selected {
+  background: var(--color-tint);
+  color: var(--color-primary);
+  border-color: var(--color-pale);
+}
+kbd {
+  @apply border rounded px-1.5 text-xs text-secondary font-sans bg-muted py-0.5;
+}
+.table-frame {
+  @apply border rounded-lg overflow-clip;
+}
+table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+.directory {
+  table-layout: fixed;
+  scroll-margin-top: 16px;
+}
+th {
+  @apply font-medium text-[13px] text-secondary bg-muted;
+}
+th[aria-sort] {
+  color: var(--color-ink);
+}
+.directory th,
+.directory td {
+  padding-inline: 16px;
+}
+.directory th button {
+  height: 44px;
+}
+td {
+  border-top: 1px solid var(--color-line);
+  padding-block: 13px;
+}
+.directory tr:hover td {
+  background: var(--color-muted);
+}
+.directory td > span {
+  vertical-align: middle;
+}
+.directory :is(th, td):first-child {
+  padding-left: 20px;
+}
+.directory .category {
+  width: 17%;
+}
+.directory .stars {
+  width: 12%;
+}
+.directory .license {
+  width: 13%;
+}
+.directory .last_push {
+  width: 14%;
+}
+.directory .level {
+  width: 12%;
+}
+.badge {
+  @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium border bg-muted text-secondary whitespace-nowrap;
+  line-height: 17px;
+}
+.badge:is(.Verified, .Tested) {
+  @apply bg-tint border-pale text-primary;
+}
+@media (max-width: 1100px) {
+  .filters {
+    grid-template-columns: minmax(0, 1fr) 155px 145px 130px 130px;
+    gap: 8px;
+  }
+  .directory :is(th, td) {
+    padding-inline: 10px;
+  }
+}
+@media (max-width: 1023px) {
+  .filters {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .search {
+    grid-column: 1/-1;
+  }
+  .directory .last_push,
+  .directory .license {
+    display: none;
+  }
+  .directory .category {
+    width: 21%;
+  }
+  .directory .level,
+  .directory .stars {
+    width: 16%;
+  }
+  .mast {
+    gap: 32px;
+  }
+}
+@media (max-width: 760px) {
+  .hero {
+    padding-block: 36px;
+  }
+  .hero img {
+    display: none;
+  }
+  .mast {
+    flex-wrap: wrap;
+    gap: 0;
+    padding-top: 16px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    margin-top: 8px;
+    gap: 20px;
+    font-size: 13px;
+  }
+  nav a {
+    min-height: 44px;
+  }
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .directory .category {
+    display: none;
+  }
+  .directory .level,
+  .directory .stars {
+    width: 110px;
+  }
+  .control {
+    padding-inline: 10px;
+    gap: 8px;
+  }
+  .counts button + button {
+    padding-left: 12px;
+    margin-left: 12px;
+  }
+  .counts button {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .counts strong {
+    font-size: 18px;
+  }
+  .directory :is(th, td):first-child {
+    padding-left: 12px;
+  }
+  .intro {
+    font-size: 15px;
+  }
+}
+@media (max-width: 560px) {
+  .directory .stars,
+  kbd {
+    display: none;
+  }
+  .directory .level {
+    width: 108px;
+  }
+  .control input {
+    font-size: 16px;
+  }
+  .control input::placeholder {
+    font-size: 14px;
+  }
+}

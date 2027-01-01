@@ -1,0 +1,10 @@
+# Site decisions
+
+## 2026-12-31
+
+- Keep the decision and blocker logs in site/docs because site is the only writable project directory.
+- Use the checked-out data at build time. The CSV on main has 860 unique repositories and 821 distinct display names, so repository paths identify entries. Support the proposed JSON fields without copying the data branch.
+- Count each project at its highest supported level. A review only confers Verified when the project also qualifies. Preserve CHECK as an unresolved license and the 90-day flag as a snapshot, since last push alone cannot prove a commit.
+- Generate static HTML with Vite and React and hydrate interactive pages. Pagination keeps the table small while search and sorting use the complete local index.
+- Vercel needs access to the repository above the site root for its read-only inputs. No deployment or domain changes are part of this work.
+- The review pilot merged while work began. Prefer its JSON over the earlier all-Listed assumption. Omit rejected candidates from discovery and comparison, retain their audit pages and show the original Listed level alongside the exclusion. Inconclusive reviews stay Listed with a visible explanation on the detail page. The pilot yields 812 Listed, 39 Verified, 0 Tested and 9 exclusions.
