@@ -1,1 +1,5 @@
 # Benchmarks log
+
+- 2027-01-01 UTC · Preparation only. Read pinned Claw-Eval, WildClawBench and Harness-Bench licenses in order, including dataset cards for the first two and the task 267 and 269 exceptions for the third. Recorded versions and terms in data/benchmarks.json.
+- Retrieved all 658 qualifying README snapshots. Searched for screen-free modes and inspected relevant excerpts, adding 25 positive line citations and refining two earlier references. Totals are 71 yes, four no and 583 unknown. The [inventory](../../bench/coverage.md) records every skip. Ten single-turn CLI bindings and three Harness-Bench native mappings cover 12 unique agents. Two WildClawBench native identifiers remain blocked. Input and grade adapters tested on synthetic records only. No implementation was installed or run. Zero trials, zero spend, no OPAC or author scores.
+- Next resume at Claw-Eval after owner model choice and cap, compatible offline mocks, pinned agent images and interface validation. Check all licensing exceptions before any task. Do not use live services or paid models.
