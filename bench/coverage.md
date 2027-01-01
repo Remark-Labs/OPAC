@@ -64,6 +64,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent/blob/f77900c335b28d28114cb9702ad101a6c27983fe/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ankitjha67/jarvis](https://github.com/ankitjha67/JARVIS/blob/78b6bde792f0da56abd6890d2aceb968d397f907/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [antinet-ai/gloamy](https://github.com/antinet-ai/gloamy/blob/02869c368a544047dfec1737cf02e3a3361b672b/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [antvis/ava](https://github.com/antvis/AVA/blob/01b29fec18088d3774f644b009300bffbbf2cd1f/README.md#L261) | yes | — | No reviewed input binding |
 | [anycua/kalino](https://github.com/anycua/kalino/blob/4d2871f5e28b528c6b663a7f3e4fa9b2639f65b5/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [archeryue/octopus](https://github.com/archeryue/Octopus/blob/87d95b5ab4bf80df370cb009082d1d7cf89b1e81/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [arden-hq/arden](https://github.com/arden-hq/arden/blob/a61f6bbead21933359cfc5155243b5aca50de6ad/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -92,17 +93,21 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [bitterbot-ai/bitterbot-desktop](https://github.com/Bitterbot-AI/bitterbot-desktop/blob/7b63d0ee71771ea3c483074bbb81ecce2c216d29/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [blackman99/deskfolk](https://github.com/Blackman99/deskfolk/blob/6ff89b9a470b53d2dbac37453308bf09be1c240d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bloom500/cinderpaw](https://github.com/bloom500/cinderpaw/blob/039a5c7f192f16e2975f31eb0cddb2cd599ad286/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [bnvien/spokenhand-android](https://github.com/bnvien/spokenhand-android/blob/676f593851e4b9fbe0a96dd2b3fbc64bf1cccd77/README.md#L150) | no | — | Requires a graphical session |
 | [borjasolerme/openpals](https://github.com/borjasolerme/Openpals/blob/109af63d5d9350e02acaefb1e485805a38ff1117/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [botharness/deepseekbot](https://github.com/BotHarness/DeepSeekBot/blob/21e54b252046b5284c573bcd7d26a0763efe0f3b/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [branespaceai/branespace](https://github.com/branespaceai/branespace/blob/6d31ea38a2b558beaf9c9e5cb5b59167c8a94d91/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bravew/neumar](https://github.com/bravew/Neumar/blob/aed1fb68d9733bb702ebc0519bf3890cba050a6c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bredrumb/tomoribot](https://github.com/Bredrumb/TomoriBot/blob/4d9111d85d1cf6da2eef32431314eadb668fdc28/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [brekkylab/ailoy](https://github.com/brekkylab/ailoy/blob/a68d0df30616e2f1a7d50e41d68abf81e1a31c80/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [buckyos/buckyos](https://github.com/buckyos/buckyos/blob/f10399fbce0ed7f0398f79dddb5836ccf8b82a26/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bugraakdemir/memo](https://github.com/BugraAkdemir/memo/blob/92083ae9d4925806dfb3286db779ffd33067d72e/README.md#L467) | yes | — | No reviewed input binding |
 | [byte271/blinkdive](https://github.com/byte271/BlinkDive/blob/909967a5e580c21fe72069fd7808a459e21f665d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow/blob/e6b034e445d027a3022c481b7d265a1950fa1166/README.md) | yes | — | No reviewed input binding |
+| [camel-ai/camel](https://github.com/camel-ai/camel/blob/e1414804a2c748e03f5c09354805317b4fadb6e9/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [caprista/karvyloop](https://github.com/Caprista/KarvyLoop/blob/06a07f63ecefbe61cc1636953851a3361a9c4cea/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [carbongotfound/altitude](https://github.com/carbongotfound/altitude/blob/0b153ae7fc299bc3f0fba577638c747d787062de/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/19101f8d66965221f73f8ba3e642508778564986/README.md#L314) | yes | — | No reviewed input binding |
 | [carlhakim/open-deskmate](https://github.com/CarlHakim/open-deskmate/blob/f0cb49e9cf8c0dbddbc16427e7ee8c4ed025e685/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [carlos-edu2367/orin](https://github.com/carlos-edu2367/orin/blob/ddc97bad5f2300dd5f7f70f9648c8697f659f6f4/README.md#L222) | yes | Claw-Eval CLI | Binding untested, model and cap pending |
 | [carlos21062009/ghostframe](https://github.com/Carlos21062009/ghostframe/blob/5ce1044985c98abf97c52d17cd835aa48ba3aaea/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -110,6 +115,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [cgoinglove/thursday-agent](https://github.com/cgoinglove/thursday-agent/blob/12bbc84871eb8bf9a5bbd0304a8014d34c4ecc77/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [chaeyn/classify](https://github.com/chaeyn/classify/blob/49d6a50c7e51e12d317fa98c9a9faa0f6f91cc75/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [chalie-ai/chalie](https://github.com/chalie-ai/chalie/blob/b3b543105684cf76c64a2b84804b84571ce0af0e/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [chandraprvkvsh/daybook](https://github.com/chandraprvkvsh/daybook/blob/b2cf6f281e60ded114f1761334ad94699309289f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [cherryhq/stella](https://github.com/CherryHQ/stella/blob/f0aca6acb06f2c1ac8e7051127338b2d451d452c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [chethan616/dex](https://github.com/Chethan616/Dex/blob/7a06f8cbe29c000b0dca9a052faf96a89c91c8ee/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [chetto1983/aura](https://github.com/chetto1983/Aura/blob/5f09a725bb89f388cee25f46b2fb1f74f9a1139d/README.md) | unknown | — | Screen-free operation unconfirmed |

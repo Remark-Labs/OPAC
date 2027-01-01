@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 899 candidates, **667 qualify, 207 fail, 23 remain unsure after review and two lack READMEs**. The discovery queue has **356 unjudged candidates**, including one empty repository awaiting a first commit. The 897 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 561 have a setup excerpt, 29 have removal steps, 74 document headless use, four require a screen and 589 are unknown. No installation was tested.
+Of 928 candidates, **673 qualify, 227 fail, 26 remain unsure after review and two lack READMEs**. The discovery queue has **327 unjudged candidates**, including two awaiting upstream evidence. The 926 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 566 have a setup excerpt, 29 have removal steps, 76 document headless use, five require a screen and 592 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -44,3 +44,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Benchmark preparation](jobs/benchmarks.md) established screen-free operation for 25 more qualifying agents, increasing the documented total from 46 to 71. No eligibility changes, installations or model calls.
 - 2027-01-01 UTC · [First discovery batch](jobs/verification.md) moved 14 candidates out of the queue. Agent Teams AI, Second Tongue and Hive qualify. Nine fail, and Jarvis and Actionbook remain unsure. The original 860 judgments and dated totals are unchanged.
 - 2027-01-01 UTC · [Discovery batch 2](jobs/verification.md) examined 26 entries and moved 25 into the census. Six qualify, 18 fail and Agentlas OS remains unsure. One empty repository stays queued. Five more qualifying agents have setup excerpts and three more document headless use.
+- 2027-01-01 UTC · [Discovery batch 3](jobs/verification.md) examined 30 entries through Dorothy and added 29 reviews. Six qualify, 20 fail and three remain unsure. Jarvis Ultimate stays queued pending interface evidence. Five more qualifying agents have setup excerpts, two document headless use and one requires an unlocked screen.
