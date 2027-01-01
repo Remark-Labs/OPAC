@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 860 candidates, **658 qualify, 180 fail, 20 remain unsure after review and two lack READMEs**. The discovery queue has **395 unjudged candidates**. The 858 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 554 have a setup excerpt, 29 have removal steps, 71 document headless use, four require a screen and 583 are unknown. No installation was tested.
+Of 874 candidates, **661 qualify, 189 fail, 22 remain unsure after review and two lack READMEs**. The discovery queue has **381 unjudged candidates**. The 872 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 556 have a setup excerpt, 29 have removal steps, 71 document headless use, four require a screen and 586 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -42,3 +42,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · Revisited 31 unresolved candidates. Asky and the Windows version of Jarvis qualify. Seven failed on scope, licensing or missing implementation. The other 20 reviewed cases remain unsure and both missing READMEs are still absent. The Windows route removed one category correction. See the [verification log](jobs/verification.md).
 - 2027-01-01 UTC · [Discovery](jobs/discovery.md) refreshed all 860 repositories and added 395 candidates to the queue, with 0 flagged for duplicate descriptions. The refreshed set includes four archived repositories and seven without a commit in the window. Eligibility counts are unchanged.
 - 2027-01-01 UTC · [Benchmark preparation](jobs/benchmarks.md) established screen-free operation for 25 more qualifying agents, increasing the documented total from 46 to 71. No eligibility changes, installations or model calls.
+- 2027-01-01 UTC · [First discovery batch](jobs/verification.md) moved 14 candidates out of the queue. Agent Teams AI, Second Tongue and Hive qualify. Nine fail, and Jarvis and Actionbook remain unsure. The original 860 judgments and dated totals are unchanged.
