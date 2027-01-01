@@ -216,3 +216,42 @@ Resume at **j2project/fhir-mcp-server-synthetic** after **iwe-org/iwe**. Of 241 
 - [internlm/lagent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [irgolic/autopr](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
 - [iwe-org/iwe](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+
+## 2027-01-01 07:34 UTC · Discovery batch 7
+
+Resumed at j2project/fhir-mcp-server-synthetic after iwe-org/iwe with 241 queued and 31 unresolved census IDs. Reviewed 30 consecutive IDs through letta-ai/letta. Read the pinned READMEs, including docs/README.md for AGiXT, checked the trees and license texts, and inspected 5,758 branch tips across all pages. Ten repositories lacked a commit on or after 2026-10-03. Two older default tips had qualifying alternate branches. No required source was missing. Optional path checks for tiangolo/dev-gpt, joshberry/gpt-migrate, agixt/AGiXT and letta-ai/MemGPT returned 404. Added four [confirmed aliases](../decisions.md).
+
+Moved all 30 into the census. GPTDiscord, IX, AITalk, Swarms, Dify, Langroid, LazyMind and Letta qualify. Twenty-one fail and AgentPilot remains unsure. Totals are 1,044 candidates, 699 qualifying, 313 failing, 30 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds three screen-free routes without reviewed input bindings and five unknowns. No installations, model calls or benchmark trials.
+
+Resume at **linyilyi/street-fighter-ai** after **letta-ai/letta**. Of 211 queued, 205 are ahead of the cursor. Retry the [six pending IDs](../blocked.md) when evidence changes. Revisit all unresolved census IDs after the queue snapshot, then run discovery once the queue is empty. Original discovery sources follow.
+
+- [j2project/fhir-mcp-server-synthetic](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T01%3A01%3A59Z&type=repositories) · no
+- [jarrycyx/openlens-ai](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [jbexta/agentpilot](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · unsure
+- [jina-ai/dev-gpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [jina-ai/thinkgpt](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [joinly-ai/joinly](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [jordan-gibbs/hyperresearch](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [josh-xt/agixt](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [joshpxyne/gpt-migrate](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [josstei/maestro-orchestrate](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [kav-k/gptdiscord](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [kayba-ai/agentic-context-engine](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [kirill89/reviewcerberus](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [kreneskyp/ix](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [krohling/bondai](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [kuafuai/devopsgpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [kubestellar/console](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [kubilay69/aitalk](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · yes
+- [kyegomez/swarms](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [l33tdawg/sage](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [lambdatest/kane-cli](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [landing-ai/vision-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [langchain-ai/langchain](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [langgenius/dify](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · yes
+- [langroid/langroid](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [latitude-dev/latitude-llm](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [lazyagi/lazymind](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [leeroo-ai/kapso](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [lehengthu/agent4rec](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [letta-ai/letta](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · yes
