@@ -493,11 +493,13 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [parad0x-labs/vool](https://github.com/Parad0x-Labs/vool/blob/30bf38ca3d84f75cd0133ec9e5fb1f41e2a27a26/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [past-da-king/agent](https://github.com/Past-da-king/agent/blob/c1affeb1fb878269339c5356a9688235a37f7564/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [peiiii/nextclaw](https://github.com/Peiiii/nextclaw/blob/8f35461d859dafa59fccca4e62a6f6e07aecdf02/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [pgalko/bambooai](https://github.com/pgalko/BambooAI/blob/6fbc7c2dfab8ddcb38e33e906ee92dc670f48da1/README.md#L844) | yes | — | No reviewed input binding |
 | [phantomyard/phantombot](https://github.com/phantomyard/phantombot/blob/fbe81caab43e73b33163e203601c376e0d074b98/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [phuocka/a-company](https://github.com/phuocka/a-company/blob/2dd78b248b3b49c2e9da0a0840d7a7bf4d9d2538/README.md#L280) | yes | — | No reviewed input binding |
 | [physiclaw/physiclaw](https://github.com/physiclaw/PhysiClaw/blob/8384ea5d040e1367d1ace7034b5b3fa60f275e50/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [pibotspace/pibot](https://github.com/pibotspace/PiBot/blob/83818775f8900b9d1599d4d4c531cf10cbc72bcf/README.md#L195) | yes | — | No reviewed input binding |
 | [pinvou/pinvou-agent](https://github.com/Pinvou/pinvou-agent/blob/71134630813054f9e5e3c9c92cdd1190c01fd0dd/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat/blob/efd3772d365f3e1d06d6aafbbe68ed603c2232a9/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [pkyosx/officraft](https://github.com/pkyosx/OffiCraft/blob/6cd0c53abc0a955f417f55a4e60418bc66d0a0ce/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [playa-cyrene/cyrene-agent](https://github.com/Playa-Cyrene/Cyrene-Agent/blob/1a172632bc18afcda8e35b9805df3563a23d4346/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [pm-shawn/abu-cowork](https://github.com/PM-Shawn/Abu-Cowork/blob/d8623730af10387126e544e4e5431697a0626930/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -507,6 +509,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [prism-shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness/blob/fe51a714d9133643f2b75d04f48e227cd30e0fec/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [priyanshusaini105/paraglide](https://github.com/priyanshusaini105/paraglide/blob/d91f1e9496e7c8b6b1ba3fb526b8f0b052a294f8/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [prof-harita/terminai](https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md#L156) | yes | — | No reviewed input binding |
+| [promtengineer/localgpt](https://github.com/PromtEngineer/localGPT/blob/34f3107f56a88203859092312231b945a711c619/README.md#L340) | yes | — | No reviewed input binding |
 | [prosyo-ai/ploomi-open-source-grokbot-alternative](https://github.com/prosyo-ai/ploomi-open-source-grokbot-alternative/blob/d63ed756a63458ba9223d3d10077d5487a9f5862/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [puremachinery/carapace](https://github.com/puremachinery/carapace/blob/4f8e8ccfd252dfbd699fc17e8af6ae8a285929bb/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [pyckamil/skyfall](https://github.com/PycKamil/skyfall/blob/2d6111a85f2353159caf272c586f59aff2857cc6/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -518,6 +521,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [r2hu1/openbots](https://github.com/r2hu1/openbots/blob/370c35fc49a35db81a75c600d9b66f0f360b6b54/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [raffaelefarinaro/ciaobot](https://github.com/raffaelefarinaro/ciaobot/blob/aea367882b2c97c13208eb0e89430fbd2b998cfe/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [raghavpillai/openteam](https://github.com/raghavpillai/openteam/blob/2a384f8eeef896191d0becb25ebf7ba04abe83a4/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [rainingsnow0914tw-ship-it/shuzai-brotato](https://github.com/rainingsnow0914tw-ship-it/shuzai-brotato/blob/3ec8dccc42e4cdc302c2d37d8c77f0f9a62ee25f/README.md#L32) | no | — | Requires a graphical session |
 | [raunakpatil/smart-glasses-ai-agent](https://github.com/raunakpatil/smart-glasses-ai-agent/blob/d9565cb332bef1013044aee2073fe4591247fc02/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ray-zuo/deepdive](https://github.com/Ray-zuo/DeepDive/blob/d93341895cf36167330de9540c430054c71b1bed/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [razzant/ouroboros](https://github.com/razzant/ouroboros/blob/43310a3dc111596c0bd0f7b9d9ed13e9b037bf4b/README.md#L20) | yes | Claw-Eval CLI | Binding untested, model and cap pending |
@@ -527,6 +531,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [replit/amuse](https://github.com/replit/amuse/blob/6411858a00059d3b0e66031a8584bf519e74df40/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rerun-build/rerun](https://github.com/rerun-build/rerun/blob/73f8035e0dc312f9b34352c757867090835d2287/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rezaulhreza/jarvis](https://github.com/rezaulhreza/jarvis/blob/58d4ec2711c786bb062aff06316062cdc9a1b38c/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [riccardo-belli/ultron](https://github.com/riccardo-belli/ultron/blob/870e3ebe4978226e9a399466ce1cbbba77e86ff7/README.md#L52) | no | — | Requires a graphical session |
 | [rightnow-ai/openfang](https://github.com/RightNow-AI/openfang/blob/0d4b8715164ab23aed749f29e12d3c7a2db82de9/README.md) | yes | — | No reviewed input binding |
 | [rikinshah787/open-skydive](https://github.com/Rikinshah787/open-skydive/blob/b4c4e54f8ea2cbc6926603e5e37dab54214397bb/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rikyz90/shibaclaw](https://github.com/RikyZ90/ShibaClaw/blob/773f226691f25e0fdb60044827dc2f4673d71aff/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -535,6 +540,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [robbin/wanda](https://github.com/robbin/wanda/blob/8416e6423d1f6887872bfadfbcaa48c7e3f02681/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [robscc/ginno](https://github.com/robscc/ginno/blob/665f87cdbecf7c6dd3ee6acc28c7c080c5e48006/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rociiu/talorys](https://github.com/rociiu/talorys/blob/d65affd32fc3aff10eee558325e0301af341c8a2/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server/blob/5d18e93c1683f87097f2a87eed58d22933f49091/README.md) | yes | — | No reviewed input binding |
 | [rome-os/rome](https://github.com/rome-os/rome/blob/a9b086e119b07f0dc9f96694c534b5d2a1768d4d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rongxinzy/rongxinai](https://github.com/rongxinzy/RongxinAI/blob/64e4f737b5b593769afadef51e30a171f68da980/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat/blob/f51585517b0911e8db4d209e3b9e920dd483e63f/README.md#L342) | yes | — | No reviewed input binding |

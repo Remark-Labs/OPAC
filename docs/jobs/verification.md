@@ -333,3 +333,42 @@ Resume at **ordewell/ordewell** after **orchestratorinc/agent-orchestrator**. Of
 - [openwong2kim/wmux](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [orbi-build/orbi](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [orchestratorinc/agent-orchestrator](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+
+## 2027-01-01 09:04 UTC · Discovery batch 10
+
+Resumed at ordewell/ordewell after orchestratorinc/agent-orchestrator with 151 queued and 32 unresolved census IDs. Reviewed 30 consecutive IDs through rocketride-org/rocketride-server. Checked pinned READMEs, complete tree listings, license texts, relevant component grants and 7,277 branch tips across all pages. An early inventory check ran before the last branch pages arrived. Repeated it after retrieval completed with no evidence gaps. Seven repositories missed the inclusive 2026-10-03 cutoff. LocalGPT qualified on a December branch. RasaGPT and GPT Pilot also had newer alternate tips but both missed the cutoff. Preserved [three confirmed former paths](../decisions.md).
+
+Moved all 30 into the census. BambooAI, Pipecat, LocalGPT, Shuzai, Ultron and RocketRide qualify. Twenty-four fail. Totals are 1,134 candidates, 726 qualifying, 376 failing, 30 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds three screen-free routes without reviewed input bindings, two graphical requirements and one unknown. No installations, model calls or benchmark trials.
+
+Resume at **rrrrrredy/research-toolkit** after **rocketride-org/rocketride-server**. Of 121 queued, 115 are ahead of the cursor. Retry the [six pending IDs](../blocked.md) when evidence changes. Revisit all unresolved census IDs after the queue snapshot, then run discovery once the queue is empty. Original discovery sources follow.
+
+- [ordewell/ordewell](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [orgexyz/blockagi](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [orwa-mahmoud/nightshift](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [oss-invisible/playwright](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [patdolitse/piia-engram](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [paulpierre/rasagpt](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [pezzolabs/pezzo](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [pgalko/bambooai](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [pilot-protocol/pilotprotocol](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [pipecat-ai/pipecat](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [piterramon33/atiende](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · no
+- [pj4533/yourgoal](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [plandex-ai/plandex](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [plasma-ai/fractal](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [polishedsh/sandbox-sdk](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [preloop/preloop](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [prismorsec/prismor](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [proficientai/js](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [promtengineer/localgpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [pythagora-io/gpt-pilot](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [q00/ouroboros](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [qybaihe/mu](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [rainingsnow0914tw-ship-it/shuzai-brotato](https://github.com/search?q=%22AI+teammate%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · yes
+- [rajudandigam/agent-inspect](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [remark-labs/opac](https://github.com/search?q=%22personal+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [renartacayle/obsidian-ai-architecture](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [reworkd/agentgpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [riccardo-belli/ultron](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · yes
+- [rlaope/oh-my-hermes](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [rocketride-org/rocketride-server](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
