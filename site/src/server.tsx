@@ -7,7 +7,7 @@ import { Directory } from "./directory";
 import { AgentPage } from "./agent";
 import { url, type Data } from "./shared";
 export function generate(
-  { agents, source }: Data,
+  data: Data,
   write: (page: {
     title: string;
     path: string;
@@ -15,15 +15,16 @@ export function generate(
     props?: Data;
   }) => void,
 ) {
+  const { agents, source, levelTotals } = data;
   write({
     title: "About the census",
     path: "/about/",
-    html: renderToString(<About source={source} agents={agents} />),
+    html: renderToString(<About {...data} />),
   });
   write({
     title: "What we left out",
     path: "/exclusions/",
-    html: renderToString(<Exclusions source={source} agents={agents} />),
+    html: renderToString(<Exclusions {...data} />),
   });
   for (const agent of agents) {
     write({
@@ -34,6 +35,7 @@ export function generate(
   }
   const props = {
     source,
+    levelTotals,
     agents: agents
       .filter((a) => !a.excluded)
       .map(({ setup, channels, access, reason, reviewedAt, ...rest }) => ({
