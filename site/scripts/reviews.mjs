@@ -1,4 +1,3 @@
-// Review evidence is keyed by repository, including repositories with the same display name.
 export const known = (value) =>
   typeof value === "string" &&
   !/^(?:unknown|check|unconfirmed|unsure)?$/i.test(value.trim())

@@ -216,3 +216,38 @@ test("group exclusions by the stated failure without double counting", () => {
   );
   assert.equal(exclusionGroup("Unclassified finding."), "Other exclusions");
 });
+
+test("the current review array follows permanent IDs through repository renames", (t) => {
+  const root = fixture(t);
+  const id = "original/name";
+  const row = {
+    id,
+    repo: "New/Name",
+    category: "desktop",
+    description: "",
+    benchmarks: "",
+    license: "CHECK",
+  };
+  const review = {
+    id,
+    qualifies: "yes",
+    verified_at: "2027-01-01",
+    readme_commit: "f".repeat(40),
+    reviewed_category: "messaging",
+    evidence_notes: "README declares MIT.",
+  };
+  writeFileSync(root + "/data/agents.json", JSON.stringify([row]));
+  writeFileSync(root + "/data/reviews.json", JSON.stringify([review]));
+  const {
+    agents: [a],
+    summary,
+  } = loadData(root);
+  assert.equal(a.category, "messaging");
+  assert.equal(a.license, "MIT");
+  assert.equal(a.level, "Verified");
+  assert.equal(
+    a.readmeUrl,
+    "https://github.com/New/Name/blob/" + review.readme_commit + "/README.md",
+  );
+  assert.equal(summary.asOf, review.verified_at);
+});

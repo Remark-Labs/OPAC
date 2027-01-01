@@ -35,10 +35,16 @@ export function loadData(root = "..") {
     ? JSON.parse(read(path(source)))
     : csv(path(source));
   const reviewsFile = path("data/reviews.json");
+  const records = existsSync(reviewsFile) ? JSON.parse(read(reviewsFile)) : [];
+  // The original snapshot was keyed by repository. Current snapshots keep
+  // the same permanent ID across renames and use the current repo for URLs.
   const reviews = new Map(
-    Object.entries(
-      existsSync(reviewsFile) ? JSON.parse(read(reviewsFile)) : {},
-    ).map(([repo, v]) => [repo.toLowerCase(), v]),
+    Array.isArray(records)
+      ? records.map((review) => [review.id.toLowerCase(), review])
+      : Object.entries(records).map(([repo, review]) => [
+          repo.toLowerCase(),
+          review,
+        ]),
   );
   const readSetup = setupReader(path("setups"));
   const seen = new Set();
@@ -58,7 +64,7 @@ export function loadData(root = "..") {
     )
       throw Error("Invalid or repeated repository " + repo);
     seen.add(repo.toLowerCase());
-    const review = reviews.get(repo.toLowerCase());
+    const review = reviews.get((row.id ?? repo).toLowerCase());
     const setup = readSetup(repo);
     const reviewed = !!review || row.verified === true;
     const qualifies = review?.qualifies ?? row.qualifies ?? "unsure";
