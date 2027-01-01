@@ -135,8 +135,12 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [cortexprism/cortex](https://github.com/CortexPrism/cortex/blob/0c446572ddaad588164af939f2e093441b06921f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [cosmicstack-labs/mercury-agent](https://github.com/cosmicstack-labs/mercury-agent/blob/ce7fdb33ce234ff2b6c3eb214b4ddef767c303ca/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [cowork-os/cowork-os](https://github.com/CoWork-OS/CoWork-OS/blob/92fb47878441952396cc98ae04952dce2bc639d6/README.md#L73) | yes | — | No reviewed input binding |
+| [craftos-dev/craftbot](https://github.com/CraftOS-dev/CraftBot/blob/1c026cd359f2b34a2562dbb7b30bb9085597921b/README.md#L227) | yes | — | No reviewed input binding |
+| [crawlscript/mmclaw](https://github.com/CrawlScript/MMClaw/blob/92e8f643d9d02ec653de6a66f3f3dab78fc688b4/README.md#L85) | yes | — | No reviewed input binding |
+| [crewaiinc/crewai](https://github.com/crewAIInc/crewAI/blob/ca3e1592bab1b6a84bafdd4319a1b00a934aec1c/README.md#L384) | yes | — | No reviewed input binding |
 | [crokily/pi-durable-bot](https://github.com/Crokily/pi-durable-bot/blob/ff7913665faf4f1b86dcc6534b122918156a082f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [crossoverjie/botler-agent](https://github.com/crossoverJie/botler-agent/blob/0addf1c66bd7afa1180c68226edfa423c2d719b1/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2/blob/6bd6a27cf05cf9abebdc9cfed311eb4b58b31fb5/README.md#L357) | yes | — | No reviewed input binding |
 | [crystal-autobot/autobot](https://github.com/crystal-autobot/autobot/blob/b8ce237551061b5899a711d5dfe45826bd40169c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [cuga-project/cuga-agent](https://github.com/cuga-project/cuga-agent/blob/8a6a7c9136f77b8e6a75036ab0931e6c237909e5/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [cwhisme/uiharumind](https://github.com/CWHISME/UiharuMind/blob/011223f8e5a73a424a2a2cde4828a8e8cecb714c/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -163,6 +167,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [deputyos/openclaw-rs](https://github.com/deputyos/openclaw-rs/blob/3211c4da303486d6fcf94a766588c04b2b8f2fc9/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [deputyos/openclawmu](https://github.com/deputyos/openclawMU/blob/709923959bf5269c40374211dd41be0366d326a0/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [deskmind-ai/deskmind](https://github.com/deskmind-ai/deskmind/blob/ac985d222ed8e57ce40bfaeb69d5769e776445d6/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [dipeshpansuriya/ai-jarvis](https://github.com/DipeshPansuriya/AI-Jarvis/blob/6919fb428d06464403e24f8609d860646df2bc90/README.md#L80) | yes | — | No reviewed input binding |
 | [dix01/jarvis](https://github.com/Dix01/JARVIS/blob/70b49272508a02d207241b026d34a9bb47c4d5cd/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [dmarchevsky/lettuce](https://github.com/dmarchevsky/lettuce/blob/5681ee762244288c410a3040cea7fdba65ce8f4d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [doctarock/local-ai-home-assistant](https://github.com/doctarock/local-ai-home-assistant/blob/4cd03a7f771606e568b7ce05006eedd2401941a0/README.md) | unknown | — | Screen-free operation unconfirmed |

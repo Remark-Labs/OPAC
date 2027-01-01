@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 928 candidates, **673 qualify, 227 fail, 26 remain unsure after review and two lack READMEs**. The discovery queue has **327 unjudged candidates**, including two awaiting upstream evidence. The 926 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 566 have a setup excerpt, 29 have removal steps, 76 document headless use, five require a screen and 592 are unknown. No installation was tested.
+Of 956 candidates, **678 qualify, 249 fail, 27 remain unsure after review and two lack READMEs**. The discovery queue has **299 unjudged candidates**, including four awaiting upstream evidence. The 954 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 571 have a setup excerpt, 30 have removal steps, 81 document headless use, five require a screen and 592 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -45,3 +45,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [First discovery batch](jobs/verification.md) moved 14 candidates out of the queue. Agent Teams AI, Second Tongue and Hive qualify. Nine fail, and Jarvis and Actionbook remain unsure. The original 860 judgments and dated totals are unchanged.
 - 2027-01-01 UTC · [Discovery batch 2](jobs/verification.md) examined 26 entries and moved 25 into the census. Six qualify, 18 fail and Agentlas OS remains unsure. One empty repository stays queued. Five more qualifying agents have setup excerpts and three more document headless use.
 - 2027-01-01 UTC · [Discovery batch 3](jobs/verification.md) examined 30 entries through Dorothy and added 29 reviews. Six qualify, 20 fail and three remain unsure. Jarvis Ultimate stays queued pending interface evidence. Five more qualifying agents have setup excerpts, two document headless use and one requires an unlocked screen.
+- 2027-01-01 UTC · [Discovery batch 4](jobs/verification.md) examined 30 entries through Dotfactory and added 28 reviews. Five qualify, 22 fail and KAIRO remains unsure. Ultron and Dotfactory stay queued. All five new qualifying agents document setup and screen-free use. CraftBot also documents removal.
