@@ -198,6 +198,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [elie222/rakazo](https://github.com/elie222/rakazo/blob/1b2aa0a03b7ff108737e6256f719176fc83054cc/README.md) | yes | — | No reviewed input binding |
 | [eliotandres/iphone-use-app](https://github.com/EliotAndres/iphone-use-app/blob/193e11173ed93ab6267c7a51002af0c9a1befbce/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [eliseyrotar/jarvis-ai](https://github.com/EliseyRotar/jarvis-ai/blob/9ce27b61e88d71df5aa08f06d4844879d55018bc/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [elizaos/eliza](https://github.com/elizaOS/eliza/blob/67b45a8fdd97b3123043c4f10437ffe9a4d9d763/README.md) | yes | — | No reviewed input binding |
 | [elreco/opendive](https://github.com/elreco/opendive/blob/a0ab1f7a867078bb71a14280fe0d31dd055a22ce/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [emplio-app/emplio](https://github.com/emplio-app/emplio/blob/0253bf1599fcc763a13a95da370d381a153bf6c3/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [emreocell/praxi-bot](https://github.com/emreocell/Praxi-Bot/blob/bde7a455bb47f17ec101a87be6f0529f1f6190b7/README.md) | unknown | — | Screen-free operation unconfirmed |

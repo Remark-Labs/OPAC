@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 1,251 candidates, **759 qualify, 471 fail, 18 remain unsure after review and three lack READMEs**. The discovery queue has **four unjudged candidates**, all awaiting upstream evidence. The 1,248 reviews support 146 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 649 have a setup excerpt, 33 have removal steps, 122 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
+Of 1,251 candidates, **760 qualify, 471 fail, 17 remain unsure after review and three lack READMEs**. The discovery queue has **four unjudged candidates**, all awaiting upstream evidence. The 1,248 reviews support 146 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 650 have a setup excerpt, 33 have removal steps, 123 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -63,3 +63,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Rechecked four queued and 21 unresolved entries](jobs/verification.md). E2B Cookbook and Dabai support screen-free tasks. Halo requires a graphical session and KAIRO requests microphone and location access. All four remain unsure. No change to census totals, qualifying coverage or the queue.
 - 2027-01-01 UTC · [Rechecked four queued and 21 unresolved entries](jobs/verification.md). Seven reviews changed. Dabot, Godmode and AgentCrew support screen-free requests. PandaDive and Altair need a graphical session. Porch Light gained access disclosures and Halo has a newer source revision. All seven remain unsure. Census totals, qualifying coverage and the queue are unchanged.
 - 2027-01-01 UTC · [Rechecked four queued and 21 unresolved entries](jobs/verification.md). Eight reviews gained evidence. KAIRO supports screen-free research and AgentPilot requires a graphical session. Six reviews gained access disclosures. Eligibility totals, qualifying coverage and the four pending discoveries are unchanged.
+- 2027-01-01 UTC · [Rechecked four queued and 21 unresolved entries](jobs/verification.md). Eliza qualifies through its local agent host, adding one setup excerpt and one screen-free route. Five other reviews gained access disclosures. Halo’s default revision advanced. All four discoveries remain queued.

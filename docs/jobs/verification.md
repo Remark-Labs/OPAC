@@ -608,3 +608,13 @@ Checked the trees, root READMEs, package manifests and selected workflow sources
 [Eight reviews gained evidence](../decisions.md). KAIRO supports screen-free research and AgentPilot requires a graphical session. Six records gained access disclosures, including both of those agents. E2B and LlamaAgents gained licensing and task evidence. Totals remain 1,251 candidates, 1,248 reviews, 759 qualifying, 471 failing, 18 reviewed unsure and three unverified. No change to qualifying coverage. No installations, model calls or benchmark trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the four deferred discoveries from **dot-factory/dotfactory** and 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-01 14:34 UTC · Scheduled prompts and data access
+
+Retried the four discoveries in order through **vine-77/jarvis**. **dot-factory/dotfactory** returned 404 and its owner listed no public repositories. Each accessible repository retained one unchanged branch and no tags or releases. Capy Brisa still has only a profile and images, SG AI Android only an unopened ZIP and JARVIS an empty README and main.py. Preserved the four discovery URLs and [retry conditions](../blocked.md).
+
+Checked all 21 unresolved census IDs from **actionbook/actionbook** through **yyhdbl/agentcrew**, covering 750 branch tips and 21 complete trees. All 18 README texts matched the previous pass. Three trees still lack READMEs. Seventeen reviewed source and activity pairs matched. Halo’s [new default commit](https://github.com/openkursar/hello-halo/commit/ed7d6826c15b67ab73a0107adaae004cef266851) is also its new activity pin. Both changed nondefault tips carried the same license. No other retrieval errors.
+
+[Six reviews changed](../decisions.md). Eliza moved from unsure to yes. E2B Cookbook, Dabot, Dabai, Halo and AgentCrew gained access disclosures. Of 1,251 candidates, 1,248 have reviews, 760 qualify, 471 fail, 17 remain unsure after review and three are unverified. Qualifying setup excerpts increased to 650 and documented screen-free routes to 123. No installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the four deferred discoveries from **dot-factory/dotfactory** and the 20 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
