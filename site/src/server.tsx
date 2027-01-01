@@ -1,3 +1,4 @@
+import { Contribute } from "./contribute";
 import { Home } from "./home";
 import { Compare } from "./compare";
 import { Exclusions } from "./exclusions";
@@ -15,7 +16,7 @@ export function generate(
     props?: Data;
   }) => void,
 ) {
-  const { agents, source, levelTotals } = data;
+  const { agents, summary, levelTotals } = data;
   write({
     title: "About the census",
     path: "/about/",
@@ -26,23 +27,43 @@ export function generate(
     path: "/exclusions/",
     html: renderToString(<Exclusions {...data} />),
   });
+  write({
+    title: "Contribute",
+    path: "/contribute/",
+    html: renderToString(<Contribute {...data} />),
+  });
   for (const agent of agents) {
     write({
       title: agent.name + " · " + agent.repo,
       path: url(agent),
-      html: renderToString(<AgentPage a={agent} source={source} />),
+      html: renderToString(<AgentPage a={agent} summary={summary} />),
     });
   }
   const props = {
-    source,
+    summary,
     levelTotals,
     agents: agents
       .filter((a) => !a.excluded)
-      .map(({ setup, channels, access, reason, reviewedAt, ...rest }) => ({
-        ...rest,
-        reason: "",
-        setup: setup && { status: setup.status, file: setup.file },
-      })),
+      .map(
+        ({
+          setup,
+          channels,
+          access,
+          reason,
+          reviewedAt,
+          readmeUrl,
+          licenseUrl,
+          exclusion,
+          unsure,
+          unknownHeadless,
+          missingUninstall,
+          ...rest
+        }) => ({
+          ...rest,
+          reason: "",
+          setup: setup && { status: setup.status, file: setup.file },
+        }),
+      ),
   };
   write({
     title: "Compare agents",

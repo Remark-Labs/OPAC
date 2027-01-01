@@ -16,3 +16,12 @@
 - Make the root a search page and place the full directory at /directory/. Preserve existing root links with filters, sort or page parameters. Enter submits a directory search unless the reader deliberately selects an agent suggestion. Empty searches browse all agents.
 - Keep the existing Inter typeface and blue palette. Adapt the reference’s centered search, category counts and line art using original SVG curves and OPAC’s own data. All counts and suggestions omit excluded records.
 - Apply the 100-agent threshold to the three verification levels on the homepage, directory and About page. Recalculate at build time using included agents only. Keep category shortcuts, result counts, level definitions, filters and individual badges available.
+
+## 2026-12-31 · Public reference pages
+
+- Build one snapshot for all pages. The newest known UTC review date includes exclusions because the exclusions page is part of the census. Directory totals and open tasks omit exclusions. Each agent contributes its highest supported level once, while separate open tasks can overlap.
+- Show level totals in the shared footer as requested. Keep the existing threshold for prominent totals. Link each count to its directory filter and explain the labels below the homepage introduction.
+- Join the current review array by permanent ID, so renames retain their evidence. Support older snapshots keyed by case-insensitive repository path. Use the recorded category when known. Read explicit project-wide license statements from review evidence, retaining qualifications and restrictions. A path or a license for a component alone cannot establish the agent’s license. Leave unresolved grants unconfirmed. Do not change the baseline files.
+- Use the activity interval from the census field name. Compare UTC dates against the recorded review date, including commits on the cutoff. Keep the original activity flag as a fallback when commit evidence is unavailable.
+- The reviews give prose reasons. Group each exclusion by its first recorded finding and quote that sentence, with a link to the complete review on the project page. This avoids counting the same project under multiple reasons.
+- Record site blockers here in site/docs to respect the site-only scope. Link to the recorded README path at its full revision when available. Missing revisions have no inferred link.

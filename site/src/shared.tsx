@@ -43,13 +43,28 @@ export interface Agent {
   reason: string;
   reviewed: boolean;
   reviewedAt?: string;
+  readmeUrl?: string;
+  licenseUrl?: string;
+  exclusion?: { group: string; sentence: string };
+  unsure?: boolean;
+  unknownHeadless?: boolean;
+  missingUninstall?: boolean;
   channels?: string[];
   access?: string[];
   setup?: { status: string; body?: string; file: string };
 }
+export type Summary = {
+  source: string;
+  asOf: string | null;
+  days: number | null;
+  totals: Record<Level, number>;
+  count: number;
+  compareLimit: number;
+  categoryTotals: Partial<Record<Category, number>>;
+};
 export type Data = {
   agents: Agent[];
-  source: string;
+  summary: Summary;
   levelTotals: Record<Level, number> | null;
 };
 export const number = (n: number) => n.toLocaleString("en-US");
@@ -114,11 +129,11 @@ function Appearance() {
 }
 export function Layout({
   children,
-  source,
+  summary,
   active,
 }: {
   children: ReactNode;
-  source: string;
+  summary: Summary;
   active: string;
 }) {
   const links = [
@@ -179,13 +194,41 @@ export function Layout({
         {children}
       </main>
       <footer className="wrap flex flex-wrap justify-between gap-4 py-7 mt-12 border-t text-secondary text-[13px]">
-        <span>OPAC · A Remark Labs project</span>
-        <a
-          className="inline-flex gap-1 items-center"
-          href={root + "/blob/main/" + source}
-        >
-          View source data <ArrowUpRight size={14} />
-        </a>
+        <div className="space-y-2">
+          <div className="flex flex-wrap gap-x-4 gap-y-1">
+            {summary.asOf ? (
+              <span>
+                Data as of{" "}
+                <time dateTime={summary.asOf}>{date(summary.asOf)}</time>
+              </span>
+            ) : (
+              <span>Data date unavailable</span>
+            )}
+            <div className="flex flex-wrap gap-x-4 gap-y-1">
+              {levels.map((level) => (
+                <a key={level} href={"/directory/?level=" + level}>
+                  {number(summary.totals[level])} {level}
+                </a>
+              ))}
+            </div>
+          </div>
+          <p>OPAC is a Remark Labs project.</p>
+        </div>
+        <div className="flex flex-wrap gap-x-3 sm:gap-x-5 gap-y-2 items-start">
+          <a href="/about/">About</a>
+          <a href="/exclusions/">Exclusions</a>
+          <a href="/contribute/">Contribute</a>
+          <a href={root}>GitHub</a>
+          <a
+            className="inline-flex gap-1 items-center"
+            href={
+              "https://raw.githubusercontent.com/Remark-Labs/OPAC/main/" +
+              summary.source
+            }
+          >
+            Raw data <ArrowUpRight size={14} />
+          </a>
+        </div>
       </footer>
     </>
   );

@@ -1,4 +1,13 @@
-import { Badge, Layout, url, type Data } from "./shared";
+import {
+  Badge,
+  Layout,
+  url,
+  date,
+  number,
+  root,
+  type Data,
+  type Agent,
+} from "./shared";
 
 const kinds = [
   ["Skills", "Add a single capability to an agent you already use."],
@@ -9,10 +18,16 @@ const kinds = [
   ],
   ["Deployment tools", "Package, host or manage agents that you supply."],
 ];
-export function Exclusions({ source, agents }: Data) {
+export function Exclusions({ summary, agents }: Data) {
   const excluded = agents.filter((a) => a.excluded);
+  const groups = new Map<string, Agent[]>();
+  for (const a of excluded) {
+    const group = a.exclusion?.group ?? "Other exclusions";
+    if (!groups.has(group)) groups.set(group, []);
+    groups.get(group)!.push(a);
+  }
   return (
-    <Layout active="Exclusions" source={source}>
+    <Layout active="Exclusions" summary={summary}>
       <article className="reference">
         <h1>What we left out</h1>
         <p className="intro">
@@ -33,49 +48,72 @@ export function Exclusions({ source, agents }: Data) {
             </div>
           ))}
         </dl>
-        <h2>
-          Does not qualify{" "}
-          <span className="text-secondary font-normal text-base">
-            ({excluded.length})
-          </span>
-        </h2>
-        {!excluded.length ? (
+        <p className="text-secondary leading-6 mb-5">
+          If you maintain a project and think an entry or exclusion is wrong,{" "}
+          <a className="source" href={root + "/issues"}>
+            open a GitHub issue
+          </a>{" "}
+          with a link to the evidence.
+        </p>
+        {excluded.length ? (
+          <p className="text-secondary">
+            We excluded {number(excluded.length)} projects after review. The
+            Listed badge shows their original screening level. Each project
+            appears under its primary reason for exclusion.
+          </p>
+        ) : (
           <p className="text-secondary">
             No exclusions are recorded in this snapshot.
           </p>
-        ) : (
-          <>
-            <p className="text-secondary leading-6 mb-5">
-              These projects were originally Listed. Reviewers excluded them
-              from the directory for the reasons below.
-            </p>
-            <dl className="rows exclusions">
-              {excluded.map((a) => (
-                <div key={a.repo}>
-                  <dt>
-                    <a className="font-semibold mr-3" href={url(a)}>
-                      {a.name}
-                    </a>
-                    <Badge level={a.level} />
-                    <span className="block text-secondary text-[13px] mt-1 font-normal">
-                      {a.repo}
-                    </span>
-                  </dt>
-                  <dd>
-                    {a.reason || (
-                      <>
-                        The source gives no separate reason.{" "}
-                        <a href={url(a)} className="source">
-                          See the review record
-                        </a>
-                      </>
-                    )}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </>
         )}
+        {[...groups]
+          .sort(([a], [b]) => a.localeCompare(b))
+          .map(([group, entries]) => (
+            <section className="mt-8" key={group}>
+              <h2>
+                {group}{" "}
+                <span className="text-secondary font-normal text-base">
+                  ({number(entries.length)})
+                </span>
+              </h2>
+              <dl className="rows exclusions">
+                {entries.map((a) => (
+                  <div key={a.repo}>
+                    <dt>
+                      <a
+                        className="font-semibold mr-3"
+                        href={"https://github.com/" + a.repo}
+                      >
+                        {a.name}
+                      </a>
+                      <Badge level={a.level} />
+                      <span className="block text-secondary text-[13px] mt-1 font-normal">
+                        {a.repo}
+                      </span>
+                    </dt>
+                    <dd>
+                      {a.exclusion?.sentence || "No reason was recorded."}
+                      <div className="mt-1 text-[13px]">
+                        <a href={url(a)} className="source">
+                          {a.reviewedAt ? (
+                            <>
+                              Reviewed{" "}
+                              <time dateTime={a.reviewedAt}>
+                                {date(a.reviewedAt)}
+                              </time>
+                            </>
+                          ) : (
+                            "Review date unavailable"
+                          )}
+                          <span className="sr-only"> for {a.repo}</span>
+                        </a>
+                      </div>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          ))}
       </article>
     </Layout>
   );
