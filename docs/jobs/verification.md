@@ -99,3 +99,42 @@ Resume at **chesswizard/wizmoni-sdk** after **charlie85270/dorothy**. Of 327 que
 - [chakkaradeep/pycodeagi](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [chandraprvkvsh/daybook](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T01%3A01%3A59Z&type=repositories) · yes
 - [charlie85270/dorothy](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+
+## 2027-01-01 06:03 UTC · Discovery batch 4
+
+Resumed at chesswizard/wizmoni-sdk after charlie85270/dorothy with 327 queued and 28 unresolved census IDs. Examined 30 IDs in order through dot-factory/dotfactory. GitHub returned 29 complete trees. Ultron had no README and Dotfactory returned 404. Both stay queued for the [documented retries](../blocked.md). The two guessed Agent Swarm guide paths returned 404 before the tree identified the [worker harness guide](https://github.com/desplega-ai/agent-swarm/blob/19cfd19e1613d30649256f26a528a209e95e12eb/docs-site/content/docs/%28documentation%29/guides/harness-configuration.mdx#L11-L27).
+
+Checked pinned READMEs, licenses, nested terms and setup guides. Finished branch pagination for Loom, Agent Swarm and OMK to reconcile their default tips. Loom advanced during review. The README, license and notice were byte-identical at the new pin. All branch tips for CodeFuse-ChatBot, Mutahunter, Multiagent Debate, Suspicion Agent, Cursor, Claude Engineer, Maestro and Nextpy predate 2026-10-03. Continue and AgentForge had recent commits on cla-signatures and dev respectively. Added 28 reviews. CraftBot, MMClaw, CrewAI, LLM Wiki v2 and AI-Jarvis qualify. Twenty-two fail and KAIRO remains unsure. Totals are 956 candidates, 678 qualifying, 249 failing, 27 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds five documented headless routes without reviewed input bindings. No installations, model calls or benchmark trials.
+
+Resume at **dualverse-ai/station** after **dot-factory/dotfactory**. Of 299 queued, 295 are ahead of the cursor. Retry the four pending IDs when evidence changes. After the queue snapshot, revisit every unresolved census entry and run discovery when the queue is empty. Original discovery sources follow.
+
+- [chesswizard/wizmoni-sdk](https://github.com/search?q=topics%3A%3E0+created%3A%3C2027-01-01+pushed%3A2027-01-01T02%3A13%3A00Z..2027-01-01T02%3A16%3A29Z&type=repositories) · no
+- [clickhouse/loom](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [cline/cline](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [codefuse-ai/codefuse-chatbot](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [codeintegrity-ai/mutahunter](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [composable-models/llm_multiagent_debate](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [compozy/compozy](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [continuedev/continue](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [cordum-io/cordum](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [cr-gjx/suspicion-agent](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [craftos-dev/craftbot](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [crawlscript/mmclaw](https://github.com/CrawlScript/awesome-personal-ai-agents/blob/f31dcca667be676eb526ccaebcf3793ca6e47073/README.md) · yes
+- [crewaiinc/crewai](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [crow-hq/llm-wiki-v2](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [cursor/cursor](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [cygnux-labs/tracekit](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [cynative/cynative](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [databassgit/agentforge](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [dds-solutions/ai-tadpole-os](https://github.com/search?q=topics%3A%3E0+created%3A%3C2027-01-01+pushed%3A2027-01-01T02%3A09%3A30Z..2027-01-01T02%3A12%3A59Z&type=repositories) · no
+- [deepset-ai/haystack](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [deofolgifu/ultron](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · pending, no README or confirmed interface
+- [desplega-ai/agent-swarm](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [devnamikaze/kairo-](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · unsure
+- [dipeshpansuriya/ai-jarvis](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · yes
+- [dipeshpansuriya/timetracker](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · no
+- [dmae97/omk](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [doriandarko/claude-engineer](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [doriandarko/maestro](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [dot-agent/nextpy](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [dot-factory/dotfactory](https://github.com/search?q=%22AI+teammate%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · pending, repository unavailable
