@@ -189,6 +189,7 @@ test("only project-wide license evidence resolves an unknown license", () => {
     "Unconfirmed",
   );
   assert.equal(license(""), "Unconfirmed");
+  assert.equal(license("Dual MIT or Apache-2.0."), "MIT or Apache-2.0");
   assert.equal(
     reviewedLicense({ license: "MIT" }, { reviewed_license: "ISC" }),
     "ISC",
