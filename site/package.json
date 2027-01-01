@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsc --noEmit && node scripts/build.mjs",
+    "build": "tsc --noEmit && node scripts/build.mjs && node scripts/verify.mjs",
     "preview": "vite preview",
     "test": "node --test scripts/*.test.mjs"
   },

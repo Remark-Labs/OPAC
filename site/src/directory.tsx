@@ -203,7 +203,7 @@ export function Directory({ agents, source }: Data) {
             type="search"
             aria-label="Search agents"
             aria-keyshortcuts="/"
-            placeholder="Search agents, repos, or keywords…"
+            placeholder="Search agents or repositories…"
             value={q}
             onChange={(e) => update({ q: e.target.value })}
           />
