@@ -9,7 +9,27 @@ const included = agents.filter((a) => !a.excluded).map((a) => a.repo);
 const targets = new Set();
 function page(path) {
   const html = readFileSync("dist" + path + "index.html", "utf8");
-  assert.ok(html.includes('<script id="appearance">'), path);
+  const appearance = html.match(
+    /<script id="appearance" src="(\/assets\/appearance-[a-f0-9]{16}\.js)"><\/script>/,
+  );
+  assert.ok(appearance, path);
+  assert.equal(
+    readFileSync("dist" + appearance[1], "utf8"),
+    readFileSync("src/appearance.js", "utf8"),
+    path,
+  );
+  for (const [, attrs, body] of html.matchAll(
+    /<script([^>]*)>(.*?)<\/script>/gs,
+  )) {
+    if (attrs === ' type="application/json" id="data"') {
+      assert.ok(!body.includes("<"), path);
+      JSON.parse(body);
+    } else {
+      assert.equal(body, "", path);
+      assert.match(attrs, / src="\/assets\/[\w.-]+\.js"$/, path);
+    }
+  }
+  assert.doesNotMatch(html, /<style\b|<[^>]+\s(?:style|on\w+)=/i, path);
   assert.match(html, /<main id="main"/, path);
   assert.match(html, /<h1[ >]/, path);
   pages++;
@@ -46,7 +66,12 @@ for (const path of ["/", "/directory/", "/compare/"]) {
   );
   for (const a of payload.agents) {
     assert.ok(
-      !("install_command" in a || "uninstall_command" in a || a.setup?.body),
+      !(
+        "install" in a ||
+        "install_command" in a ||
+        "uninstall_command" in a ||
+        a.setup?.body
+      ),
       a.repo,
     );
   }
@@ -105,6 +130,23 @@ for (const a of agents) {
   assert.ok(html.includes('href="https://github.com/' + a.repo + '"'), path);
   assert.ok(html.includes('class="badge ' + a.level + '"'), path);
   assert.equal(html.match(/<script/g)?.length, 1, path);
+  const install = a.level !== "Tested" && a.install;
+  assert.equal(html.includes('data-install=""'), !!install, path);
+  if (install) {
+    assert.ok(html.includes('href="' + install.url + '"'), path);
+    assert.ok(
+      html.includes(
+        "Copied from this project&#x27;s documentation. OPAC has not run it. Read the project&#x27;s own instructions before running anything.",
+      ),
+      path,
+    );
+    assert.equal(
+      html.includes("This command downloads and runs a script in one step."),
+      install.remote,
+      path,
+    );
+    assert.doesNotMatch(html, /<button\b/i, path);
+  }
   if (a.readmeUrl) assert.ok(html.includes('href="' + a.readmeUrl + '"'), path);
   else assert.ok(html.includes("No README revision is recorded."), path);
   if (a.excluded)

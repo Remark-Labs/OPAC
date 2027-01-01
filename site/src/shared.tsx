@@ -51,6 +51,7 @@ export interface Agent {
   missingUninstall?: boolean;
   channels?: string[];
   access?: string[];
+  install?: { text: string; remote: boolean; url: string };
   setup?: { status: string; body?: string; file: string };
 }
 export type Summary = {

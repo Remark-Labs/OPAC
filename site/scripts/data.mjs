@@ -13,6 +13,17 @@ const read = (path) => readFileSync(path, "utf8");
 const csv = (path) =>
   parse(read(path), { columns: true, bom: true, skip_empty_lines: true });
 
+// Preserve line boundaries, expose controls, bidi overrides and lookalikes.
+export function visibleCommand(text) {
+  return text.replace(
+    /[^\x20-\x7e\n]/gu,
+    (char) =>
+      "[U+" +
+      char.codePointAt(0).toString(16).toUpperCase().padStart(4, "0") +
+      "]",
+  );
+}
+
 function activity(row, review, date, days) {
   if ([true, "yes", "true"].includes(row.archived)) return "Archived";
   const committed = review?.committed_at?.slice(0, 10);
@@ -89,6 +100,30 @@ export function loadData(root = "..") {
         review.readme_commit,
         known(review.readme_path) || "README.md",
       );
+    const installUrl =
+      review &&
+      evidenceLink(
+        repo,
+        review.readme_commit,
+        known(review.install_source) ||
+          known(review.readme_path) ||
+          "README.md",
+      );
+    const install =
+      installUrl &&
+      known(review.install_command) &&
+      review.install_command === row.install_command &&
+      typeof row.install_remote_execution === "boolean"
+        ? {
+            text: visibleCommand(review.install_command),
+            remote: row.install_remote_execution,
+            url:
+              installUrl +
+              (review.install_lines?.length
+                ? "#L" + review.install_lines[0]
+                : ""),
+          }
+        : undefined;
     const licenseUrl =
       review?.license_path &&
       evidenceLink(repo, review.readme_commit, review.license_path);
@@ -104,7 +139,8 @@ export function loadData(root = "..") {
       level,
       activity: activity(row, review, reviewedAt, days),
       excluded,
-      setup,
+      setup: setup && { ...setup, body: visibleCommand(setup.body) },
+      install,
       reviewed,
       reviewedAt,
       readmeUrl,

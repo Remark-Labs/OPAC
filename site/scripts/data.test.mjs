@@ -252,3 +252,44 @@ test("the current review array follows permanent IDs through repository renames"
   );
   assert.equal(summary.asOf, review.verified_at);
 });
+
+test("install excerpts require pinned, matching evidence and expose disguised characters", (t) => {
+  const root = fixture(t);
+  const id = "owner/project";
+  const command = "  echo <img>\t\u200B\u202E\u00A0\u0000\u{1F310}\nnext";
+  const row = {
+    id,
+    repo: id,
+    description: "<script>alert(1)</script>",
+    benchmarks: "",
+    install_command: command,
+    install_remote_execution: true,
+  };
+  writeFileSync(root + "/data/agents.json", JSON.stringify([row]));
+  const read = (commit, text = command) => {
+    writeFileSync(
+      root + "/data/reviews.json",
+      JSON.stringify([
+        {
+          id,
+          readme_commit: commit,
+          install_source: "docs/Install here.md",
+          install_lines: [5],
+          install_command: text,
+        },
+      ]),
+    );
+    return loadData(root).agents[0];
+  };
+  const sha = "a".repeat(40);
+  assert.equal(read("main").install, undefined);
+  assert.equal(read(sha, "changed").install, undefined);
+  assert.deepEqual(read(sha).install, {
+    text: "  echo <img>[U+0009][U+200B][U+202E][U+00A0][U+0000][U+1F310]\nnext",
+    remote: true,
+    url:
+      "https://github.com/owner/project/blob/" +
+      sha +
+      "/docs/Install%20here.md#L5",
+  });
+});

@@ -47,6 +47,7 @@ export function generate(
       .map(
         ({
           setup,
+          install,
           channels,
           access,
           reason,
