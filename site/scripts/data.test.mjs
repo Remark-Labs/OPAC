@@ -43,3 +43,20 @@ test("JSON decisions require both review and qualification", (t) => {
   );
   assert.ok(!JSON.stringify(agents).includes("private"));
 });
+test("setup parsing distinguishes untested cards, index conflicts and exclusions", (t) => {
+  const root = fixture(t);
+  mkdirSync(root + "/setups");
+  const path = root + "/setups/x__a.md";
+  const get = () => loadData(root).agents[0];
+  writeFileSync(path, "**Status:** UNTESTED\n\nTESTED");
+  assert.equal(get().level, "Listed");
+  writeFileSync(path, "Status: TESTED\n");
+  assert.equal(get().level, "Tested");
+  writeFileSync(root + "/setups/INDEX.csv", "repo,status\nx/a,UNTESTED\n");
+  assert.equal(get().level, "Listed");
+  writeFileSync(path, "Status: NOT SCRIPTABLE");
+  assert.equal(get().setup.status, "NOT SCRIPTABLE");
+  writeFileSync(path, "Status: DOES NOT QUALIFY\nReason: A memory layer");
+  assert.equal(get().excluded, true);
+  assert.equal(get().reason, "A memory layer");
+});

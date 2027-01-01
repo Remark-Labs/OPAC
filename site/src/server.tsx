@@ -1,6 +1,7 @@
 import { renderToString } from "react-dom/server";
 import { Directory } from "./directory";
-import type { Data } from "./shared";
+import { AgentPage } from "./agent";
+import { url, type Data } from "./shared";
 export function generate(
   { agents, source }: Data,
   write: (page: {
@@ -10,7 +11,23 @@ export function generate(
     props?: Data;
   }) => void,
 ) {
-  const props = { source, agents: agents.filter((a) => !a.excluded) };
+  for (const agent of agents) {
+    write({
+      title: agent.name + " · " + agent.repo,
+      path: url(agent),
+      html: renderToString(<AgentPage a={agent} source={source} />),
+    });
+  }
+  const props = {
+    source,
+    agents: agents
+      .filter((a) => !a.excluded)
+      .map(({ setup, channels, access, reason, reviewedAt, ...rest }) => ({
+        ...rest,
+        reason: "",
+        setup: setup && { status: setup.status, file: setup.file },
+      })),
+  };
   write({
     title: "Open Personal Agents Census",
     path: "/",

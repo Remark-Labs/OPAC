@@ -24,6 +24,7 @@ import {
   number,
   date,
   type Data,
+  url,
 } from "./shared";
 import { Button } from "./components/ui/button";
 
@@ -339,12 +340,14 @@ export function Directory({ agents, source }: Data) {
             {filtered.slice((page - 1) * pageSize, page * pageSize).map((a) => (
               <tr key={a.repo}>
                 <td className="name">
-                  <strong
+                  <a
+                    href={url(a)}
+                    aria-label={a.name + " · " + a.repo}
                     className="block truncate font-semibold"
                     title={a.repo}
                   >
                     {a.name}
-                  </strong>
+                  </a>
                   <span
                     className="block truncate text-secondary text-[13px] mt-0.5"
                     title={a.description}

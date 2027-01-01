@@ -1,3 +1,4 @@
+import { setupReader } from "./setups.mjs";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "csv-parse/sync";
@@ -12,6 +13,7 @@ export function loadData(root = "..") {
   const rows = source.endsWith(".json")
     ? JSON.parse(read(path(source)))
     : csv(path(source));
+  const readSetup = setupReader(path("setups"));
   const seen = new Set();
   const agents = rows.map((row) => {
     const { name, repo, category, description, language, last_push } = row;
@@ -22,11 +24,15 @@ export function loadData(root = "..") {
     )
       throw Error("Invalid or repeated repository " + repo);
     seen.add(repo.toLowerCase());
-    const excluded = row.qualifies === "no";
+    const setup = readSetup(repo);
+    const excluded =
+      row.qualifies === "no" || setup?.status === "DOES NOT QUALIFY";
     const level =
-      !excluded && row.verified === true && row.qualifies === "yes"
-        ? "Verified"
-        : "Listed";
+      !excluded && setup?.status === "TESTED"
+        ? "Tested"
+        : !excluded && row.verified === true && row.qualifies === "yes"
+          ? "Verified"
+          : "Listed";
     const activity = [true, "yes", "true"].includes(row.archived)
       ? "Archived"
       : [true, "yes", "true"].includes(row.live_90d)
@@ -45,14 +51,21 @@ export function loadData(root = "..") {
       level,
       activity,
       excluded,
+      setup,
+      reviewed: row.verified === true,
+      reviewedAt: row.verified_at === "unknown" ? "" : row.verified_at,
+      channels: row.channels?.filter((value) => value !== "unknown"),
+      access: row.access_requested?.filter((value) => value !== "unknown"),
       benchmarks: row.benchmarks
         .split(";")
         .map((x) => x.trim())
         .filter(Boolean),
       reason:
-        row.verified && row.qualifies_reason !== "unknown"
-          ? row.qualifies_reason
-          : "",
+        setup?.status === "DOES NOT QUALIFY"
+          ? setup.reason
+          : row.verified && row.qualifies_reason !== "unknown"
+            ? row.qualifies_reason
+            : "",
     };
   });
   return { source, agents };
