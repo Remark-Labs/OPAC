@@ -545,17 +545,20 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [rongxinzy/rongxinai](https://github.com/rongxinzy/RongxinAI/blob/64e4f737b5b593769afadef51e30a171f68da980/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat/blob/f51585517b0911e8db4d209e3b9e920dd483e63f/README.md#L342) | yes | — | No reviewed input binding |
 | [rtgs2017/nagaagent](https://github.com/RTGS2017/NagaAgent/blob/5d5a297568b1aca4d33991534f26f2f7bf3b0ad7/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [ruc-datalab/deepanalyze](https://github.com/ruc-datalab/DeepAnalyze/blob/afc697a11675c59683b9f6596c3ab3b3d661182a/README.md#L232) | yes | — | No reviewed input binding |
 | [runta-dev/errand](https://github.com/runta-dev/errand/blob/d45fe6d1e8af16cd2537fdad872aa8b387c88184/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rustam-z/hamroh](https://github.com/Rustam-Z/hamroh/blob/3fa9e2f450b4627f3f11a9697b98354f34539a56/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [rustamovakrom/jarvis](https://github.com/RustamovAkrom/JARVIS/blob/a4d4c233a036d607a164e8eee0f9a4e95352ad40/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ryanditko/e.v](https://github.com/Ryanditko/E.V/blob/7bf3eb4c65c41671f04f9af8c4dceb3c7faa74c1/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ryoitabashi/shelly](https://github.com/RYOITABASHI/Shelly/blob/91a76f21cf2ac1eb5068f9565636371ca36cba64/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ryz3nplayz/zwork](https://github.com/Ryz3nPlayZ/zWork/blob/24ff7386813f8b937000eaf1d4f16660a81a08b3/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [s1barit4/jarvis-monarca](https://github.com/S1BARIT4/jarvis-monarca/blob/0e7a1db11095d6805eced870e1675a8fd27e29dc/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [saadkamal/opensky](https://github.com/saadkamal/opensky/blob/5a99f75c46dd0f80e3e13f8b35ebadc15e056ae8/README.md) | no | — | Requires a graphical session |
 | [sadami3066/sora](https://github.com/Sadami3066/Sora/blob/e40e7b6641f7ca25350bf5f30d03114a68118c10/README.md#L133) | yes | — | No reviewed input binding |
 | [salesflare/themachine](https://github.com/Salesflare/TheMachine/blob/4598eff7208df53ae40c46692a36c68ff079a21f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sambuild04/screen-voice-agent](https://github.com/sambuild04/screen-voice-agent/blob/895a18e01c6133dd9eef1f8525da9fb200d58542/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [samukbg/jarvis-live](https://github.com/samukbg/Jarvis-Live/blob/5cebe1350a6b75388b4111c7115b480b6eea4ae0/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness/blob/58d48004631a432ef98278f6ec688afc3b58ca36/README.md#L91) | yes | — | No reviewed input binding |
 | [sarthakguptadev/appubot](https://github.com/sarthakguptadev/AppuBot/blob/4fc30e7f74582c3bcb8db9376a6bd698108a35ba/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win/blob/8640381a1624186d371e8f9292527a67c2aa73cb/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sawyerhood/do-computer](https://github.com/SawyerHood/do-computer/blob/862e73a4dc6c4e913588ec95dd1c33bae24b2377/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -576,15 +579,18 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [shreyvaughn/osmodive](https://github.com/shreyvaughn/osmodive/blob/f1610c9ab19bf012d3051d1bdb077fcf350e88b1/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [shumanhi/nullion](https://github.com/shumanhi/nullion/blob/559ce0d8194e5c3257848077654d02a8bb4e4098/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [shun-shobon/luna-chat](https://github.com/shun-shobon/luna-chat/blob/932400a16499e320281b1e30807ed7cf831dd6cc/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [shuxiachai/academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent/blob/9472a17984db542e359df19aa7d75b5c13749724/README.md#L261) | yes | — | No reviewed input binding |
 | [shuzheng/okbot](https://github.com/shuzheng/okbot/blob/c03704b88db10c05069a927e007f9258127c75a5/README.md#L71) | yes | — | No reviewed input binding |
 | [sibillo-ai/sibillo](https://github.com/sibillo-ai/sibillo/blob/2f01a564e4f9d085ef3ca685915d30c9165b8383/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [siddsachar/row-bot](https://github.com/siddsachar/row-bot/blob/7d02a25651a8c4abb89e5ca778dcd9195076caa8/README.md#L209) | yes | — | No reviewed input binding |
+| [significant-gravitas/autogpt](https://github.com/Significant-Gravitas/AutoGPT/blob/edff263e4147497a0dd4454121bb7add60135c29/README.md) | yes | — | No reviewed input binding |
 | [sii-holos/synergy](https://github.com/SII-Holos/synergy/blob/049480f6fb33ad5056ed3179c5d4b9036a4a592e/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [simonschubert/kai](https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [simpleyyt/ai-manus](https://github.com/Simpleyyt/ai-manus/blob/6d3f298015bff864ffac9a9f27d6b2a799e48e4e/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [simular-ai/agent-s](https://github.com/simular-ai/Agent-S/blob/09c7d7b02d2e05421b8dd4fdd060f73bbb4678fd/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sipeed/picoclaw](https://github.com/sipeed/picoclaw/blob/bbf6893ca7afad27f1d00a0f5a45982a549c6ed6/README.md) | yes | Claw-Eval CLI | Binding untested, model and cap pending |
 | [skydivelight/skydivelight](https://github.com/skydivelight/SkydiveLight/blob/bbde0216af2f217e49856f5e058f793c2f0db7cb/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [skyvern-ai/skyvern](https://github.com/Skyvern-AI/skyvern/blob/f751ca71e716da578a3f67f3d74afb229c5b99cd/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sliamh11/deus](https://github.com/sliamh11/Deus/blob/2f24c38a2ae42d3161492f0729975b286452f4b4/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [slim-hady/jarvis](https://github.com/Slim-Hady/Jarvis/blob/86ac6e09bcd442adfe8503ee7b9c73150d06ac5c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [smartstudio/baize-bot](https://github.com/SmartStudio/baize-bot/blob/c33729ae8dec4bd92eccc67a8f41570aa383d695/README.md) | unknown | — | Screen-free operation unconfirmed |
