@@ -1,0 +1,31 @@
+# README review of the census
+
+The 2027-01-01 UTC snapshot covers all 860 candidates. **656 qualify under the [inclusion rules](INCLUSION.md)** based on documentation, licensing and repository activity. No installations were tested.
+
+| Review stage | Candidates | Qualify | Fail | Reviewed but unsure | No README | Category corrections | Confirmed rebrands |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Top 50 by stars](PILOT.md) | 50 | 39 | 9 | 2 | 0 | 7 | 0 |
+| Remaining candidates | 810 | 617 | 164 | 27 | 2 | 139 | 0 |
+| Total | 860 | 656 | 173 | 29 | 2 | 146 | 0 |
+
+The website data has 31 rows with `qualifies: "unsure"`. Filter on `verified` to distinguish the 29 inconclusive reviews from the [two missing READMEs](blocked.md). The category counts overlap the decisions. Of the 146 supported corrections, 118 concern qualifying agents. The original categories remain intact in both the CSV and website data.
+
+## How to inspect a decision
+
+Find the exact repository key in [reviews.json](../data/reviews.json). The record gives the decision, reviewed category, source revision and activity commit. The [schema](SCHEMA.md) explains how to turn each revision and path into a GitHub link. For example, the [Claktory README](https://github.com/claktory/claktory/blob/f48c0559cef522ce92adcac1ec34259356308211/README.md) distinguishes released binaries from private source. A public download alone does not satisfy the open-source rule.
+
+The review used automated text searches to identify setup sections, interface names and permission references, followed by targeted inspection of relevant passages. The longer batch used README excerpts and targeted lookups, not a line-by-line manual audit of every file. Channel and access lists give documented examples. A matching line can describe an optional integration, a prerequisite or a platform-specific permission. Treat them as leads for checking the source. Unknown means evidence was insufficient.
+
+Of the 656 qualifying agents, **552 have a documented installation command or setup excerpt and 29 have a removal command**. Some projects distribute downloads instead. Commands are untrusted text, may require extra setup, and can download changing content or need sensitive permissions. Consult the pinned source and inspect any scripts before use. A recorded command carries no security or compatibility guarantee.
+
+## Activity and identity
+
+Seven repositories had no branch tip within the inclusive 90-day window. For 24 others the review records an alternate branch as activity evidence, including 17 Dependabot branches. Some projects fail more than one condition. See the [dated decisions](decisions.md) for how automated commits and license terms were treated.
+
+No two rows were confirmed as the same product under different names. That leaves several relationships worth distinguishing.
+
+- CopilotKit's OpenDots and OpenFuse became interface skins for OpenBot. Both remain in the audit history and fail the standalone-agent rule.
+- [OpenSuperBot](https://github.com/wolfqing/OpenSuperBot/blob/36cb5eeed1d9766454b7b7c72b2c1a448fc70ca7/README.md) previously used the name OpenGrokBot. The separate [nickylin/OpenGrokBot](https://github.com/nickylin/OpenGrokBot/blob/3ee82dfdbf9d8842b12414823e8277571e20ee9e/README.md) entry has a different owner. The name alone does not establish identity.
+- [Studio1-OSS/OpenDuet](https://github.com/Studio1-OSS/OpenDuet/blob/d0427239699dfe2d4609b0d2c93161ce0e425f18/README.md) and [Studio1-OSS/OpenCrewBot](https://github.com/Studio1-OSS/OpenCrewBot/blob/4784e3abd96fc62ac5fd7a08f025102771a5bbaa/README.md) share setup text and examples. Their recorded histories are separate and neither README confirms a rename.
+
+This is a dated review of the original candidate set. It cannot establish how many qualifying agents were omitted during discovery, especially among newer or less-starred projects.

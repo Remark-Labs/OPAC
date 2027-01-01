@@ -1,6 +1,6 @@
 # OPAC verification pilot
 
-On 2027-01-01 UTC, we reviewed the 50 highest-starred repositories in the original CSV, from OpenClaw (397,211 stars) through Yao (8,421). The other 810 candidates remain unreviewed. This popularity-selected sample cannot estimate the error rate for the whole census.
+On 2027-01-01 UTC, we reviewed the 50 highest-starred repositories in the original CSV, from OpenClaw (397,211 stars) through Yao (8,421). The [full review](CENSUS.md) covers the subsequent work on the other 810 candidates. This popularity-selected sample cannot estimate the error rate for the whole census.
 
 **39 qualify, 9 fail and 2 remain unresolved.** Seven original categories have a supported correction. No rebrand of another census entry was confirmed. Category corrections overlap inclusion decisions.
 
