@@ -1,10 +1,10 @@
-import { ArrowUpRight } from "lucide-react";
 import {
   Badge,
   categories,
   CategoryLabel,
   Layout,
   levels,
+  date,
   number,
   root,
   type Category,
@@ -27,78 +27,86 @@ const descriptions: Record<Category, string> = {
 };
 const definitions = {
   Listed:
-    "Found through search and screened by description. Inclusion is still unconfirmed.",
+    "Found by search and judged from its description alone. Projects with an inconclusive review keep this label.",
   Verified:
-    "A reviewer read the README and confirmed that the project meets the inclusion rule.",
-  Tested:
-    "The setup steps ran in a clean container. Results may differ on your machine.",
+    "An AI agent read the project’s README and license and found that it meets the inclusion rule. No person has checked it. OPAC has not installed or run the software.",
+  Tested: "The setup steps ran in a clean container.",
 };
-export function About({ agents, source, levelTotals }: Data) {
-  const included = agents.filter((a) => !a.excluded);
-  const unresolved = included.filter(
-    (a) => a.reviewed && a.level === "Listed",
-  ).length;
+export function About({ summary, levelTotals }: Data) {
   return (
-    <Layout source={source} active="About">
+    <Layout summary={summary} active="About">
       <article className="reference">
         <h1>About the census</h1>
         <p className="intro">
-          The Open Personal Agents Census is a Remark Labs project to document
-          what personal AI agents can do and how to set them up.
+          The Open Personal Agents Census (OPAC) is a directory of open-source
+          personal AI agents maintained by Remark Labs. It shows what each agent
+          does, how to set it up and what evidence supports the listing.
         </p>
         <div className="reference-grid">
           <div className="sections">
             <section>
-              <h2>What qualifies?</h2>
-              <p>A project must meet all four conditions.</p>
-              <ol className="list-decimal pl-5 mt-4 space-y-3">
+              <h2>What gets in</h2>
+              <p>
+                The{" "}
+                <a
+                  className="source"
+                  href={root + "/blob/main/docs/INCLUSION.md"}
+                >
+                  inclusion rule
+                </a>{" "}
+                requires all of the following.
+              </p>
+              <ul className="list-disc pl-5 mt-4 space-y-3">
                 <li>
-                  <strong>Open source.</strong> The code needed to run the agent
-                  has an open-source license.
+                  <strong>Open source.</strong> An open-source license must
+                  cover the code needed to run the agent. The agent may use a
+                  paid model provider.
                 </li>
                 <li>
                   <strong>Usable without programming.</strong> You can install
-                  it and give it a task. Shell commands and configuration are
-                  fine.
+                  it and give it a task. Building from source, running
+                  documented commands, adding credentials and editing settings
+                  are fine. You shouldn’t have to write the agent yourself.
                 </li>
                 <li>
-                  <strong>Personal or general-purpose work.</strong> It can do
-                  things like manage a calendar or research a question. Coding
-                  alone is outside scope.
+                  <strong>Personal or general-purpose work.</strong> The agent
+                  can manage a calendar, research a question or operate an app,
+                  for example. Tools aimed primarily at software development
+                  fall outside the census.
                 </li>
                 <li>
-                  <strong>Recent activity.</strong> A commit landed in the 90
-                  days leading up to review, on any branch.
+                  <strong>Recent activity.</strong>{" "}
+                  {summary.days ? (
+                    <>
+                      A commit must fall within the {summary.days} days before
+                      review, including the cutoff date.
+                    </>
+                  ) : (
+                    "The project must have a recent commit."
+                  )}{" "}
+                  A push or release alone is insufficient.
                 </li>
-              </ol>
+              </ul>
             </section>
             <section>
-              <h2>How we found entries</h2>
-              <p>
-                We searched GitHub and followed curated lists. We screened
-                repository descriptions in several rounds and assigned each
-                candidate a category based on its main use.
-              </p>
-              <p>
-                The source contains {number(agents.length)} candidates. The
-                directory includes {number(included.length)} of them.{" "}
-                {unresolved > 0 && (
-                  <>
-                    For {number(unresolved)}, a reviewer still needs evidence to
-                    confirm inclusion.
-                  </>
-                )}
-              </p>
-              <a
-                href={root + "/blob/main/data/agents.csv"}
-                className="source mt-4"
-              >
-                Original search results <ArrowUpRight size={15} />
-              </a>
+              <h2>Categories</h2>
+              <p>Each agent’s category reflects how people primarily use it.</p>
+              <dl className="rows">
+                {(Object.keys(categories) as Category[]).map((key) => (
+                  <div key={key}>
+                    <dt>
+                      <a href={"/directory/?category=" + key}>
+                        <CategoryLabel value={key} />
+                      </a>
+                    </dt>
+                    <dd>{descriptions[key]}</dd>
+                  </div>
+                ))}
+              </dl>
             </section>
           </div>
-          <aside>
-            <h2>Verification levels</h2>
+          <aside id="labels" tabIndex={-1}>
+            <h2>What each label means</h2>
             {levels.map((level) => (
               <div key={level} className="py-4 border-b">
                 <div className="flex items-center justify-between">
@@ -112,27 +120,139 @@ export function About({ agents, source, levelTotals }: Data) {
                 <p className="mt-2">{definitions[level]}</p>
               </div>
             ))}
-            <p className="mt-4">
-              Each entry counts once. README review does not test installation.
-              No level guarantees safety or benchmark performance.
-            </p>
+            <div className="py-4 border-b">
+              <strong className="font-medium">Stale</strong>
+              <p className="mt-2">
+                {summary.days ? (
+                  <>
+                    No commit in the last {summary.days} days as of the review
+                    date.
+                  </>
+                ) : (
+                  "No recent commit was found."
+                )}
+              </p>
+            </div>
+            <div className="pt-4">
+              <strong className="font-medium">Unconfirmed license</strong>
+              <p className="mt-2">
+                The review found no license file or clear statement establishing
+                the license for the agent.
+              </p>
+            </div>
           </aside>
         </div>
-        <section className="pt-6 border-t">
-          <h2>Seven categories</h2>
-          <dl className="rows">
-            {(Object.keys(categories) as Category[]).map((key) => (
-              <div key={key}>
-                <dt>
-                  <a href={"/directory/?category=" + key}>
-                    <CategoryLabel value={key} />
-                  </a>
-                </dt>
-                <dd>{descriptions[key]}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
+        <div className="sections max-w-3xl">
+          <section>
+            <h2>Where the data comes from</h2>
+            <p>
+              We find projects through GitHub searches and curated lists. AI
+              agents review each available README at a pinned revision and check
+              the license and commit history. Each reviewed project page links
+              to the README as it appeared at that revision.
+            </p>
+            <p>
+              Browse the{" "}
+              <a
+                className="source"
+                href={root + "/blob/main/data/reviews.json"}
+              >
+                review records
+              </a>{" "}
+              for the evidence behind each decision, including{" "}
+              <a href="/exclusions/" className="source">
+                exclusions
+              </a>
+              .
+            </p>
+          </section>
+          <section>
+            <h2>What OPAC does not do</h2>
+            <p>
+              OPAC does not install or run projects as part of listing or
+              verification. It does not audit or endorse any project. Agents can
+              ask for access to your email, files, shell or screen. Read the
+              project’s own documentation before installing it.
+            </p>
+          </section>
+          <section>
+            <h2>Install commands</h2>
+            <p>
+              OPAC copies install commands from each project’s documentation.
+              Treat them as unverified unless the entry is marked Tested. Only
+              then has OPAC run the setup steps in a clean container.
+            </p>
+          </section>
+          <section>
+            <h2>Licenses and credits</h2>
+            <p>
+              The repository’s{" "}
+              <a className="source" href={root + "/blob/main/LICENSE"}>
+                MIT License
+              </a>{" "}
+              covers the OPAC software and associated documentation. The
+              repository specifies no separate license for the census data.
+              Descriptions and metadata come from each project’s public
+              repository and remain under that project’s terms.
+            </p>
+            <p>
+              Project names and marks belong to their owners. OPAC is not
+              affiliated with any listed project.
+            </p>
+            <p>
+              Fontsource supplies Inter under the{" "}
+              <a className="source" href="https://openfontlicense.org/">
+                SIL Open Font License
+              </a>
+              .{" "}
+              <a className="source" href="https://lucide.dev/license">
+                Lucide icons
+              </a>{" "}
+              use the ISC license, with Feather-derived icons under MIT. The
+              GitHub mark belongs to GitHub.
+            </p>
+            <p>
+              React, React DOM, Tailwind CSS, shadcn/ui, Radix Slot, clsx,
+              tailwind-merge, csv-parse, Vite, its React and Tailwind plugins,
+              and Prettier use the MIT license. Class Variance Authority,
+              TypeScript and Playwright use the{" "}
+              <a
+                className="source"
+                href="https://www.apache.org/licenses/LICENSE-2.0"
+              >
+                Apache License
+              </a>
+              .
+            </p>
+          </section>
+          <section>
+            <h2>Privacy</h2>
+            <p>
+              OPAC collects no personal data and uses no analytics or tracking
+              cookies. Your browser stores your appearance preference and
+              filters the directory locally. Searches and comparisons can appear
+              in page URLs, which the hosting provider receives when you load
+              them.
+            </p>
+          </section>
+          <section>
+            <h2>How to cite OPAC</h2>
+            <p>
+              Remark Labs. <cite>Open Personal Agents Census (OPAC).</cite>{" "}
+              {summary.asOf ? (
+                <>
+                  Data as of{" "}
+                  <time dateTime={summary.asOf}>{date(summary.asOf)}</time>.
+                </>
+              ) : (
+                "Data date unavailable."
+              )}{" "}
+              <a href="https://opencensus.dev/" className="source">
+                https://opencensus.dev/
+              </a>
+            </p>
+          </section>
+        </div>
       </article>
     </Layout>
   );

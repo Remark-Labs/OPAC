@@ -101,7 +101,7 @@ function Select({
     </label>
   );
 }
-export function Directory({ agents, source, levelTotals }: Data) {
+export function Directory({ agents, summary, levelTotals }: Data) {
   const [comparing, setComparing] = useState(false);
   const [picked, setPicked] = useState<string[]>([]);
   const [state, setState] = useState(defaults);
@@ -151,12 +151,12 @@ export function Directory({ agents, source, levelTotals }: Data) {
   }
   const filteredBy = !!(q || category || level || license || min);
   return (
-    <Layout source={source} active="Directory">
+    <Layout summary={summary} active="Directory">
       <section className="hero">
         <div>
           <h1>Agent directory</h1>
           <p className="intro">
-            Search and compare {number(agents.length)} open-source personal AI
+            Search and compare {number(summary.count)} open-source personal AI
             agents.
           </p>
           {levelTotals && (
@@ -270,10 +270,10 @@ export function Directory({ agents, source, levelTotals }: Data) {
           {comparing &&
             (picked.length ? (
               <a className="text-primary font-medium" href={compareUrl(picked)}>
-                Compare ({picked.length}/4)
+                Compare ({picked.length}/{summary.compareLimit})
               </a>
             ) : (
-              <span role="status">Select up to 4</span>
+              <span role="status">Select up to {summary.compareLimit}</span>
             ))}
         </div>
         <label className="relative inline-flex items-center gap-1 lg:hidden">
@@ -362,7 +362,8 @@ export function Directory({ agents, source, levelTotals }: Data) {
                         aria-label={"Compare " + a.repo}
                         checked={picked.includes(a.repo)}
                         disabled={
-                          picked.length === 4 && !picked.includes(a.repo)
+                          picked.length === summary.compareLimit &&
+                          !picked.includes(a.repo)
                         }
                         onChange={(e) =>
                           setPicked(

@@ -1,10 +1,31 @@
 import { setupReader } from "./setups.mjs";
+import {
+  evidenceLink,
+  exclusionGroup,
+  firstSentence,
+  known,
+  reviewedLicense,
+} from "./reviews.mjs";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "csv-parse/sync";
 const read = (path) => readFileSync(path, "utf8");
 const csv = (path) =>
   parse(read(path), { columns: true, bom: true, skip_empty_lines: true });
+
+function activity(row, review, date, days) {
+  if ([true, "yes", "true"].includes(row.archived)) return "Archived";
+  const committed = review?.committed_at?.slice(0, 10);
+  if (committed && date && days) {
+    const cutoff = new Date(date);
+    cutoff.setUTCDate(cutoff.getUTCDate() - days);
+    return committed < cutoff.toISOString().slice(0, 10) ? "Stale" : "Active";
+  }
+  const flag = row["live_" + days + "d"];
+  if ([true, "yes", "true"].includes(flag)) return "Active";
+  return [false, "no", "false"].includes(flag) ? "Stale" : "Unknown";
+}
+
 export function loadData(root = "..") {
   const path = (name) => join(root, name);
   const source = existsSync(path("data/agents.json"))
@@ -13,10 +34,23 @@ export function loadData(root = "..") {
   const rows = source.endsWith(".json")
     ? JSON.parse(read(path(source)))
     : csv(path(source));
+  const reviewsFile = path("data/reviews.json");
+  const reviews = new Map(
+    Object.entries(
+      existsSync(reviewsFile) ? JSON.parse(read(reviewsFile)) : {},
+    ).map(([repo, v]) => [repo.toLowerCase(), v]),
+  );
   const readSetup = setupReader(path("setups"));
   const seen = new Set();
+  // The activity window is part of the census field name.
+  const days =
+    Number(
+      Object.keys(rows[0] ?? {})
+        .join(" ")
+        .match(/\blive_(\d+)d\b/)?.[1],
+    ) || null;
   const agents = rows.map((row) => {
-    const { name, repo, category, description, language, last_push } = row;
+    const { name, repo, description, language, last_push } = row;
     if (
       !/^[\w.-]+\/[\w.-]+$/.test(repo) ||
       repo.split("/").some((s) => /^\.+$/.test(s)) ||
@@ -24,57 +58,94 @@ export function loadData(root = "..") {
     )
       throw Error("Invalid or repeated repository " + repo);
     seen.add(repo.toLowerCase());
+    const review = reviews.get(repo.toLowerCase());
     const setup = readSetup(repo);
-    const excluded =
-      row.qualifies === "no" || setup?.status === "DOES NOT QUALIFY";
+    const reviewed = !!review || row.verified === true;
+    const qualifies = review?.qualifies ?? row.qualifies ?? "unsure";
+    const excluded = qualifies === "no" || setup?.status === "DOES NOT QUALIFY";
     const level =
       !excluded && setup?.status === "TESTED"
         ? "Tested"
-        : !excluded && row.verified === true && row.qualifies === "yes"
+        : !excluded && reviewed && qualifies === "yes"
           ? "Verified"
           : "Listed";
-    const activity = [true, "yes", "true"].includes(row.archived)
-      ? "Archived"
-      : [true, "yes", "true"].includes(row.live_90d)
-        ? "Active"
-        : "Stale";
+    const reviewedAt = known(review?.verified_at) || known(row.verified_at);
+    const reviewReason =
+      known(review?.qualifies_reason) || known(row.qualifies_reason);
+    const reason =
+      excluded && qualifies !== "no"
+        ? setup.reason || ""
+        : reviewReason || setup?.reason || "";
+    const readmeUrl =
+      review &&
+      evidenceLink(
+        repo,
+        review.readme_commit,
+        known(review.readme_path) || "README.md",
+      );
+    const licenseUrl =
+      review?.license_path &&
+      evidenceLink(repo, review.readme_commit, review.license_path);
     return {
       name,
       repo,
-      category,
+      category: known(review?.reviewed_category) || row.category,
       description: description.trim(),
       language,
       last_push,
       stars: Number(row.stars),
-      license:
-        row.license === "CHECK" || !row.license ? "Unconfirmed" : row.license,
+      license: reviewedLicense(row, review),
       level,
-      activity,
+      activity: activity(row, review, reviewedAt, days),
       excluded,
       setup,
-      reviewed: row.verified === true,
-      reviewedAt: row.verified_at === "unknown" ? "" : row.verified_at,
-      channels: row.channels?.filter((value) => value !== "unknown"),
-      access: row.access_requested?.filter((value) => value !== "unknown"),
+      reviewed,
+      reviewedAt,
+      readmeUrl,
+      licenseUrl,
+      reason,
+      exclusion: excluded
+        ? { group: exclusionGroup(reason), sentence: firstSentence(reason) }
+        : undefined,
+      unsure: qualifies === "unsure",
+      unknownHeadless: !known(review?.headless ?? row.headless),
+      missingUninstall: !known(
+        review?.uninstall_command ?? row.uninstall_command,
+      ),
+      channels: (review?.channels ?? row.channels)?.filter(known),
+      access: (review?.access_requested ?? row.access_requested)?.filter(known),
       benchmarks: row.benchmarks
         .split(";")
         .map((x) => x.trim())
         .filter(Boolean),
-      reason:
-        setup?.status === "DOES NOT QUALIFY"
-          ? setup.reason
-          : row.verified && row.qualifies_reason !== "unknown"
-            ? row.qualifies_reason
-            : "",
     };
   });
-  return { source, agents, levelTotals: visibleLevelTotals(agents) };
+  const included = agents.filter((a) => !a.excluded);
+  const categoryTotals = {};
+  for (const a of included)
+    categoryTotals[a.category] = (categoryTotals[a.category] ?? 0) + 1;
+  const summary = {
+    source,
+    days,
+    asOf:
+      agents
+        .map((a) => a.reviewedAt)
+        .filter(Boolean)
+        .sort()
+        .at(-1) || null,
+    totals: levelCounts(agents),
+    count: included.length,
+    compareLimit: Math.min(4, included.length),
+    categoryTotals,
+  };
+  return { agents, summary, levelTotals: visibleLevelTotals(summary.totals) };
 }
 
-export function visibleLevelTotals(agents) {
+export function levelCounts(agents) {
   const totals = { Listed: 0, Verified: 0, Tested: 0 };
-  for (const agent of agents) {
-    if (!agent.excluded) totals[agent.level]++;
-  }
+  for (const agent of agents) if (!agent.excluded) totals[agent.level]++;
+  return totals;
+}
+export function visibleLevelTotals(totals) {
   return Object.values(totals).every((count) => count >= 100) ? totals : null;
 }

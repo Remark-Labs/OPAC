@@ -7,6 +7,7 @@ import {
 } from "lucide-react";
 import {
   type Agent,
+  type Summary,
   Layout,
   Badge,
   CategoryLabel,
@@ -54,17 +55,26 @@ function Setup({ a }: { a: Agent }) {
     </section>
   );
 }
-export function AgentPage({ a, source }: { a: Agent; source: string }) {
+export function AgentPage({ a, summary }: { a: Agent; summary: Summary }) {
   const facts = [
     ["Category", <CategoryLabel value={a.category} />],
     ["Stars", number(a.stars)],
-    ["License", a.license],
+    [
+      "License",
+      a.licenseUrl ? (
+        <a className="text-primary hover:underline" href={a.licenseUrl}>
+          {a.license}
+        </a>
+      ) : (
+        a.license
+      ),
+    ],
     ["Language", a.language || "Unknown"],
     ["Activity", a.activity],
     ["Last push", date(a.last_push)],
   ] as const;
   return (
-    <Layout source={source} active={a.excluded ? "Exclusions" : "Directory"}>
+    <Layout summary={summary} active={a.excluded ? "Exclusions" : "Directory"}>
       <article className="details">
         <a
           className="inline-flex items-center gap-2 text-secondary mb-8"
@@ -93,8 +103,10 @@ export function AgentPage({ a, source }: { a: Agent; source: string }) {
               ))}
             </dl>
             <p className="text-xs text-secondary mt-4 leading-5">
-              Activity reflects the census’s 90-day window. A push alone does
-              not establish a recent commit.
+              {summary.days && (
+                <>Activity reflects the {summary.days}-day window at review. </>
+              )}{" "}
+              A push alone does not establish a recent commit.
             </p>
           </aside>
           <div className="sections">
@@ -115,11 +127,22 @@ export function AgentPage({ a, source }: { a: Agent; source: string }) {
                       ? "The project was reviewed against the inclusion rule."
                       : "This listing is based on the repository description. The README has not been checked.")}
               </p>
-              {a.reviewedAt && (
-                <p className="text-[13px]">
-                  README reviewed {date(a.reviewedAt)}
-                </p>
-              )}
+              <p className="text-[13px]">
+                {a.reviewedAt && (
+                  <>
+                    Reviewed{" "}
+                    <time dateTime={a.reviewedAt}>{date(a.reviewedAt)}</time>{" "}
+                    ·{" "}
+                  </>
+                )}
+                {a.readmeUrl ? (
+                  <a className="source" href={a.readmeUrl}>
+                    README at reviewed revision <ArrowUpRight size={14} />
+                  </a>
+                ) : (
+                  "No README revision is recorded."
+                )}
+              </p>
               {!!a.channels?.length && (
                 <p>
                   <strong>Interfaces</strong> · {a.channels.join(", ")}

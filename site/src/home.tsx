@@ -170,9 +170,9 @@ function CensusSearch({ agents }: Pick<Data, "agents">) {
   );
 }
 
-export function Home({ agents, source, levelTotals }: Data) {
+export function Home({ agents, summary, levelTotals }: Data) {
   return (
-    <Layout source={source} active="Home">
+    <Layout summary={summary} active="Home">
       <section className="landing">
         <img className="landing-art" src="/search-art.svg" alt="" />
         {levelTotals && (
@@ -189,9 +189,19 @@ export function Home({ agents, source, levelTotals }: Data) {
         )}
         <h1>Open Personal Agents Census</h1>
         <p>
-          Explore {number(agents.length)} open-source personal AI agents, what
+          Explore {number(summary.count)} open-source personal AI agents, what
           they do, and how to set them up.
         </p>
+        <span className="text-secondary mt-2">
+          Learn what{" "}
+          <a
+            className="text-primary hover:underline underline-offset-4"
+            href="/about/#labels"
+          >
+            Listed, Verified and Tested
+          </a>{" "}
+          mean.
+        </span>
         <CensusSearch agents={agents} />
         <div className="category-links">
           {(Object.keys(categories) as Category[]).map((key) => {
@@ -200,9 +210,7 @@ export function Home({ agents, source, levelTotals }: Data) {
               <a key={key} href={directoryPath + "?category=" + key}>
                 <Icon size={16} />
                 {name}
-                <span>
-                  {number(agents.filter((a) => a.category === key).length)}
-                </span>
+                <span>{number(summary.categoryTotals[key] ?? 0)}</span>
               </a>
             );
           })}

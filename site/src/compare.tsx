@@ -38,7 +38,7 @@ const fields: [string, (a: Agent) => ReactNode][] = [
     ),
   ],
 ];
-export function Compare({ agents, source }: Data) {
+export function Compare({ agents, summary }: Data) {
   const [selected, setSelected] = useState<Agent[]>([]);
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
@@ -50,7 +50,7 @@ export function Compare({ agents, source }: Data) {
       const repos = new URLSearchParams(location.search).getAll("agent");
       const matches = [...new Set(repos)]
         .flatMap((repo) => agents.find((a) => a.repo === repo) ?? [])
-        .slice(0, 4);
+        .slice(0, summary.compareLimit);
       setSelected(matches);
       setOpen(false);
       setQuery("");
@@ -58,7 +58,7 @@ export function Compare({ agents, source }: Data) {
     read();
     addEventListener("popstate", read);
     return () => removeEventListener("popstate", read);
-  }, [agents]);
+  }, [agents, summary.compareLimit]);
   function change(next: Agent[]) {
     setSelected(next);
     setOpen(false);
@@ -83,22 +83,23 @@ export function Compare({ agents, source }: Data) {
     )
     .slice(0, 10);
   return (
-    <Layout source={source} active="Compare">
+    <Layout summary={summary} active="Compare">
       <article className="pt-10 sm:pt-14">
         <h1>Compare agents</h1>
         <p className="intro">
-          Choose up to four agents. Share the page URL to keep this comparison.
+          Choose up to {summary.compareLimit} agents. Share the page URL to keep
+          this comparison.
         </p>
         <div className="flex flex-wrap items-center gap-3 mt-7 mb-5">
           <span role="status" className="text-secondary mr-auto">
-            {selected.length} of 4 selected
+            {selected.length} of {summary.compareLimit} selected
           </span>
           {selected.length > 0 && (
             <Button variant="ghost" ref={clear} onClick={() => change([])}>
               Clear all
             </Button>
           )}
-          {selected.length > 0 && selected.length < 4 && (
+          {selected.length > 0 && selected.length < summary.compareLimit && (
             <Button
               ref={add}
               aria-expanded={open}

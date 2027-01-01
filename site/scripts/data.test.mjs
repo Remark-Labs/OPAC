@@ -1,7 +1,8 @@
 import test from "node:test";
+import { reviewedLicense, evidenceLink, exclusionGroup } from "./reviews.mjs";
 import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
-import { loadData, visibleLevelTotals } from "./data.mjs";
+import { loadData, levelCounts, visibleLevelTotals } from "./data.mjs";
 function fixture(t) {
   const root = mkdtempSync("./.fixture-");
   t.after(() => rmSync(root, { recursive: true, force: true }));
@@ -76,23 +77,142 @@ test("exclusions carry inline or indexed reasons", (t) => {
 });
 
 test("level totals appear together only at 100 included agents per level", () => {
+  const headlines = (agents) => visibleLevelTotals(levelCounts(agents));
   const totals = { Listed: 100, Verified: 100, Tested: 100 };
   const agents = Object.keys(totals).flatMap((level) =>
     Array.from({ length: 100 }, () => ({ level })),
   );
-  assert.deepEqual(visibleLevelTotals(agents), totals);
+  assert.deepEqual(headlines(agents), totals);
   for (const level of Object.keys(totals)) {
     const agent = agents.find((a) => a.level === level);
     agent.excluded = true;
-    assert.equal(visibleLevelTotals(agents), null);
+    assert.equal(headlines(agents), null);
     agent.excluded = false;
   }
-  assert.equal(
-    visibleLevelTotals(agents.filter((a) => a.level !== "Tested")),
-    null,
-  );
-  assert.deepEqual(visibleLevelTotals([...agents, { level: "Listed" }]), {
+  assert.equal(headlines(agents.filter((a) => a.level !== "Tested")), null);
+  assert.deepEqual(headlines([...agents, { level: "Listed" }]), {
     ...totals,
     Listed: 101,
   });
+});
+
+test("review corrections, cutoff and snapshot use repository identity and UTC dates", (t) => {
+  const root = fixture(t);
+  const base = {
+    name: "same",
+    stars: 5,
+    category: "desktop",
+    license: "CHECK",
+    description: "Agent",
+    benchmarks: "",
+    live_90d: "yes",
+    verified_at: "unknown",
+  };
+  const rows = ["a", "b", "c"].map((name) => ({ ...base, repo: "X/" + name }));
+  const sha = "a".repeat(64);
+  const reviews = {
+    "x/A": {
+      qualifies: "yes",
+      verified_at: "2027-01-01",
+      committed_at: "2026-10-03T00:00:00Z",
+      reviewed_category: "phone",
+      readme_path: "docs/My README.md",
+      readme_commit: sha,
+      license_path: "LICENSE",
+      evidence_notes: "License text identifies Apache-2.0. See documentation.",
+      headless: "no",
+      uninstall_command: "example",
+    },
+    "x/b": {
+      qualifies: "no",
+      verified_at: "2027-01-02",
+      committed_at: "2026-10-03T23:59:59Z",
+      reviewed_category: "unknown",
+      qualifies_reason:
+        "The latest branch tip predates the cutoff. Follow-up evidence.",
+      readme_commit: "b".repeat(40),
+    },
+  };
+  writeFileSync(root + "/data/agents.json", JSON.stringify(rows));
+  writeFileSync(root + "/data/reviews.json", JSON.stringify(reviews));
+  const {
+    agents: [a, b, c],
+    summary,
+    levelTotals,
+  } = loadData(root);
+  assert.equal(levelTotals, null);
+  assert.deepEqual(summary.totals, { Listed: 1, Verified: 1, Tested: 0 });
+  assert.deepEqual(summary.categoryTotals, { desktop: 1, phone: 1 });
+  assert.equal(summary.asOf, "2027-01-02");
+  assert.equal(summary.count, 2);
+  assert.equal(
+    a.readmeUrl,
+    "https://github.com/X/a/blob/" + sha + "/docs/My%20README.md",
+  );
+  assert.equal(a.licenseUrl, "https://github.com/X/a/blob/" + sha + "/LICENSE");
+  assert.equal(a.license, "Apache-2.0");
+  assert.equal(a.activity, "Active");
+  assert.equal(a.unknownHeadless, false);
+  assert.equal(a.missingUninstall, false);
+  assert.equal(b.category, "desktop");
+  assert.equal(b.activity, "Stale");
+  assert.equal(b.exclusion.group, "No recent commit");
+  assert.equal(
+    b.exclusion.sentence,
+    "The latest branch tip predates the cutoff.",
+  );
+  assert.ok(b.readmeUrl.endsWith("/README.md"));
+  assert.equal(c.readmeUrl, undefined);
+  assert.equal(c.reviewedAt, "");
+  assert.ok(c.unsure && c.missingUninstall && c.unknownHeadless);
+});
+
+test("only project-wide license evidence resolves an unknown license", () => {
+  const license = (notes) =>
+    reviewedLicense(
+      { license: "CHECK" },
+      { evidence_notes: notes, license_path: "LICENSE" },
+    );
+  assert.equal(license("LICENSE contains the MIT grant."), "MIT");
+  assert.equal(
+    license("LICENSE separates MIT code from Google OAuth credentials."),
+    "MIT",
+  );
+  assert.equal(license("README declares MIT. No separate file."), "MIT");
+  assert.equal(
+    license("License text identifies AGPL-3.0 option."),
+    "AGPL-3.0 option",
+  );
+  assert.equal(license("The desktop client is MIT licensed."), "Unconfirmed");
+  assert.equal(
+    license("README declares MIT for the plugin only."),
+    "Unconfirmed",
+  );
+  assert.equal(license(""), "Unconfirmed");
+  assert.equal(
+    reviewedLicense({ license: "MIT" }, { reviewed_license: "ISC" }),
+    "ISC",
+  );
+  assert.equal(evidenceLink("o/r", "main", "README.md"), undefined);
+  assert.equal(evidenceLink("o/r", "a".repeat(40), "../README.md"), undefined);
+});
+
+test("group exclusions by the stated failure without double counting", () => {
+  assert.equal(
+    exclusionGroup(
+      "Workspace with an MCP integration. It falls under the GUI exclusion.",
+    ),
+    "Interfaces and controls for other agents",
+  );
+  assert.equal(
+    exclusionGroup(
+      "The license limits commercial use. The latest branch tip predates the cutoff.",
+    ),
+    "Licensing or source availability",
+  );
+  assert.equal(
+    exclusionGroup("A skill for other projects."),
+    "Skills, memory and integrations",
+  );
+  assert.equal(exclusionGroup("Unclassified finding."), "Other exclusions");
 });
