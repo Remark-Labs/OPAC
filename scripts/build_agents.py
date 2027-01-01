@@ -29,6 +29,26 @@ DEFAULTS = {
 }
 
 
+def remote_execution(command):
+    """Classify documented shell idioms as text. Never expand or run them."""
+    command = re.sub(r"(?:\\|\x60|&&|\|)\s*\n", lambda m: m[0].strip() + " ", command.lower())
+    fetch = r"\b(?:curl|wget|iwr|irm|invoke-webrequest|invoke-restmethod|git\s+clone)\b"
+    execute = (r"(?:\b(?:ba|da|z|k|fi)?sh\b|\b(?:sudo\s+)?(?:python[23]?|node|ruby|perl|"
+               r"iex|invoke-expression|pwsh|powershell|source|eval|make)\b|\./)")
+    runner = (r"\b(?:npx|bunx|uvx|(?:pnpm|yarn)\s+dlx|npm\s+exec|pipx\s+run|"
+              r"uv\s+tool\s+run|(?:deno|uv)\s+run\s+https?://|helm\s+install\s+\S+\s+https?://|"
+              r"(?:docker|podman)(?:[ -]compose\b[^;&|]*?)?\s+(?:run|up))\b")
+    for line in command.splitlines():
+        if re.search(runner, line):
+            return True
+        if re.search(execute + r".*?[<$]\(\s*" + fetch, line):
+            return True
+        download = re.search(fetch, line)
+        if download and re.search(r"[|;&].*?" + execute, line[download.end():]):
+            return True
+    return False
+
+
 def unique_object(pairs):
     """Reject duplicate keys before the JSON decoder can discard evidence."""
     obj = {}
@@ -145,7 +165,7 @@ def audit_export(data, reviews):
 
 FILES = ("agents", "reviews", "queue", "benchmarks", "results")
 AGENT_FIELDS = set(CSV_FIELDS) | DEFAULTS.keys() | {
-    "id", "aliases", "verified", "baseline", "last_commit", "archived"}
+    "id", "aliases", "verified", "install_remote_execution", "baseline", "last_commit", "archived"}
 QUEUE_FIELDS = {"id", "repo", "description", "found_at", "source", "suspected_clone"}
 BENCH_FIELDS = {"id", "repo", "version", "license", "license_url", "notes"}
 RESULT_FIELDS = {"id", "agent", "benchmark", "version", "model", "settings",
@@ -229,6 +249,8 @@ def build(data=DATA, *, write=False):
     exported_names = {r["id"]: (r["baseline"] or r)["repo"] for r in agents}
     for r in agents:
         key = r["id"]
+        if write:
+            r.setdefault("install_remote_execution", False)
         check(r.keys() == AGENT_FIELDS and repository(key) and key == key.lower() and
               repository(r["repo"]) and isinstance(r["aliases"], list) and
               r["aliases"] == sorted(set(r["aliases"])) and
@@ -255,6 +277,7 @@ def build(data=DATA, *, write=False):
                 review = dict(review, rebrand_of=exported_names[target])
             csv_reviews[exported_names[key]] = review
         r.update(verified=review is not None, **{k: (review or DEFAULTS)[k] for k in DEFAULTS})
+        r["install_remote_execution"] = remote_execution(r["install_command"])
     if not agents or reviews or sorted(positions) != list(range(len(positions))):
         raise ValueError("Empty census, unmatched reviews or broken baseline order")
     validate_aux(tables, identities)
