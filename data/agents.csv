@@ -985,3 +985,31 @@ Flowise,FlowiseAI/Flowise,desktop,55636,2026-08-13,Apache-2.0 / Commercial,TypeS
 godmode,FOLLGAD/godmode,desktop,234,2026-11-14,CHECK,Python,yes,,Godmode.space. Reached one million users in 3 months,discovery 2027-01-01
 MetaGPT,FoundationAgents/MetaGPT,harness,71904,2026-01-21,MIT,Python,no,,"🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",discovery 2027-01-01
 FSB,fullselfbrowsing/FSB,computer-use,223,2027-01-01,MIT,JavaScript,yes,,"Let your AI agent use the browser and Android phone you're already signed into. Connect any MCP client, or just talk to it.",discovery 2027-01-01
+future-agi,future-agi/future-agi,desktop,8505,2027-01-01,Apache-2.0 / Enterprise,Python,yes,,"Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",discovery 2027-01-01
+OpenProgram,Fzkuji/OpenProgram,desktop,664,2027-01-01,AGPL-3.0,Python,yes,,OpenProgram Harness: Everything is Simply Code.,discovery 2027-01-01
+GeniA,genia-dev/GeniA,messaging,409,2023-11-22,Apache-2.0,Python,no,,Your Engineering Gen AI Team member 🧬🤖💻,discovery 2027-01-01
+yeagerai-agent,genlayerlabs/yeagerai-agent,harness,592,2026-06-05,MIT,Python,no,,,discovery 2027-01-01
+concord-mcp,Get-Concord-AI/concord-mcp,harness,2578,2026-12-31,MIT,TypeScript,yes,,Live messaging for coding agents,discovery 2027-01-01
+android-agent,ghost-in-the-droid/android-agent,phone,450,2026-12-30,MIT,Python,yes,,"Give any AI agent a real phone: Android over ADB, iPhone over WebDriverAgent. 66 MCP tools, a Skill Hub with 117 skills for 113 apps, and human-in-the-loop steps (a person solves the captcha, the agent carries on).",discovery 2027-01-01
+giselle,giselles-ai/giselle,desktop,565,2027-01-01,Apache-2.0,TypeScript,yes,,Giselle: AI App Builder. Open Source.,discovery 2027-01-01
+gobii-platform,gobii-ai/gobii-platform,own-computer,502,2026-08-21,MIT / Proprietary,Python,no,,"Your easy to use, always-on AI workforce 👾",discovery 2027-01-01
+api-anything,goodnight000/api-anything,harness,4840,2027-01-01,MIT,TypeScript,yes,,"Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",discovery 2027-01-01
+greywall,GreyhavenHQ/greywall,harness,323,2026-10-17,Apache-2.0,Go,yes,,"Container-free, deny-by-default sandbox for AI coding agents. Kernel-enforced filesystem, network, and syscall isolation for Linux and macOS",discovery 2027-01-01
+guaardvark,guaardvark/guaardvark,own-computer,445,2027-01-01,MIT,Python,yes,,"Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local video, image, music and voice generation. No telemetry.",discovery 2027-01-01
+Argus,gy15901580825/Argus,harness,233,2027-01-01,Apache-2.0,Python,yes,,"Open-source red-team testing for AI agents. 360 probes mapped to OWASP LLM Top 10, MITRE ATLAS and NIST AI RMF. MCP, browser and payment verdicts come from recorded actions. CLI, GitHub Action, SARIF, JUnit.",discovery 2027-01-01
+StackMini,hailports/StackMini,desktop,0,2027-01-01,MIT,Python,yes,,Get more AI out of the computer you already have. A work assistant that uses free local AI first and paid AI only when needed.,discovery 2027-01-01
+happier,happier-dev/happier,desktop,2962,2027-01-01,MIT,TypeScript,yes,,"Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",discovery 2027-01-01
+gemini-helium-dive,harshalchandrashekar/gemini-helium-dive,computer-use,1,2027-01-01,MIT,Python,yes,,"Open-source Windows AI desktop assistant powered by Gemini Live + Gemini Helium with auto thinking-level routing, Windows UIA accessibility grounding, and multi-account API key management.",discovery 2027-01-01
+openhermit,HCF-STUDIOS/openhermit,own-computer,89,2026-12-13,MIT,TypeScript,yes,,"OpenHermit is the open-source platform for deploying fleets of AI agents as production services — durable state, sandboxed execution, managed at scale, and the channels you already use.",discovery 2027-01-01
+hindsight,hindsightai/hindsight,second-brain,78120,2026-12-31,MIT,Python,yes,,Hindsight: Agent Memory That Learns,discovery 2027-01-01
+ColossalAI,hpcaitech/ColossalAI,second-brain,41425,2026-12-30,Apache-2.0,Python,yes,,"Making large AI models cheaper, faster and more accessible",discovery 2027-01-01
+Personal-Memory-Kit,huangjw1826/Personal-Memory-Kit,second-brain,0,2027-01-01,MIT,Python,yes,,个人记忆工具箱 · 用一段提示词让不同 AI 接手整理工作资料和笔记，保留原文依据，在本机网页复核。含离线演示与虚构练习库。,discovery 2027-01-01
+smolagents,huggingface/smolagents,harness,31072,2026-12-29,Apache-2.0,Python,yes,,🤗 smolagents: a barebones library for agents that think in code.,discovery 2027-01-01
+Adala,HumanSignal/Adala,harness,1653,2026-12-30,Apache-2.0,Python,yes,,Adala: Autonomous DAta (Labeling) Agent framework,discovery 2027-01-01
+hub,icons8/hub,desktop,122,2026-12-31,Apache-2.0,Python,yes,,Hub: run 100 Claude Code or Codex sessions like 5,discovery 2027-01-01
+astron-agent,iflytek/astron-agent,harness,8965,2026-12-30,Apache-2.0,Python,yes,,"Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.",discovery 2027-01-01
+animerm-mcp,integrallis/animerm-mcp,harness,0,2027-01-01,CHECK,,yes,,MCP server for animerm.ai: turn Mermaid diagrams into animated GIF or MP4 from your AI assistant,discovery 2027-01-01
+intentic,intentic/intentic,desktop,118,2027-01-01,MIT,TypeScript,yes,,"An open-source workspace for coding agents, running on your own machine. More work. Less AI waste. Same subscriptions.",discovery 2027-01-01
+lagent,InternLM/lagent,harness,2278,2026-12-16,Apache-2.0,Python,yes,,A lightweight framework for building LLM-based agents,discovery 2027-01-01
+AutoPR,irgolic/AutoPR,harness,1376,2026-03-05,MIT,Python,no,,AutoPR autonomously wrote pull requests in response to issues,discovery 2027-01-01
+iwe,iwe-org/iwe,second-brain,1916,2026-12-28,Apache-2.0,Rust,yes,,Markdown knowledge graph — persistent memory for you and your AI agents,discovery 2027-01-01

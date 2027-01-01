@@ -231,11 +231,13 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [fullselfbrowsing/fsb](https://github.com/fullselfbrowsing/FSB/blob/f13e43eab97486fce528893cdff3c201c7f5d645/README.md#L135) | no | — | Requires a graphical session |
 | [fursonek/wingmode](https://github.com/fursonek/wingmode/blob/51cad11578a1e890b2c25b1bb39ef0e854e10331/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [futuregene/future-os](https://github.com/futuregene/future-os/blob/90d6cf981c7644c31bf91e92963de53eef4d3577/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [fzkuji/openprogram](https://github.com/Fzkuji/OpenProgram/blob/cc2196ca053da04a92de4d0eef75f5dfdf5e2f8c/README.md#L82) | yes | — | No reviewed input binding |
 | [ganguydhrubo/sahkarmi](https://github.com/ganguydhrubo/Sahkarmi/blob/607135a043048c44a9124abc621d476cd3469c93/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ge4sis/cl0w](https://github.com/ge4sis/cl0w/blob/b4d866e40a3b42d8e7709d6daf774a3c80096cfa/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [geekluffy/zerodrag](https://github.com/GeekLuffy/ZeroDrag/blob/82e19266c83b38181d0fb6ddc69350f1ccbb1152/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [georgevibing/conch-agent](https://github.com/georgevibing/conch-agent/blob/be81f9d5936c4567fa6e8c9e09abcfd8a41e8728/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [georgi/claude-pipe](https://github.com/georgi/claude-pipe/blob/7289035bb0d1157260def533dca64c7c88b27a90/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [ghost-in-the-droid/android-agent](https://github.com/ghost-in-the-droid/android-agent/blob/ca05703e3b886dc3dbbcd054a88e8cfb94cbe41c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [gluonfield/jaz](https://github.com/gluonfield/jaz/blob/8d7f18f114a75b017d9661a1dff9877e6dbf1f08/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [gmpetrov/brigade](https://github.com/gmpetrov/brigade/blob/858a655f42ca68b34d939b97710c9abd6cf9b808/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [gokhantos/opencrow](https://github.com/gokhantos/opencrow/blob/96f0951ff91b6b77ea1ed22430b77216cd9fa0a4/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -243,11 +245,15 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [google-deepmind/amplio](https://github.com/google-deepmind/amplio/blob/37f18bf522f2e570f08c6d403557667bc9283728/README.md#L73) | yes | — | No reviewed input binding |
 | [gptme/gptme](https://github.com/gptme/gptme/blob/aa0ee85a4071734ebb2976e7ab97ed92c9e94a66/README.md#L63) | yes | — | No reviewed input binding |
 | [grasel-labs/versailles](https://github.com/Grasel-Labs/Versailles/blob/2fd8933752f640814e70c0e2a0073d0cc97ee931/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [guaardvark/guaardvark](https://github.com/guaardvark/guaardvark/blob/f1b548f5f87325efee295b33949e77f82cdb3a86/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [guruproduction/gurubyunuslumen](https://github.com/GuruProduction/GURUbyUnusLumen/blob/f8da3932d52933b0ea5943205198ed1812a5bd05/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [hacklyc/myagents](https://github.com/hAcKlyc/MyAgents/blob/2caa1e66db67cf35a6c7d85dcc52e9cbca242955/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [hailports/stackmini](https://github.com/hailports/StackMini/blob/eb25322bc8c7b269baed1ad95b81eeac2f90ccb0/README.md#L67) | yes | — | No reviewed input binding |
 | [hanzoai/bot](https://github.com/hanzoai/bot/blob/24dfbbbb3f6212596efb7e78c81c6ec6a0a4f1a5/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [haraldbregu/kucedr](https://github.com/HaraldBregu/kucedr/blob/adf37d2d5580d42aaa0608844b002679a7147fec/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [harsh071/bits](https://github.com/harsh071/bits/blob/aca152091f1b8ffcbb0280d0c4d077776c55e613/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [harshalchandrashekar/gemini-helium-dive](https://github.com/harshalchandrashekar/gemini-helium-dive/blob/1eb71cfae6ef3c685ae56563c89caea6950a15ce/README.md#L19) | no | — | Requires a graphical session |
+| [hcf-studios/openhermit](https://github.com/HCF-STUDIOS/openhermit/blob/8acd5524dab186a2dd89fa50ffb1b7217ffe4656/README.md#L191) | yes | — | No reviewed input binding |
 | [henrigrimm/kelpie](https://github.com/HenriGrimm/Kelpie/blob/b3d320a436d4194f859de61ad0b2a2d8c3895cf1/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [henrydaum/second-brain](https://github.com/henrydaum/second-brain/blob/b9b68836eed6fffce67c6be58a2dd951c6b9cef7/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [heyhuynhgiabuu/pot](https://github.com/heyhuynhgiabuu/pot/blob/7c345a8c7cd8d17509141a35af09b68f48c6e456/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -259,8 +265,10 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [hkuds/phonego](https://github.com/HKUDS/PhoneGo/blob/f4da8fb26198dac94618c2fe317427919d2727ca/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [hmody1m/covo](https://github.com/hmody1m/covo/blob/082da7c76d5c2741ed262a63b9b44463b2f7a2f0/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [holon-run/holon](https://github.com/holon-run/holon/blob/8e4ebab713233288f90afd5eb724def603bb3b60/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [hpcaitech/colossalai](https://github.com/hpcaitech/ColossalAI/blob/d0bc42cec4f2f4905ddb86fef1750f8706df8009/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [hubnx/agent](https://github.com/hubnx/agent/blob/87671df85af5eeebcdbffd601c3b3f29eb56609f/README.md#L58) | yes | — | No reviewed input binding |
 | [hubooooooo/personal-agent](https://github.com/hubooooooo/Personal-Agent/blob/de09b4ab769f75740139bbc5d336bd6e5e29c0e3/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents/blob/e31bf18292d54d7708759a6b026f88f7cf06b6cc/README.md#L201) | yes | — | No reviewed input binding |
 | [hussainn7/plip-oss](https://github.com/hussainn7/plip-oss/blob/624018132e7dfa1c507045c7e39f3746286ad524/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [hybridaione/hybridclaw](https://github.com/HybridAIOne/hybridclaw/blob/0bf732e264ba917fd0a90c6e948df03a69db59b2/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [iammrduncan/fxbot](https://github.com/iammrduncan/fxbot/blob/f9cc2cfdd35fda0847038a8fe54af8be00439990/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -268,6 +276,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [ic3b3rg/veduta](https://github.com/Ic3b3rg/veduta/blob/7d644cab49b6515c8236928ce42ed65ef581158a/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [icewhaletech/zimaos-blue](https://github.com/IceWhaleTech/ZimaOS-Blue/blob/1fdd70ac13bee2ecf7451d7b9f4cc3dfb2ebc1db/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive/blob/be826bcd0de47dee3df2c8edc8665067a476c707/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [iflytek/astron-agent](https://github.com/iflytek/astron-agent/blob/693a8fccb5afc46a5ec76b9ba7dc9410daa18429/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [infinitary-labs/infinitary-apps](https://github.com/infinitary-labs/infinitary-apps/blob/5a1e12f1d19c76e355d128dd4d5c287cec769215/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [infinition/laruche](https://github.com/infinition/LaRuche/blob/33c851ee4b0057a91bac6f64cb76a332e3c2376a/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [inklingfree/inkling](https://github.com/inklingfree/inkling/blob/5806f156ff5f49d338c0c9de2ea2fa36e5cc29af/README.md) | unknown | — | Screen-free operation unconfirmed |

@@ -177,3 +177,42 @@ Resume at **future-agi/future-agi** after **fullselfbrowsing/fsb**. Of 269 queue
 - [follgad/godmode](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · unsure
 - [foundationagents/metagpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
 - [fullselfbrowsing/fsb](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+
+## 2027-01-01 07:04 UTC · Discovery batch 6
+
+Resumed at future-agi/future-agi after fullselfbrowsing/fsb with 269 queued and 31 unresolved census IDs. Examined 30 consecutive IDs through iwe-org/iwe. Read all 30 pinned READMEs, checked the trees and available grants, and inspected 6,507 branch tips across all pages. Five repositories lacked a commit on or after 2026-10-03, including pending Databerry. Alternate branches established recent activity for Greywall and Lagent and supplied GeniA’s latest out-of-window commit. No source retrieval errors. Three prior paths were added as aliases.
+
+Moved 28 records into the census. OpenProgram, Ghost, Guaardvark, StackMini, Gemini Helium Dive, OpenHermit, ColossalAI, smolagents and Astron Agent qualify. Nineteen fail. Databerry and Capy Brisa remain queued with [retry conditions](../blocked.md). Totals are 1,014 candidates, 691 qualifying, 292 failing, 29 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds four screen-free routes without reviewed input bindings, one graphical route and four unknowns. No installations, model calls or benchmark trials.
+
+Resume at **j2project/fhir-mcp-server-synthetic** after **iwe-org/iwe**. Of 241 queued, 235 are ahead of the cursor. Retry the six pending IDs when evidence changes. Revisit every unresolved census ID after this queue snapshot and run discovery when the queue is empty. Original discovery sources follow.
+
+- [future-agi/future-agi](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [fzkuji/openprogram](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [genia-dev/genia](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [genlayerlabs/yeagerai-agent](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [get-concord-ai/concord-mcp](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [ghost-in-the-droid/android-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [giselles-ai/giselle](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [gmpetrov/databerry](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · pending, interface undocumented
+- [gobii-ai/gobii-platform](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [goodnight000/api-anything](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [greyhavenhq/greywall](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [guaardvark/guaardvark](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [gy15901580825/argus](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [hailports/stackmini](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · yes
+- [happier-dev/happier](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [harshalchandrashekar/gemini-helium-dive](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T02%3A03%3A59Z..2027-01-01T03%3A05%3A58Z&type=repositories) · yes
+- [hcf-studios/openhermit](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · yes
+- [hindsightai/hindsight](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [hpcaitech/colossalai](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [huangjw1826/personal-memory-kit](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [huggingface/smolagents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [humansignal/adala](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [icons8/hub](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [iflytek/astron-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [imcapybrisa/imcapybrisa](https://github.com/search?q=%22personal+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · pending, interface undocumented
+- [integrallis/animerm-mcp](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [intentic/intentic](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [internlm/lagent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [irgolic/autopr](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [iwe-org/iwe](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
