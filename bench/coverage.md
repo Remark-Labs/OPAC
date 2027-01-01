@@ -303,6 +303,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [kadenmc/work-buddy](https://github.com/KadenMc/work-buddy/blob/ae82b9caba321341423420e30935d5187aad157b/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kailiang0120/monaw](https://github.com/kailiang0120/monaw/blob/45ec9beef708e8b199e7336bad52671d7516b0e3/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kashyaptan/xpdite](https://github.com/KashyapTan/Xpdite/blob/63f06339d0ee76dbbbad7e8e1552f9665d6ff30e/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [kav-k/gptdiscord](https://github.com/Kav-K/GPTDiscord/blob/80a1eefc77f9779643f3b21a7c06c5231e5cedaa/README.md#L123) | yes | — | No reviewed input binding |
 | [kazmaai/kazma](https://github.com/KazmaAI/kazma/blob/c6220b88d5b8f7e9a1dac9fd2c6837014377c47c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kenkaiii/brah](https://github.com/KenKaiii/brah/blob/95fdf6f236a92cef28b6218ae125566e604731be/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kenkaiii/pocket-agent](https://github.com/KenKaiii/pocket-agent/blob/9e265773782b93b94b58f6adc6ac955eb7d6f105/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -317,23 +318,30 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [kissopen/kissopen](https://github.com/kissopen/kissopen/blob/48c35d4f024b4a8d065c0ba5b0fe971a09547f2f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kong-lh-rgb/vesta](https://github.com/Kong-lh-rgb/vesta/blob/cebc3ab867d3ceaadde37660d5884c496832ef47/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [krabblab/krabb](https://github.com/krabblab/krabb/blob/26c5b04534f256e9374f84901fa04bd54955946a/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [kreneskyp/ix](https://github.com/kreneskyp/ix/blob/d5868fc1d56d5616306e15b1a10a06256cc6e4d2/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [krewbot-organization/localmuse](https://github.com/krewbot-organization/LocalMuse/blob/8bb358cd4bc8611d0e32ffba86bc4125fbc9b9e9/README.md#L228) | yes | — | No reviewed input binding |
 | [krishbuilds01/skyglide](https://github.com/krishbuilds01/skyglide/blob/54f394f4fe2163dd52fd076445a67ed357063f9c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kstevica/captain-claw](https://github.com/kstevica/captain-claw/blob/9ff9c0aac55c4e3013285cd63ec5ed26b4f87449/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [kubilay69/aitalk](https://github.com/kubilay69/aitalk/blob/213284819a8dd78dae8e7cfad222f0f9f680809d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kuhua7902-debug/huanzhen-secretary](https://github.com/kuhua7902-debug/huanzhen-secretary/blob/d1d3048d2aac2f1cae34e5c1df45184db8d52779/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kunlunmeta-limited/openpaw](https://github.com/KunlunMeta-Limited/openpaw/blob/5b01dfef69458468d871ca3c16c45e9395c788af/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kuse-ai/kuse_cowork](https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [kxrbx/clawlet](https://github.com/Kxrbx/Clawlet/blob/09a4d93642c0f0bbc0f175a9ffc1425357135ceb/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [kyegomez/swarms](https://github.com/kyegomez/swarms/blob/2aa7cc85795f19399630ee276bdc5274cffb9b2a/README.md) | yes | — | No reviewed input binding |
 | [l3gi0nxxxx/metis-agent](https://github.com/l3gi0nXXXX/Metis-agent/blob/5da43cf3036acb6d6feb0ad568094073f03161cd/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [laith-devlm/komabot](https://github.com/laith-devlm/KomaBot/blob/7045b84c6d38487d1695219c6c73b1d96b294d39/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [langbot-app/langbot](https://github.com/langbot-app/LangBot/blob/860f8b176dd5015097553572120191b041e561ef/README.md) | yes | — | No reviewed input binding |
+| [langgenius/dify](https://github.com/langgenius/dify/blob/fb80c51c13c98d4cfe8633a3cfaa1cd8967867dc/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [langroid/langroid](https://github.com/langroid/langroid/blob/c654cb9aa1439224c25ecf2ede3a33ef546653c0/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [lanlan-yang/warming_baby](https://github.com/lanlan-yang/warming_baby/blob/db446115be71683def8bc0e2ded04c0eef48946e/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [larrywg/freedive](https://github.com/LarryWg/freedive/blob/231a5fb9155ac2b49ae3afd0502310d77be811e8/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [lazyagi/lazymind](https://github.com/LazyAGI/LazyMind/blob/8ee802f5ca2885dc159639d836df807cd6c5e3b4/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ldbumble/taskuary](https://github.com/ldbumble/taskuary/blob/f2f245766426e819c825f1c5aac11cc253594813/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ldws123/instonct](https://github.com/LdwS123/Instonct/blob/b7fef8562135a1d8a16768a31aa0e349cdc665ab/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [leeguooooo/shikigami](https://github.com/leeguooooo/shikigami/blob/ed5708b91582cb17c0f0880de2726333e9d93415/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [leka74/openbot](https://github.com/Leka74/openbot/blob/461260bb959db631af1f1a7e343a4491b578b4ca/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [leon-ai/leon](https://github.com/leon-ai/leon/blob/6f05dcbb0f14066c66a0a19dbca07e8811e64eb5/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [letta-ai/letta](https://github.com/letta-ai/letta/blob/8816d3a8516893bfdc0fa14bfb1235226012e295/README.md#L15) | yes | — | No reviewed input binding |
 | [lhz960904/atrium](https://github.com/lhz960904/atrium/blob/521c31018281907a2053ff8683129d0355e81fe7/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [lian84/memora](https://github.com/lian84/memora/blob/17ee38342cd948a5da6d3e4b59f6d78ff6b899f7/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [lianzheng95/heron-agent](https://github.com/lianzheng95/heron-agent/blob/e0686ba3343dae3d24dc8b7294f8aaa9ae3a45f0/README.md) | unknown | — | Screen-free operation unconfirmed |
