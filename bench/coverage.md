@@ -25,6 +25,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [abuzar-ansarii/ultron](https://github.com/AbuZar-Ansarii/Ultron/blob/1f16aa19e15e160fd434132c965aded489029a9d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive/blob/01903331d21f0cc3815e046718e47863a84d8f06/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [achetronic/magec](https://github.com/achetronic/magec/blob/5e790ac31bdc136543db1c86fc73c7c9958369fd/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [acoyfellow/my-ax](https://github.com/acoyfellow/my-ax/blob/ad72a498c9a1bdf537f70cef374cdf94c3cbe4c9/README.md#L57) | yes | — | No reviewed input binding |
 | [adelphidata/borg](https://github.com/adelphidata/borg/blob/6a7374a9fb326d670cd0d640b538f8f1c59ec4d0/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [aden-hive/hive](https://github.com/aden-hive/hive/blob/7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [aeonfun/diel-cloud](https://github.com/aeonfun/diel-cloud/blob/7e0e55c64b64b64ff8d402700cc539c4307ab9f7/.github/README.md#L137) | yes | — | No reviewed input binding |
@@ -59,6 +60,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [alysisai/alysiscode](https://github.com/AlysisAi/AlysisCode/blob/76f7f742a0cb74a980d8adce874a1940a130aa1d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ambersahdev/open-interface](https://github.com/AmberSahdev/Open-Interface/blob/71df8a174572e1cb4e5da0eb9da58ea5485abbdf/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [anaaysampat/jarvis](https://github.com/AnaaySampat/jarvis/blob/cab26895f3e9f5824172dd39af5f42512f84e3ea/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [andrewzhuang16/everything-agent](https://github.com/AndrewZhuang16/everything-agent/blob/d42e47e3581a945a7a17f50628d2b0b60a87f36e/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [androoagi/starnet](https://github.com/androoAGI/starnet/blob/100e68a10801dc7a373ef09869462e92e1a0f291/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive/blob/6bfd3c241493bc6109068fadbc0887607bf60f04/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent/blob/f77900c335b28d28114cb9702ad101a6c27983fe/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -88,6 +90,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [beipo-ai/northcua](https://github.com/beipo-ai/NorthCUA/blob/b904a8fc4fbc16de0197a142f6dd9ab2bd36ffff/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [berryuiki/cowbot](https://github.com/BerryUIKI/CowBot/blob/b51d52a0725927f340065b4f3095b1dd0c304136/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bigbigbo/damiao](https://github.com/bigbigbo/damiao/blob/24afbc7c6d84802d38f8d8c4ff6209d328e4e574/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [bigduu/bodhi-ai](https://github.com/bigduu/Bodhi-AI/blob/53f5d95ac62644335a91481497f4f244f26f9888/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bino5150/lumina](https://github.com/Bino5150/lumina/blob/2be8eb0c705941bcbbcaf2977959b4eceacf53f5/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bitshank-2338/clicky-windows](https://github.com/Bitshank-2338/clicky-windows/blob/2b269ec0afb931c1a8ce96c682b82261106daa4b/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bitterbot-ai/bitterbot-desktop](https://github.com/Bitterbot-AI/bitterbot-desktop/blob/7b63d0ee71771ea3c483074bbb81ecce2c216d29/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -148,6 +151,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [cyqlelabs/factor](https://github.com/cyqlelabs/factor/blob/41213156c7a44790c962707be06f598b76951ac9/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [cyzus/suzent](https://github.com/cyzus/suzent/blob/4cae7dbee782c5ffcf1ae1f5101dee9be4739fce/README.md#L59) | yes | — | No reviewed input binding |
 | [czl9707/pickle-bot](https://github.com/czl9707/pickle-bot/blob/cf3903b008ee6a1e9653eee720526959e765ef31/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [d00mch/souz](https://github.com/D00mch/souz/blob/4f082a6f7e46a16afb741018a1599171cbf202fc/README.md) | yes | — | No reviewed input binding |
 | [dagogo04/gogo-agent](https://github.com/DAgogo04/gogo-agent/blob/c6600ddcf824fda075b5f799a0a80976cbc5023e/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [dandandujie/grox](https://github.com/dandandujie/Grox/blob/5bb1ebad547f33942f87ae051d333bb0fc88b95b/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [danielmiessler/lifeos](https://github.com/danielmiessler/LifeOS/blob/37547d595bd35cb193bb96f90a46a7763bbcaf7e/README.md) | yes | — | No reviewed input binding |
@@ -426,6 +430,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [muellerberndt/mini-agi](https://github.com/muellerberndt/mini-agi/blob/f012aa41e46a7b7dea99d1358305f2fb605a6599/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [muffin-project/muffin-agent](https://github.com/muffin-project/muffin-agent/blob/a66e81fcfe9b72cdd546b0215e8281a29a6c8d50/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [musayevdoniyor/kaizumi](https://github.com/MusayevDoniyor/kaizumi/blob/678f88d3f469d510ee0a2e6014b8e9a86af97a8a/readme.md) | unknown | — | Screen-free operation unconfirmed |
+| [myrisol0813-gif/elementera-coast-source](https://github.com/myrisol0813-gif/elementera-coast-source/blob/a3061179a46bdc1b6cc4b6781ba0ab2480042058/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [n8n-io/nod](https://github.com/n8n-io/nod/blob/21768213805bdf7146b73c6b2f69860a7ec5696b/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [nani-a11y/tom-personal-ai-assistant](https://github.com/nani-a11y/Tom-Personal-AI-Assistant/blob/05b56d279579c164466bbe251f7f81bb59439d6f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [nano-muse/nanomuse](https://github.com/nano-muse/nanoMuse/blob/ba5fc980c543580e7dc8b8e210ddeebec3da21ce/README.md) | unknown | — | Screen-free operation unconfirmed |

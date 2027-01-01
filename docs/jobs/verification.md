@@ -517,3 +517,17 @@ Moved 55 candidates into the census, including DeskLab. Fourteen qualify and 41 
 - [zhangzhengeric/sage](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
 - [zizka-ai-sl/zizkadb](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [zylon-ai/private-gpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+
+## 2027-01-01 10:48 UTC · Unresolved census recheck
+
+Resumed after **zylon-ai/private-gpt**. Rechecked the seven deferred discovery records in ID order. Six default commits matched [the saved evidence](../blocked.md) and Dotfactory returned 404 again. Kept all seven IDs and discovery sources in the queue.
+
+Checked all 33 unresolved census IDs from **ace-052/jarvis** through **yyhdbl/agentcrew**. Examined 1,213 branch tips against the inclusive 2026-10-03 cutoff, pinned trees, 31 READMEs, available grants and relevant subproject guides. AgentPilot still uses branch 0.6.0 for activity. Only Dabai advanced among the 31 reviewed sources. Updated its source, activity and current metadata. GitHub truncated the IMAI tree. Reading its subtrees separately recovered 61,366 files and submodule entries. Both missing README trees still contain only CONTRIBUTING.md and initial.html. No installations, model calls or benchmark trials.
+
+My AX, Everything Agent, Bodhi, Souz and Coast qualify. BountyDesk, DSH Java Desktop and Famlr fail. See the [component evidence and rationale](../decisions.md). The [coverage inventory](../../bench/coverage.md) adds two screen-free agents without reviewed input bindings and three with unknown screen requirements. Totals are 1,248 candidates, 758 qualifying, 465 failing, 23 reviewed unsure and two unverified.
+
+- Recheck applicable grants or component source for Actionbook, Agentlas OS, PandaDive, Porch Light, WrenAI, KAIRO, E2B Cookbook, AelionBot, Altair, IMAI, Dabot, EveClaw, Dabai, Sugabots, Hello Halo, LlamaAgents and AgentCrew.
+- Recheck runnable setup or task scope for Jarvis, Eliza, Godmode, AgentPilot, DoroPet and llamananodemo. Jarvis, Godmode and llamananodemo also lack confirmed grants.
+- Keep rpocket-team-JKRiver and resp-cokuy-GO unverified until a README is available.
+
+**Both snapshot groups complete.** After protected merge and exact Production verification, resume on changed evidence for the seven deferred IDs starting with **bloxfruitisthebest93-bit/jarvis-ultimate**. Retry the 25 unresolved census entries when their evidence changes. Start discovery only when the queue is empty.

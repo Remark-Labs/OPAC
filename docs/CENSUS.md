@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 1,248 candidates, **753 qualify, 462 fail, 31 remain unsure after review and two lack READMEs**. The discovery queue has **seven unjudged candidates**, all awaiting upstream evidence. The 1,246 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 643 have a setup excerpt, 33 have removal steps, 119 document headless use, 12 require a screen and 622 are unknown. No installation was tested.
+Of 1,248 candidates, **758 qualify, 465 fail, 23 remain unsure after review and two lack READMEs**. The discovery queue has **seven unjudged candidates**, all awaiting upstream evidence. The 1,246 reviews support 145 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 648 have a setup excerpt, 33 have removal steps, 121 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -55,3 +55,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Discovery batch 11](jobs/verification.md) examined 30 entries through MemoSync and added 29 reviews. Six qualify, 22 fail and LlamaAgents remains unsure. SG AI Android stays queued. All six qualifying agents have setup excerpts. Four document screen-free use and two have unknown graphical requirements. Eight former paths were confirmed.
 - 2027-01-01 UTC · [Discovery batch 12](jobs/verification.md) added 30 reviews through data-to-paper. Seven qualify and 23 fail. All seven qualifying agents document setup, three support screen-free use and four have unknown graphical requirements. Lunaria also documents removal. Six repository redirects were confirmed.
 - 2027-01-01 UTC · [Discovery batch 13](jobs/verification.md) finished the snapshot through PrivateGPT. Of the 55 IDs ahead of the cursor, 54 received reviews and Vine-77/JARVIS remains queued. Newly published DeskLab material resolved one earlier blocker. Of the 55 new reviews, 14 qualify and 41 fail. All 14 qualifying agents have setup excerpts, one has removal steps, six document screen-free use and eight have unknown graphical requirements. Five former paths were confirmed.
+- 2027-01-01 UTC · [Rechecked all 33 unresolved entries](jobs/verification.md). Five now qualify and three fail, leaving 23 reviewed unsure and two missing READMEs. All five additions have setup excerpts, two document screen-free use and three have unknown screen requirements. Souz adds one qualifying category correction. The seven deferred discovery records are unchanged.
