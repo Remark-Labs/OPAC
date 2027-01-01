@@ -203,14 +203,20 @@ test("every generated page loads only local assets under production security hea
       const page = await context.newPage();
       while (paths.length) {
         const path = paths.pop();
-        const response = await page.goto(path);
+        // Chrome may start the favicon request after load. Let it finish
+        // before reusing this tab so navigation cannot cancel the request.
+        const response = await page.goto(path, { waitUntil: "networkidle" });
         assert.equal(response.status(), 200, path);
         assert.ok(headers["Content-Security-Policy"]);
         for (const [key, value] of Object.entries(headers))
           assert.equal(response.headers()[key.toLowerCase()], value, path);
         const result = await page.evaluate(async () => {
           await document.fonts.ready;
-          await Promise.all([...document.images].map((img) => img.decode()));
+          const icon = new Image();
+          icon.src = document.querySelector('link[rel~="icon"]').href;
+          await Promise.all(
+            [icon, ...document.images].map((img) => img.decode()),
+          );
           return {
             theme: document.documentElement.dataset.theme,
             command: document.querySelector("[data-install] code")?.textContent,
