@@ -101,7 +101,7 @@ function Select({
     </label>
   );
 }
-export function Directory({ agents, source }: Data) {
+export function Directory({ agents, source, levelTotals }: Data) {
   const [comparing, setComparing] = useState(false);
   const [picked, setPicked] = useState<string[]>([]);
   const [state, setState] = useState(defaults);
@@ -159,20 +159,19 @@ export function Directory({ agents, source }: Data) {
             Search and compare {number(agents.length)} open-source personal AI
             agents.
           </p>
-          <div className="counts">
-            {levels.map((l) => (
-              <button
-                key={l}
-                aria-pressed={level === l}
-                onClick={() => update({ level: level === l ? "" : l })}
-              >
-                <strong>
-                  {number(agents.filter((a) => a.level === l).length)}
-                </strong>{" "}
-                {l}
-              </button>
-            ))}
-          </div>
+          {levelTotals && (
+            <div className="counts">
+              {levels.map((l) => (
+                <button
+                  key={l}
+                  aria-pressed={level === l}
+                  onClick={() => update({ level: level === l ? "" : l })}
+                >
+                  <strong>{number(levelTotals[l])}</strong> {l}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
         <img src="/census.svg" width="440" height="208" alt="" />
       </section>

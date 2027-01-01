@@ -33,7 +33,7 @@ const definitions = {
   Tested:
     "The setup steps ran in a clean container. Results may differ on your machine.",
 };
-export function About({ agents, source }: Data) {
+export function About({ agents, source, levelTotals }: Data) {
   const included = agents.filter((a) => !a.excluded);
   const unresolved = included.filter(
     (a) => a.reviewed && a.level === "Listed",
@@ -103,9 +103,11 @@ export function About({ agents, source }: Data) {
               <div key={level} className="py-4 border-b">
                 <div className="flex items-center justify-between">
                   <Badge level={level} />
-                  <strong className="font-semibold">
-                    {number(included.filter((a) => a.level === level).length)}
-                  </strong>
+                  {levelTotals && (
+                    <strong className="font-semibold">
+                      {number(levelTotals[level])}
+                    </strong>
+                  )}
                 </div>
                 <p className="mt-2">{definitions[level]}</p>
               </div>

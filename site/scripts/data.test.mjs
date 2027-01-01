@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
-import { loadData } from "./data.mjs";
+import { loadData, visibleLevelTotals } from "./data.mjs";
 function fixture(t) {
   const root = mkdtempSync("./.fixture-");
   t.after(() => rmSync(root, { recursive: true, force: true }));
@@ -73,4 +73,26 @@ test("exclusions carry inline or indexed reasons", (t) => {
     "repo,status,reason\nX/A,DOES NOT QUALIFY,GUI only\n",
   );
   assert.equal(loadData(root).agents[0].reason, "GUI only");
+});
+
+test("level totals appear together only at 100 included agents per level", () => {
+  const totals = { Listed: 100, Verified: 100, Tested: 100 };
+  const agents = Object.keys(totals).flatMap((level) =>
+    Array.from({ length: 100 }, () => ({ level })),
+  );
+  assert.deepEqual(visibleLevelTotals(agents), totals);
+  for (const level of Object.keys(totals)) {
+    const agent = agents.find((a) => a.level === level);
+    agent.excluded = true;
+    assert.equal(visibleLevelTotals(agents), null);
+    agent.excluded = false;
+  }
+  assert.equal(
+    visibleLevelTotals(agents.filter((a) => a.level !== "Tested")),
+    null,
+  );
+  assert.deepEqual(visibleLevelTotals([...agents, { level: "Listed" }]), {
+    ...totals,
+    Listed: 101,
+  });
 });

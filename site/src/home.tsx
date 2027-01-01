@@ -170,24 +170,23 @@ function CensusSearch({ agents }: Pick<Data, "agents">) {
   );
 }
 
-export function Home({ agents, source }: Data) {
+export function Home({ agents, source, levelTotals }: Data) {
   return (
     <Layout source={source} active="Home">
       <section className="landing">
         <img className="landing-art" src="/search-art.svg" alt="" />
-        <div className="landing-totals">
-          {levels.map((level) => (
-            <a key={level} href={directoryPath + "?level=" + level}>
-              <LevelIcon level={level} />
-              <span>
-                <strong>
-                  {number(agents.filter((a) => a.level === level).length)}
-                </strong>{" "}
-                {level}
-              </span>
-            </a>
-          ))}
-        </div>
+        {levelTotals && (
+          <div className="landing-totals">
+            {levels.map((level) => (
+              <a key={level} href={directoryPath + "?level=" + level}>
+                <LevelIcon level={level} />
+                <span>
+                  <strong>{number(levelTotals[level])}</strong> {level}
+                </span>
+              </a>
+            ))}
+          </div>
+        )}
         <h1>Open Personal Agents Census</h1>
         <p>
           Explore {number(agents.length)} open-source personal AI agents, what

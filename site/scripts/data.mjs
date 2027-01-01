@@ -68,5 +68,13 @@ export function loadData(root = "..") {
             : "",
     };
   });
-  return { source, agents };
+  return { source, agents, levelTotals: visibleLevelTotals(agents) };
+}
+
+export function visibleLevelTotals(agents) {
+  const totals = { Listed: 0, Verified: 0, Tested: 0 };
+  for (const agent of agents) {
+    if (!agent.excluded) totals[agent.level]++;
+  }
+  return Object.values(totals).every((count) => count >= 100) ? totals : null;
 }

@@ -47,7 +47,11 @@ export interface Agent {
   access?: string[];
   setup?: { status: string; body?: string; file: string };
 }
-export type Data = { agents: Agent[]; source: string };
+export type Data = {
+  agents: Agent[];
+  source: string;
+  levelTotals: Record<Level, number> | null;
+};
 export const number = (n: number) => n.toLocaleString("en-US");
 export const date = (iso: string) =>
   new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", {
