@@ -450,3 +450,70 @@ Resume at **tenequm/pond** after **technion-kishony-lab/data-to-paper**. Of 62 q
 - [team-commonly/commonly](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [team-openpm/workgpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
 - [technion-kishony-lab/data-to-paper](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+
+## 2027-01-01 10:36 UTC · Discovery batch 13
+
+Resumed at **tenequm/pond** after **technion-kishony-lab/data-to-paper** with 62 queued and 33 unresolved census IDs. Finished the 55 remaining IDs through **zylon-ai/private-gpt**. Checked the seven earlier blockers. DeskLab gained project documentation, five default revisions were unchanged and Dotfactory still returned 404. Vine-77/JARVIS has empty README and implementation files. The [seven pending records](../blocked.md) retain their sources and retry conditions.
+
+Inspected 56 pinned default trees, README files, available license text and 11,031 branch tips. Of 19 older default tips, AgentRun and OpenAgents reached the inclusive 2026-10-03 cutoff on other branches. A supplemental AgenticOS license guide lookup used the wrong filename and was corrected from the tree. Preserved [five redirects and component decisions](../decisions.md). No installations, model calls or benchmark trials.
+
+Moved 55 candidates into the census, including DeskLab. Fourteen qualify and 41 fail. Totals are 1,248 candidates, 753 qualifying, 462 failing, 31 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds six screen-free routes without reviewed input bindings and eight unknowns.
+
+**Queue snapshot complete.** Of 395 discoveries, 388 have reviews and seven await evidence. After protected merge and Production verification, resume the unsure group at **ace-052/jarvis** and check all 33 IDs through **yyhdbl/agentcrew**, including the two missing READMEs. Retry deferred records on evidence changes. Run discovery when the queue is empty. Original discovery sources follow.
+
+- [airplanecraft/books-computer-use-agents](https://github.com/search?q=%22computer-use+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [tenequm/pond](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [tenuo-ai/tenuo](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [tetsuo-ai/agenc-core](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [the-open-engine/zeroshot](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [thegreeenleef/chris.hi](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [theguysudo/enzo](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [theolvs/westworld](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [theolvs/westworldjs](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [tjmlabs/agentrun](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [topoteretes/promethai-backend](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [traceroot-ai/traceroot](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [trafficguard/typedai](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [transformeroptimus/superagi](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [tribgames/mixdog](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [trina-app/trina-ax](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [trpc-group/trpc-agent-go](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [trunilov006/deepseek-browser-assistant](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T02%3A03%3A59Z..2027-01-01T03%3A05%3A58Z&type=repositories) · yes
+- [trypromptly/llmstack](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [tura-ai/tura](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [uilicious/english-compiler](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [undertone0809/rudder](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [upsonic/upsonic](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [ur-whitelab/chemcrow-public](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [vanna-ai/vanna](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [vbrunotech/balonote](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T02%3A03%3A59Z..2027-01-01T03%3A05%3A58Z&type=repositories) · no
+- [vectara/open-rag-eval](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [vectara/py-vectara-agentic](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [vine-77/jarvis](https://github.com/search?q=%22computer-use+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · pending
+- [vitalops/openvibe](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [vivekchand/clawmetry](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [volcengine/openviking](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [voltagent/voltagent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [vostride/vostride](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [vrsen/agency-swarm](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [vshulcz/deja-vu](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [vstorm-co/agenticos](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [vstorm-co/pydantic-deepagents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [vulpentag/nerivia-assistant](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [vurix-research/lexa-linux](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · yes
+- [vurix-research/lexa-windows](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · yes
+- [wainmann/agent-manager](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [wecoai/aideml](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [xeol-io/bumpgen](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [xerj-org/xerj](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [xlang-ai/openagents](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [yagobski/agentleak](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [yaoyuan0801/prefixsight](https://github.com/search?q=%22computer-use+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [yifan-song793/restgpt](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [yoheinakajima/babyagi](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · no
+- [yuanzui0728/enclave](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [zabirauf/autogpt.js](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [zbf1009/working-as-intended](https://github.com/search?q=%22personal+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · yes
+- [zhangzhengeric/sage](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [zizka-ai-sl/zizkadb](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [zylon-ai/private-gpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
