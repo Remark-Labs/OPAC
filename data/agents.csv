@@ -955,3 +955,33 @@ omk,dmae97/omk,harness,157,2027-01-01,MIT,TypeScript,yes,,"Fail-closed CLI harne
 claude-engineer,Doriandarko/claude-engineer,harness,11230,2024-12-12,MIT,Python,no,,"Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation. Available both as a CLI and a modern web interface",discovery 2027-01-01
 maestro,Doriandarko/maestro,harness,4356,2024-07-01,MIT,Python,no,,A framework for Claude Opus to intelligently orchestrate subagents.,discovery 2027-01-01
 nextpy,dot-agent/nextpy,harness,2344,2024-05-01,Apache-2.0,Python,no,,🤖Self-Modifying Framework from the Future 🔮 World's First AMS,discovery 2027-01-01
+station,dualverse-ai/station,harness,231,2026-10-14,Apache-2.0,Python,yes,,The Station is an open-world multi-agent environment where AI agents pursue autonomous scientific discovery and build a shared literature.,discovery 2027-01-01
+gptrpg,dzoba/gptrpg,desktop,988,2023-05-03,CHECK,JavaScript,no,,A demo of an GPT-based agent existing in an RPG-like environment,discovery 2027-01-01
+E2B,e2b-dev/E2B,own-computer,15452,2026-12-29,Apache-2.0,Python,yes,,"Open-source, secure environment with real-world tools for enterprise-grade agents.",discovery 2027-01-01
+e2b-cookbook,e2b-dev/e2b-cookbook,own-computer,1445,2026-12-31,CHECK,TypeScript,yes,,Examples of using E2B,discovery 2027-01-01
+Mingle,earayu/Mingle,messaging,260,2026-12-31,MIT,TypeScript,yes,,"Bring your agent companion into the chat apps you already use. Runs on your machine, no server.",discovery 2027-01-01
+risso,echoVic/risso,harness,494,2027-01-01,MIT,Rust,yes,,Risso Agent — a DeepSeek-native terminal coding agent,discovery 2027-01-01
+eidolon,eidolon-ai/eidolon,harness,492,2026-05-20,Apache-2.0,Python,no,,"The first AI Agent Server, Eidolon is a pluggable Agent SDK and enterprise ready, deployment server for Agentic applications",discovery 2027-01-01
+atomic-agents,Eigenwise/atomic-agents,harness,6385,2027-01-01,MIT,Python,yes,,"Building AI agents, atomically",discovery 2027-01-01
+automata,emrgnt-cmplxty/automata,harness,682,2023-09-05,Apache-2.0,Python,no,,Automata: A self-coding agent,discovery 2027-01-01
+clippinator,ennucore/clippinator,harness,411,2024-05-05,CHECK,Python,no,,AI programming assistant,discovery 2027-01-01
+Devon,entropy-research/Devon,desktop,3449,2025-05-26,AGPL-3.0,Python,no,,Devon: An open-source pair programmer,discovery 2027-01-01
+DB-GPT,eosphoros-ai/DB-GPT,desktop,20471,2026-12-31,MIT,Python,yes,,Open-Source Product for Controlled Data Agents,discovery 2027-01-01
+beebot,erik-megarad/beebot,harness,449,2023-10-22,MIT,Python,no,,An Autonomous AI Agent that works,discovery 2027-01-01
+reevesagents,EschatiaLabs/reevesagents,harness,420,2026-12-31,Apache-2.0,TypeScript,yes,,"#1 Free and open source way to run AI from other AI. Run Claude Code, Codex, Kimi, OpenCode, Hermes and 22 other coding agents from each other from MCP. Or side by side, from the CLI, TUI, Web UI or MCP.",discovery 2027-01-01
+ai-legion,eumemic/ai-legion,harness,1437,2025-05-27,MIT,TypeScript,no,,An LLM-powered autonomous agent platform,discovery 2027-01-01
+dex,exmergo/dex,harness,174,2027-01-01,Apache-2.0,Python,yes,,Dex lets your agent build your analytics.,discovery 2027-01-01
+react-agent,eylonmiz/react-agent,desktop,1655,2024-04-12,MIT,TypeScript,no,,The open-source React.js Autonomous LLM Agent,discovery 2027-01-01
+most-capable-agent-system-prompt,fainir/most-capable-agent-system-prompt,harness,904,2026-12-30,MIT,Shell,yes,,"Free system prompt, plus a short AGENTS.md / CLAUDE.md, for Claude Code, Codex and Cursor. Paste it once and your agent plans, checks its own work, remembers and keeps going until the task is done.",discovery 2027-01-01
+ChatArena,Farama-Foundation/ChatArena,harness,1578,2025-08-11,Apache-2.0,Python,no,,ChatArena (or Chat Arena) is a Multi-Agent Language Game Environments for LLMs. The goal is to develop communication and collaboration capabilities of AIs.,discovery 2027-01-01
+opendraft,federicodeponte/opendraft,harness,569,2026-11-04,MIT,Python,yes,,"The open-source agent system that writes research papers with verified citations. Every citation checked against Crossref, OpenAlex and Semantic Scholar.",discovery 2027-01-01
+lemon-agent,felixbrock/lemon-agent,harness,347,2023-09-25,MIT,TypeScript,no,,"Plan-Validate-Solve (PVS) Agent for accurate, reliable and reproducable workflow automation",discovery 2027-01-01
+uAgents,fetchai/uAgents,harness,1645,2026-12-25,Apache-2.0,Python,yes,,A fast and lightweight framework for creating decentralized agents with ease.,discovery 2027-01-01
+firecrawl,firecrawl/firecrawl,harness,227562,2026-12-31,AGPL-3.0-or-later,TypeScript,yes,,"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",discovery 2027-01-01
+oh-my-agent,first-fluke/oh-my-agent,harness,1558,2027-01-01,MITNC-1.0,TypeScript,yes,,"Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates.",discovery 2027-01-01
+autopilot,fjrdomingues/autopilot,harness,606,2024-04-23,CHECK,JavaScript,no,,"Code Autopilot, a tool that uses GPT to read a codebase, create context and solve tasks.",discovery 2027-01-01
+second-brain-agent,flepied/second-brain-agent,second-brain,313,2026-04-05,GPL-3.0,Python,no,,🧠 Second Brain AI agent,discovery 2027-01-01
+Flowise,FlowiseAI/Flowise,desktop,55636,2026-08-13,Apache-2.0 / Commercial,TypeScript,no,,"Build AI Agents, Visually",discovery 2027-01-01
+godmode,FOLLGAD/godmode,desktop,234,2026-11-14,CHECK,Python,yes,,Godmode.space. Reached one million users in 3 months,discovery 2027-01-01
+MetaGPT,FoundationAgents/MetaGPT,harness,71904,2026-01-21,MIT,Python,no,,"🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",discovery 2027-01-01
+FSB,fullselfbrowsing/FSB,computer-use,223,2027-01-01,MIT,JavaScript,yes,,"Let your AI agent use the browser and Android phone you're already signed into. Connect any MCP client, or just talk to it.",discovery 2027-01-01

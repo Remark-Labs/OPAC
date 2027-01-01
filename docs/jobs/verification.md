@@ -138,3 +138,42 @@ Resume at **dualverse-ai/station** after **dot-factory/dotfactory**. Of 299 queu
 - [doriandarko/maestro](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [dot-agent/nextpy](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
 - [dot-factory/dotfactory](https://github.com/search?q=%22AI+teammate%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · pending, repository unavailable
+
+## 2027-01-01 06:34 UTC · Discovery batch 5
+
+Resumed at dualverse-ai/station after dot-factory/dotfactory with 299 queued and 29 unresolved census IDs. Reviewed 30 consecutive candidates through fullselfbrowsing/fsb. All 30 pinned trees and READMEs were available. Checked license files, example documentation and 5,797 branch tips across all pages. Fourteen repositories had no commit on or after 2026-10-03. Alternate branches supplied the newest out-of-window commits for Eidolon, Automata and Code Autopilot. Four former paths resolved to matching GitHub identities. A lookup for echoVic/orca returned 404, so no alias was added for that name.
+
+Added 30 reviews and removed their queue records. Atomic Agents, DB-GPT, OpenDraft and FSB qualify. Twenty-four fail. E2B Cookbook and Godmode remain unsure pending [licensing evidence](../decisions.md). Totals are 986 candidates, 682 qualifying, 273 failing, 29 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds two headless routes without reviewed input bindings, one graphical route and one unknown. No installations, model calls or benchmark trials.
+
+Resume at **future-agi/future-agi** after **fullselfbrowsing/fsb**. Of 269 queued, 265 are ahead of the cursor. Retry the [four pending IDs](../blocked.md) when evidence changes. Revisit every unresolved census ID after the queue snapshot and run discovery when the queue is empty. Original discovery sources follow.
+
+- [dualverse-ai/station](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [dzoba/gptrpg](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [e2b-dev/e2b](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [e2b-dev/e2b-cookbook](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · unsure
+- [earayu/mingle](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [echovic/risso](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [eidolon-ai/eidolon](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [eigenwise/atomic-agents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [emrgnt-cmplxty/automata](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [ennucore/clippinator](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [entropy-research/devon](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [eosphoros-ai/db-gpt](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [erik-megarad/beebot](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [eschatialabs/reevesagents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [eumemic/ai-legion](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [exmergo/dex](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [eylonmiz/react-agent](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [fainir/most-capable-agent-system-prompt](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [farama-foundation/chatarena](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [federicodeponte/opendraft](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [felixbrock/lemon-agent](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [fetchai/uagents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [firecrawl/firecrawl](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [first-fluke/oh-my-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [fjrdomingues/autopilot](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [flepied/second-brain-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [flowiseai/flowise](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [follgad/godmode](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · unsure
+- [foundationagents/metagpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [fullselfbrowsing/fsb](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
