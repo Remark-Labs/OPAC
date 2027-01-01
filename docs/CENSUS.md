@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 1,250 candidates, **759 qualify, 469 fail, 19 remain unsure after review and three lack READMEs**. The discovery queue has **five unjudged candidates**, all awaiting upstream evidence. The 1,247 reviews support 146 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 649 have a setup excerpt, 33 have removal steps, 122 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
+Of 1,251 candidates, **759 qualify, 471 fail, 18 remain unsure after review and three lack READMEs**. The discovery queue has **four unjudged candidates**, all awaiting upstream evidence. The 1,248 reviews support 146 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 649 have a setup excerpt, 33 have removal steps, 122 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -59,3 +59,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Rechecked seven deferred discoveries and 25 unresolved census entries](jobs/verification.md). Two browser interfaces could be classified. Jarvis Ultimate fails the task requirement and Deofolgifu’s Ultron lacks a README. Five discoveries remain queued. Qualifying counts and coverage are unchanged.
 - 2027-01-01 UTC · [Rechecked five deferred discoveries and 26 unresolved census entries](jobs/verification.md). WrenAI qualifies with documented setup and screen-free use. Ace-052’s Jarvis and llamananodemo fail on task scope. The latter adds one phone category correction. All five discoveries remain queued. Halo’s latest commit day advanced, with no eligibility change.
 - 2027-01-01 UTC · [Rechecked the five queued and 23 unresolved census entries](jobs/verification.md). DoroPet fails because its Windows app requires proprietary Cubism Core. Ten other reviews gained evidence and remain unsure. The five queue records, qualifying count and qualifying coverage are unchanged.
+- 2027-01-01 UTC · [Rechecked five queued and 22 unresolved entries](jobs/verification.md). Databerry entered the census and failed activity. IMAI moved from unsure to no under its Commons Clause. Five other reviews gained evidence. Four discoveries remain queued. Qualifying totals and coverage are unchanged.

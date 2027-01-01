@@ -562,3 +562,15 @@ Checked all 23 unresolved IDs from **actionbook/actionbook** through **yyhdbl/ag
 DoroPet moves from unsure to no. Removed its mismatched setup excerpt and recorded the Windows screen requirement. Added [evidence](../decisions.md) for Actionbook, Eliza, Godmode, AelionBot, AgentPilot, Dabot, EveClaw, Sugabots, LlamaAgents and AgentCrew. All ten remain unsure. The three new screen-free findings are outside qualifying coverage. Totals are 1,250 candidates, 759 qualifying, 469 failing, 19 reviewed unsure and three unverified. No installations, model calls or benchmark trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the five deferred IDs from **dot-factory/dotfactory** on changed evidence. Recheck the 22 unresolved census entries from **actionbook/actionbook** as evidence changes. Start discovery only when the queue is empty, resuming inclusively at 2027-01-01T04:07:57Z.
+
+## 2027-01-01 12:34 UTC · Historical interfaces and license conditions
+
+Checked five queued IDs from **dot-factory/dotfactory** through **vine-77/jarvis**. Dotfactory still returned 404 and no matching public redirect was confirmed. The other four each have one unchanged branch, no GitHub releases and three available READMEs between them, all unchanged. An older tag established Databerry’s initial category. Capy Brisa’s earlier commits contain profile material only. SG AI Android and Vine-77/JARVIS each have one commit. The ZIP stayed unopened. The [four remaining records](../blocked.md) retain their discovery URLs.
+
+- [gmpetrov/databerry](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · discovered 2027-01-01 UTC · no · only branch last committed 2024-06-17 · alias gmpetrov/chaindesk
+
+Checked all 22 unresolved census IDs from **actionbook/actionbook** through **yyhdbl/agentcrew**. All 744 branch tips, default revisions and GitHub license identifications matched the previous snapshot. All 19 reviewed activity revisions and timestamps matched branch tips. Three trees still lack READMEs. [Full license and component checks](../decisions.md) moved IMAI to no and refined Agentlas OS, PandaDive, Eliza, Altair and LlamaAgents. The Agentlas core lookup returned 404 and the imaiworkIUI repository returned 409 (empty). Neither response establishes licensing terms.
+
+Totals are 1,251 candidates, 1,248 reviewed, 759 qualifying, 471 failing, 18 reviewed unsure and three unverified. No qualifying coverage change, installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the four deferred IDs from **dot-factory/dotfactory** and the 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Keep discovery paused until the queue is empty, then resume inclusively at 2027-01-01T04:07:57Z.

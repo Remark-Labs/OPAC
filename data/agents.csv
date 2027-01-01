@@ -995,6 +995,7 @@ yeagerai-agent,genlayerlabs/yeagerai-agent,harness,592,2026-06-05,MIT,Python,no,
 concord-mcp,Get-Concord-AI/concord-mcp,harness,2578,2026-12-31,MIT,TypeScript,yes,,Live messaging for coding agents,discovery 2027-01-01
 android-agent,ghost-in-the-droid/android-agent,phone,450,2026-12-30,MIT,Python,yes,,"Give any AI agent a real phone: Android over ADB, iPhone over WebDriverAgent. 66 MCP tools, a Skill Hub with 117 skills for 113 apps, and human-in-the-loop steps (a person solves the captcha, the agent carries on).",discovery 2027-01-01
 giselle,giselles-ai/giselle,desktop,565,2027-01-01,Apache-2.0,TypeScript,yes,,Giselle: AI App Builder. Open Source.,discovery 2027-01-01
+databerry,gmpetrov/databerry,second-brain,2956,2024-06-17,CHECK,,no,,The no-code platform for building custom LLM Agents,discovery 2027-01-01
 gobii-platform,gobii-ai/gobii-platform,own-computer,502,2026-08-21,MIT / Proprietary,Python,no,,"Your easy to use, always-on AI workforce 👾",discovery 2027-01-01
 api-anything,goodnight000/api-anything,harness,4840,2027-01-01,MIT,TypeScript,yes,,"Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",discovery 2027-01-01
 greywall,GreyhavenHQ/greywall,harness,323,2026-10-17,Apache-2.0,Go,yes,,"Container-free, deny-by-default sandbox for AI coding agents. Kernel-enforced filesystem, network, and syscall isolation for Linux and macOS",discovery 2027-01-01
