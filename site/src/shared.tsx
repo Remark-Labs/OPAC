@@ -39,6 +39,11 @@ export interface Agent {
   benchmarks: string[];
   excluded: boolean;
   reason: string;
+  reviewed: boolean;
+  reviewedAt?: string;
+  channels?: string[];
+  access?: string[];
+  setup?: { status: string; body?: string; file: string };
 }
 export type Data = { agents: Agent[]; source: string };
 export const number = (n: number) => n.toLocaleString("en-US");
