@@ -2,8 +2,9 @@
 
 ## Missing upstream evidence · 2027-01-01 UTC
 
-Two repositories returned no README through GitHub's README endpoint, and neither source tree listed one. Both stay unverified with eligibility set to `unsure`. A review can resume when upstream publishes a README or a maintainer identifies existing project documentation. No credentials or local action are needed.
+Three repositories returned no README through GitHub's README endpoint, and none of the three source trees listed one. All three stay unverified with eligibility set to `unsure`. A review can resume when upstream publishes a README or a maintainer identifies existing project documentation. No credentials or local action are needed.
 
+- [Deofolgifu/Ultron](https://github.com/Deofolgifu/Ultron/blob/10bc5eaa22862c76a07b39518569d861580eb4db/index.html#L41-L78) has two identical HTML files. Its browser console establishes the initial desktop category. Recheck eligibility, setup and licensing when a README is available.
 - [DrakOutsideProton/rpocket-team-JKRiver](https://github.com/DrakOutsideProton/rpocket-team-JKRiver/tree/87d919dda4dfc74399a51b5e1ab9b65abf42ceb3)
 - [TajEldritchoc/resp-cokuy-GO](https://github.com/TajEldritchoc/resp-cokuy-GO/tree/e6ba259f19ac3f2c57b11416124810d5d23a6f8f)
 
@@ -14,8 +15,6 @@ Two repositories returned no README through GitHub's README endpoint, and neithe
 
 ## Pending queue evidence · 2027-01-01 UTC
 
-- [bloxfruitisthebest93-bit/jarvis-ultimate](https://github.com/bloxfruitisthebest93-bit/jarvis-ultimate/blob/9d2bd8484b8d41ae63703c33402953932a714176/README.md) has a title and a short description. The only other path is index.html. Retry when upstream documents a primary interface, setup and licensing. Keep its discovery record in the queue while processing later IDs.
-- [Deofolgifu/Ultron](https://github.com/Deofolgifu/Ultron/tree/10bc5eaa22862c76a07b39518569d861580eb4db) has two HTML files and no README. The description alone does not establish the primary experience. Retry when project documentation is available.
 - [dot-factory/dotfactory](https://github.com/dot-factory/dotfactory) returned 404 through the repository API and did not resolve through GraphQL. Retry when a public snapshot or confirmed redirect is available. Preserve its discovery ID and URL.
 - [gmpetrov/databerry](https://github.com/gmpetrov/databerry/blob/8e3667b0b2805d76ec9ea8590a0706920e8a7b99/README.md) contains only a rocket emoji in its README. Its only branch last changed in 2024. Retry when upstream documents an interface and publishes the implementation. GitHub also resolves gmpetrov/chaindesk to this repository, so retain that alias when moving it into the census.
 - [imcapybrisa/imcapybrisa](https://github.com/imcapybrisa/imcapybrisa/blob/172c218e0705cdbd1fb6185f0820bfacd080e03d/README.md#L17-L21) describes a personal agent powered by Muse. The tree contains only a profile and four images. Retry when upstream identifies a runnable interface and its source and license.

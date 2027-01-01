@@ -531,3 +531,14 @@ My AX, Everything Agent, Bodhi, Souz and Coast qualify. BountyDesk, DSH Java Des
 - Keep rpocket-team-JKRiver and resp-cokuy-GO unverified until a README is available.
 
 **Both snapshot groups complete.** After protected merge and exact Production verification, resume on changed evidence for the seven deferred IDs starting with **bloxfruitisthebest93-bit/jarvis-ultimate**. Retry the 25 unresolved census entries when their evidence changes. Start discovery only when the queue is empty.
+
+## 2027-01-01 11:01 UTC · Deferred discovery evidence
+
+Resumed at **bloxfruitisthebest93-bit/jarvis-ultimate** and checked all seven queued IDs through **vine-77/jarvis**. Each of the six accessible repositories had one branch, and all six tips matched the saved revisions. Dotfactory still returned 404 and its organization listed no public repositories. Inspected the pinned trees, available README text and the browser interfaces as plain text. No archive was opened and no upstream code ran. The [interface evidence](../decisions.md) supports two new desktop rows from the original discovery search.
+
+- [bloxfruitisthebest93-bit/jarvis-ultimate](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no, limited to scripted chat and clock responses
+- [deofolgifu/ultron](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · unverified, no README at the [only tip](https://github.com/Deofolgifu/Ultron/blob/10bc5eaa22862c76a07b39518569d861580eb4db/index.html#L41-L78) dated 2027-01-01T00:21:13Z
+
+Compared all 25 previously unresolved census IDs from **ace-052/jarvis** through **yyhdbl/agentcrew** with the last snapshot. All 952 branch tips, default revisions and GitHub license identifications matched. The 23 recorded activity commits and dates still matched branch tips. Ultron brings the unverified count to three. Totals are 1,250 candidates, 758 qualifying, 466 failing and 26 unresolved. No qualifying coverage change, installations, model calls or trials.
+
+**Both groups checked through their last IDs.** After protected merge and Production verification, retry the [five deferred records](../blocked.md) on changed evidence starting with **dot-factory/dotfactory**. Revisit the 26 unresolved entries when their evidence changes. Keep discovery paused until the queue is empty, then resume inclusively at 2027-01-01T04:07:57Z.
