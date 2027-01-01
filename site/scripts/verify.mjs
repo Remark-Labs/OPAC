@@ -14,8 +14,16 @@ function page(path) {
     targets.add(target);
   return html;
 }
-for (const path of ["/", "/compare/"]) {
+for (const path of ["/", "/directory/", "/compare/"]) {
   const html = page(path);
+  if (path === "/") {
+    assert.ok(!html.includes("<table"), "Keep the directory off the homepage");
+    assert.ok(
+      html.includes('action="/directory/"'),
+      "Homepage must submit to the directory",
+    );
+  }
+  if (path === "/directory/") assert.ok(html.includes("<table"), path);
   const payload = JSON.parse(
     html.match(
       /<script type="application\/json" id="data">([^<]+)<\/script>/,
@@ -55,7 +63,7 @@ for (const target of targets) {
 }
 console.log(
   "Verified",
-  agents.length + 4,
+  agents.length + 5,
   "pages and",
   targets.size,
   "local link and asset targets",

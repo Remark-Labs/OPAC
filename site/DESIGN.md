@@ -35,3 +35,7 @@ Use 40–44px controls, generous row padding, aligned columns, quiet icons and a
 Keep the name and level visible on small screens. Wrap controls and prose. Confine any horizontal scrolling to comparison data.
 Use visible keyboard focus and descriptive labels. Indicate sorting with text for assistive technology and an arrow for sighted readers.
 Pair every level with its name. Preserve warnings next to unverified steps. Empty values must explain what is unknown.
+
+## Search homepage
+
+Center the census title (36–68px, Inter 600) and a short introduction above a single search field. Keep the field and result list within 800px, with a 14px radius and a 56–68px field height. Use solid surfaces for legibility over the decorative blue line illustration. Keep shortcuts in compact outlined pills and link the level totals to the directory. On narrow screens, balance the title over two lines and let the categories wrap. Reserve the full table and filters for the directory.

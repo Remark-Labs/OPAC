@@ -118,7 +118,7 @@ export function Layout({
   active: string;
 }) {
   const links = [
-    ["/", "Directory"],
+    ["/directory/", "Directory"],
     ["/compare/", "Compare"],
     ["/about/", "About"],
     ["/exclusions/", "Exclusions"],

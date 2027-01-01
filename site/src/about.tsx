@@ -122,7 +122,7 @@ export function About({ agents, source }: Data) {
             {(Object.keys(categories) as Category[]).map((key) => (
               <div key={key}>
                 <dt>
-                  <a href={"/?category=" + key}>
+                  <a href={"/directory/?category=" + key}>
                     <CategoryLabel value={key} />
                   </a>
                 </dt>
