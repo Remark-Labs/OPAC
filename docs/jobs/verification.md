@@ -372,3 +372,42 @@ Resume at **rrrrrredy/research-toolkit** after **rocketride-org/rocketride-serve
 - [riccardo-belli/ultron](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · yes
 - [rlaope/oh-my-hermes](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [rocketride-org/rocketride-server](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+
+## 2027-01-01 09:35 UTC · Discovery batch 11
+
+Resumed at rrrrrredy/research-toolkit after rocketride-org/rocketride-server with 121 queued and 32 unresolved census IDs. Examined 30 consecutive IDs through sleepybq/memosync. Checked all 4,337 branch tips, complete tree listings and the 29 available READMEs and project licenses at pinned revisions. Eleven repositories missed the inclusive 2026-10-03 cutoff. Five of those had newer alternate tips. SG AI Android returned 404 for the README and exposes only a ZIP. Kept its discovery record pending. Repeated the curated-list comparison after fixing a local search pattern. The release-tag lookup for SandBase’s workspace assistant returned 404, and the tagged guide confirmed a different example. Used the default revision’s build and guide. Preserved [eight confirmed former paths](../decisions.md).
+
+Moved 29 into the census. DeepAnalyze, Jarvis Monarca, SandBase Harness, Academic Commercialization Assessment Agent, AutoGPT Classic and Skyvern qualify. Twenty-two fail. LlamaAgents remains unsure pending a grant for a standalone template. Totals are 1,163 candidates, 732 qualifying, 398 failing, 31 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds four screen-free routes without reviewed input bindings and two unknowns. No installations, model calls or benchmark trials.
+
+Resume at **smaramwbc/statewave** after **sleepybq/memosync**. Of 92 queued, 85 are ahead of the cursor. Retry the [seven pending IDs](../blocked.md) when evidence changes. Revisit all 33 unresolved census IDs and any later additions after the queue snapshot. Run discovery once the queue is empty. Original discovery sources follow.
+
+- [rrrrrredy/research-toolkit](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [rubriclab/maige](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [ruc-datalab/deepanalyze](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [run-llama/llama-agents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · unsure
+- [run-llama/llama_index](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [runmaestro/maestro](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [s1barit4/jarvis-monarca](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · yes
+- [saharmor/voice-lab](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [sakanaai/ai-scientist](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [samholt/l2mac](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [samugit83/redamon](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [sandbaseai/sandbase-harness](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [sandydasari/openacme](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · no
+- [satellitecomponent/neurite](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [saten-private/babycommandagi](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [sbusso/claudeclaw](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [seahyinghang8/blinky](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [seanpixel/teenage-agi](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [semanser/codel](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [senhuh/aria-discord-bot](https://github.com/search?q=%22self-hosted+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [sgappverse/sg-ai-android](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A%3C2027-01-01+pushed%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · pending
+- [shannonbay/quarterdeck](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [shengranhu/adas](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [shuxiachai/academic-commercialization-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [shyvu/houdini-jarvis](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · no
+- [sidhq/multi-gpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [significant-gravitas/autogpt](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · yes
+- [sipyourdrink-ltd/bernstein](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [skyvern-ai/skyvern](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [sleepybq/memosync](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
