@@ -1,3 +1,5 @@
+import { compareUrl } from "./compare";
+import { Columns2 } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
 import {
   ArrowDown,
@@ -99,6 +101,8 @@ function Select({
   );
 }
 export function Directory({ agents, source }: Data) {
+  const [comparing, setComparing] = useState(false);
+  const [picked, setPicked] = useState<string[]>([]);
   const [state, setState] = useState(defaults);
   const search = useRef<HTMLInputElement>(null);
   const table = useRef<HTMLTableElement>(null);
@@ -249,7 +253,7 @@ export function Directory({ agents, source }: Data) {
           onChange={(level) => update({ level })}
         />
       </div>
-      <div className="flex items-center gap-3 my-4 text-[13px] text-secondary">
+      <div className="flex flex-wrap items-center gap-3 my-4 text-[13px] text-secondary">
         <span role="status">
           {number(filtered.length)} {filtered.length === 1 ? "agent" : "agents"}
         </span>
@@ -262,7 +266,37 @@ export function Directory({ agents, source }: Data) {
             Clear filters
           </button>
         )}
-        <label className="ml-auto relative inline-flex items-center gap-1 lg:hidden">
+        <div className="ml-auto flex items-center gap-3">
+          <button
+            aria-pressed={comparing}
+            className="inline-flex items-center gap-1.5 font-medium"
+            onClick={() => {
+              setComparing(!comparing);
+              setPicked([]);
+            }}
+          >
+            {comparing ? (
+              <>
+                <X size={14} />
+                Cancel
+              </>
+            ) : (
+              <>
+                <Columns2 size={15} />
+                Compare
+              </>
+            )}
+          </button>
+          {comparing &&
+            (picked.length ? (
+              <a className="text-primary font-medium" href={compareUrl(picked)}>
+                Compare ({picked.length}/4)
+              </a>
+            ) : (
+              <span role="status">Select up to 4</span>
+            ))}
+        </div>
+        <label className="relative inline-flex items-center gap-1 lg:hidden">
           <ListFilter size={15} />
           {columns[sort]} {desc ? "↓" : "↑"}
           <select
@@ -340,20 +374,42 @@ export function Directory({ agents, source }: Data) {
             {filtered.slice((page - 1) * pageSize, page * pageSize).map((a) => (
               <tr key={a.repo}>
                 <td className="name">
-                  <a
-                    href={url(a)}
-                    aria-label={a.name + " · " + a.repo}
-                    className="block truncate font-semibold"
-                    title={a.repo}
-                  >
-                    {a.name}
-                  </a>
-                  <span
-                    className="block truncate text-secondary text-[13px] mt-0.5"
-                    title={a.description}
-                  >
-                    {a.description}
-                  </span>
+                  <div className="flex gap-3 items-center">
+                    {comparing && (
+                      <input
+                        className="size-4 shrink-0 accent-primary"
+                        type="checkbox"
+                        aria-label={"Compare " + a.repo}
+                        checked={picked.includes(a.repo)}
+                        disabled={
+                          picked.length === 4 && !picked.includes(a.repo)
+                        }
+                        onChange={(e) =>
+                          setPicked(
+                            e.target.checked
+                              ? [...picked, a.repo]
+                              : picked.filter((r) => r !== a.repo),
+                          )
+                        }
+                      />
+                    )}
+                    <div className="min-w-0">
+                      <a
+                        href={url(a)}
+                        aria-label={a.name + " · " + a.repo}
+                        className="block truncate font-semibold"
+                        title={a.repo}
+                      >
+                        {a.name}
+                      </a>
+                      <span
+                        className="block truncate text-secondary text-[13px] mt-0.5"
+                        title={a.description}
+                      >
+                        {a.description}
+                      </span>
+                    </div>
+                  </div>
                 </td>
                 <td className="category">
                   <CategoryLabel value={a.category} />

@@ -495,3 +495,71 @@ h2 svg {
     gap: 28px;
   }
 }
+.picker {
+  max-width: 760px;
+}
+.pick {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+  border-top: 1px solid var(--color-line);
+  padding: 12px;
+}
+.pick:hover,
+.pick:focus-visible {
+  background: var(--color-muted);
+}
+.comparison {
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+}
+.comparison :is(th, td) {
+  padding: 16px;
+  vertical-align: top;
+  text-align: left;
+  line-height: 1.6;
+}
+.comparison tbody th {
+  border-top: 1px solid var(--color-line);
+}
+.comparison :is(th, td) + :is(th, td) {
+  border-left: 1px solid var(--color-line);
+}
+.comparison th:first-child {
+  width: 134px;
+  position: sticky;
+  left: 0;
+}
+.comparison .source {
+  max-width: 100%;
+}
+@media (max-width: 420px) {
+  nav {
+    justify-content: space-between;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .pick {
+    gap: 12px;
+    padding-inline: 4px;
+  }
+  .comparison th:first-child {
+    width: 106px;
+  }
+  .comparison :is(th, td) {
+    padding: 12px 8px;
+  }
+}
+.comparison-frame {
+  overflow-x: auto;
+}
+.comparison-frame {
+  scroll-padding-inline-start: 140px;
+}
+@media (max-width: 420px) {
+  .comparison-frame {
+    scroll-padding-inline-start: 112px;
+  }
+}
