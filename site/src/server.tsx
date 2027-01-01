@@ -1,3 +1,4 @@
+import { Exclusions } from "./exclusions";
 import { About } from "./about";
 import { renderToString } from "react-dom/server";
 import { Directory } from "./directory";
@@ -16,6 +17,11 @@ export function generate(
     title: "About the census",
     path: "/about/",
     html: renderToString(<About source={source} agents={agents} />),
+  });
+  write({
+    title: "What we left out",
+    path: "/exclusions/",
+    html: renderToString(<Exclusions source={source} agents={agents} />),
   });
   for (const agent of agents) {
     write({

@@ -64,14 +64,14 @@ export function AgentPage({ a, source }: { a: Agent; source: string }) {
     ["Last push", date(a.last_push)],
   ] as const;
   return (
-    <Layout source={source} active="Directory">
+    <Layout source={source} active={a.excluded ? "Exclusions" : "Directory"}>
       <article className="details">
         <a
           className="inline-flex items-center gap-2 text-secondary mb-8"
-          href="/"
+          href={a.excluded ? "/exclusions/" : "/"}
         >
           <ArrowLeft size={16} />
-          Directory
+          {a.excluded ? "Exclusions" : "Directory"}
         </a>
         <div className="flex flex-wrap gap-4 items-center">
           <h1>{a.name}</h1>

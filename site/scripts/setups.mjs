@@ -61,10 +61,7 @@ export function setupReader(dir) {
         lines
           .find((l) => /^\s*(?:\*\*)?reason:/i.test(l))
           ?.replace(/^[* ]*reason:[* ]*/i, "") ||
-        line
-          ?.split(/\s[-–—:]\s/)
-          .slice(1)
-          .join(" ") ||
+        line?.match(/DOES NOT QUALIFY[*_` ]*[-–—:]\s*(.+)/i)?.[1] ||
         "",
     };
   };

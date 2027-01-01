@@ -93,6 +93,7 @@ export function Layout({
   const links = [
     ["/", "Directory"],
     ["/about/", "About"],
+    ["/exclusions/", "Exclusions"],
   ];
   return (
     <>
