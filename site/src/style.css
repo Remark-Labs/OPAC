@@ -1,4 +1,5 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
+@source "./";
 @theme {
   --font-sans: "Inter Variable", sans-serif;
   --color-ink: #181a1f;
@@ -561,5 +562,18 @@ h2 svg {
 @media (max-width: 420px) {
   .comparison-frame {
     scroll-padding-inline-start: 112px;
+  }
+}
+@media (max-width: 420px) {
+  .selected:has(select) svg:first-child {
+    display: none;
+  }
+  .selected:has(select) {
+    font-size: 13px;
+    gap: 4px;
+    padding-inline: 8px;
+  }
+  .search input::placeholder {
+    font-size: 13px;
   }
 }
