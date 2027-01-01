@@ -418,3 +418,65 @@ h2 svg {
     padding-top: 28px;
   }
 }
+.reference {
+  max-width: 1040px;
+  margin-inline: auto;
+  padding-top: 56px;
+}
+.reference .intro {
+  max-width: 680px;
+}
+.reference-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 64px;
+  margin-top: 40px;
+  align-items: start;
+}
+.reference-grid aside {
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: 24px;
+}
+.reference-grid aside h2 {
+  margin-bottom: 4px;
+}
+.reference-grid :is(aside p, li),
+.rows dd {
+  color: var(--color-secondary);
+  line-height: 1.7;
+}
+.rows > div {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 16px;
+  padding: 16px 0;
+}
+.rows > div + div {
+  border-top: 1px solid var(--color-line);
+}
+.rows dt {
+  color: var(--color-ink);
+  font-weight: 500;
+}
+.rows dd {
+  text-align: left;
+  font-weight: 400;
+}
+@media (max-width: 900px) {
+  .reference {
+    padding-top: 36px;
+  }
+  .reference-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 24px;
+    margin-bottom: 32px;
+  }
+}
+@media (max-width: 640px) {
+  .rows > div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}

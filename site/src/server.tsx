@@ -1,3 +1,4 @@
+import { About } from "./about";
 import { renderToString } from "react-dom/server";
 import { Directory } from "./directory";
 import { AgentPage } from "./agent";
@@ -11,6 +12,11 @@ export function generate(
     props?: Data;
   }) => void,
 ) {
+  write({
+    title: "About the census",
+    path: "/about/",
+    html: renderToString(<About source={source} agents={agents} />),
+  });
   for (const agent of agents) {
     write({
       title: agent.name + " · " + agent.repo,
