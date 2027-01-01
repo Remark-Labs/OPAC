@@ -6,3 +6,8 @@ Two repositories returned no README through GitHub's README endpoint, and neithe
 
 - [DrakOutsideProton/rpocket-team-JKRiver](https://github.com/DrakOutsideProton/rpocket-team-JKRiver/tree/87d919dda4dfc74399a51b5e1ab9b65abf42ceb3)
 - [TajEldritchoc/resp-cokuy-GO](https://github.com/TajEldritchoc/resp-cokuy-GO/tree/e6ba259f19ac3f2c57b11416124810d5d23a6f8f)
+
+## Benchmark runs · 2027-01-01 UTC
+
+- The owner must choose one model and revision and specify a spending cap before trials. The present budget is zero. Use only a free, offline configuration with no credentials. Do not start paid calls even if a positive cap is proposed. No trials or costs have been recorded.
+- WildClawBench describes live tools. An approved mock-only protocol is needed before comparable runs. Harness-Bench task 267 limits its fixture to within the upstream project. Resolve permission or exclude it and label any partial results. See the [adapter notes](../bench/README.md).
