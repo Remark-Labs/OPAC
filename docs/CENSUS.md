@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 1,044 candidates, **699 qualify, 313 fail, 30 remain unsure after review and two lack READMEs**. The discovery queue has **211 unjudged candidates**, including six awaiting upstream evidence. The 1,042 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 591 have a setup excerpt, 31 have removal steps, 90 document headless use, seven require a screen and 602 are unknown. No installation was tested.
+Of 1,074 candidates, **710 qualify, 332 fail, 30 remain unsure after review and two lack READMEs**. The discovery queue has **181 unjudged candidates**, including six awaiting upstream evidence. The 1,072 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 600 have a setup excerpt, 31 have removal steps, 96 document headless use, eight require a screen and 606 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -49,3 +49,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Discovery batch 5](jobs/verification.md) added 30 reviews through FSB. Atomic Agents, DB-GPT, OpenDraft and FSB qualify. Twenty-four fail and two have unresolved license questions. Three more qualifying agents have setup excerpts, two document screen-free operation and one requires a graphical session.
 - 2027-01-01 UTC · [Discovery batch 6](jobs/verification.md) examined 30 entries through IWE and added 28 reviews. Nine qualify and 19 fail. Databerry and Capy Brisa remain queued pending interface evidence. All nine qualifying agents have setup excerpts. Four document screen-free use, one requires a Windows desktop and four have unknown graphical requirements.
 - 2027-01-01 UTC · [Discovery batch 7](jobs/verification.md) added 30 reviews through Letta. Eight qualify, 21 fail and AgentPilot remains unsure. All eight new qualifying agents have setup excerpts. Three document screen-free use and five have unknown graphical requirements. AITalk also documents removal.
+- 2027-01-01 UTC · [Discovery batch 8](jobs/verification.md) added 30 reviews through amux. Eleven qualify and 19 fail. Nine more qualifying agents have setup excerpts. Six document screen-free use, one requires a graphical session and four have unknown graphical requirements. Two older paths now resolve to Mindstorm.

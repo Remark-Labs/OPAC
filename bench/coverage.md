@@ -349,6 +349,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [lilimozi/openhanako](https://github.com/liliMozi/openhanako/blob/9a6cabf8c513db5edc6cf8179a538c9075885c6e/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ling-stack-org/ling-stack](https://github.com/ling-stack-org/ling-stack/blob/ba8b1cc619ea8451b77b32004b4bfd92d3f56e12/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [linggen/linggen](https://github.com/linggen/linggen/blob/511a5d840b9c1e19595bbaac626482103b3edb29/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [lobu-ai/lobu](https://github.com/lobu-ai/lobu/blob/b09dcd0cf843de16a2d19d84eb866c82cc5fdc24/README.md#L47) | yes | — | No reviewed input binding |
 | [lockhart-ai/penny](https://github.com/lockhart-ai/penny/blob/e780e4a73dc82ced405d3c50983602d5a1fb200c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [lofisu/lofibot](https://github.com/LofiSu/LofiBot/blob/c4b47235c18774aaf723ec8a4d8bab5c3ee7af47/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [lsogod/personal-ai-pai](https://github.com/Lsogod/personal-ai-pai/blob/266e05de4ffb5113ad9ac66f00ba29ca02b294e7/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -356,6 +357,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [lucasnevespereira/nevinho](https://github.com/lucasnevespereira/nevinho/blob/9ff2f809b39676d2beb153ca26874e6e02262c2c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [lumenjsn/aris](https://github.com/LumenJSN/Aris/blob/8c14b5dea83d5f4f0b3e9ecb53a79026a9232ca5/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [lunarstack-co/aldwin](https://github.com/lunarstack-co/aldwin/blob/0bc2902b88f301e76a417dd31d4e655bdcc63be2/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [lusor-ai/lusor](https://github.com/lusor-ai/lusor/blob/a5c110721ad33f6d2793d1410ef13f5df93ae6e9/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ly-ccx/peer-agent](https://github.com/ly-ccx/Peer-Agent/blob/3ecf71570ef2625d212de5af18a71c0c63d1a47d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [maciekd/keep](https://github.com/maciekd/Keep/blob/cc92bf780eb72593d7845dd4974e2cc121040c47/readme.md) | unknown | — | Screen-free operation unconfirmed |
 | [madebywelch/guaca](https://github.com/madebywelch/guaca/blob/6bc2c2b6cee9214188d3c37b14eb65c31bd66e02/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -371,8 +373,11 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [marceloeatworld/clopinette-ai](https://github.com/marceloeatworld/clopinette-ai/blob/5c4c78f8053e89e23a3085054eff20f64f7c760d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [mariagorskikh/open-instinct](https://github.com/mariagorskikh/open-instinct/blob/2e5e71b72622d1262e212da7deb0e785bd95facd/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [marimerllc/rockbot](https://github.com/MarimerLLC/rockbot/blob/87869b0a9232a58616bf9198c370a6cd441168ca/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [markus-global/markus](https://github.com/markus-global/markus/blob/991683fc5be879ce540ff31eb3aeff33dce4f2e3/README.md#L106) | yes | — | No reviewed input binding |
 | [marlburrow/hivekeep](https://github.com/MarlBurroW/hivekeep/blob/e6bf9aea4159312730a690b94697084616b44556/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [marvis-ai/marvis](https://github.com/marvis-ai/marvis/blob/9672b06c9cb00a190dbee13545a320644dd5c78f/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [mastra-ai/mastra](https://github.com/mastra-ai/mastra/blob/938d40a4f2478a1deaa99ae2de0adffe11c8aa00/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [mateaix/mateclaw](https://github.com/mateaix/mateclaw/blob/e745cb189049c548d651353b7be6590a83fb4216/README.md#L159) | yes | — | No reviewed input binding |
 | [matthiasn/lotti](https://github.com/matthiasn/lotti/blob/0e1154b50e63f164808853f8568155fd315f6862/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [mattmezza/humux](https://github.com/mattmezza/humux/blob/ba7611a8ba77747fbb838a9762bcb99d5aeee2de/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [mayukh4/jansky](https://github.com/mayukh4/jansky/blob/8236bea6c9d85c3db2a930f789f48caeb98c8fe7/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -382,11 +387,17 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [memovai/mimiclaw](https://github.com/memovai/mimiclaw/blob/4882fadc572d89c353e12da8773d823bb7f85bf8/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [memtensor/memmy-agent](https://github.com/MemTensor/memmy-agent/blob/efb4edb7d8a53b721007128fae7360ee7ca1efff/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [mengv0320/muse-hub](https://github.com/Mengv0320/muse-hub/blob/157657587655e19a5755cb942d1762b63e517077/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [mervinpraison/praisonai](https://github.com/MervinPraison/PraisonAI/blob/5e878c874b43305ac850213862ee8430655d0e56/README.md#L32) | yes | — | No reviewed input binding |
 | [metaspartan/cybara](https://github.com/metaspartan/cybara/blob/ec549ee7b3eaffc70500ae4211531228bbe048f7/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [metatron98/warmreply](https://github.com/Metatron98/warmreply/blob/261edc192ccb1b49bedefd4b64003484c57a1a56/README.md#L297) | no | — | Requires a graphical session |
+| [metcalfsolutions/satori](https://github.com/MetcalfSolutions/Satori/blob/899505d39ca5d2ea238b3659b4582c7a2b179cc8/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [metixpro/macron-agent](https://github.com/Metixpro/Macron-Agent/blob/f80729c84de573e31ec41ec591683056c92a6911/README.md#L337) | yes | — | No reviewed input binding |
 | [miaotouy/aio-hub](https://github.com/miaotouy/aio-hub/blob/45d089decb65d6947f20125b878abd8bd9292a6c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [miclaldogan/bantzv2](https://github.com/miclaldogan/bantzv2/blob/07acc1226f10f14fcc5569e22ff55e8bed76800a/README.md#L332) | yes | — | No reviewed input binding |
 | [microclaw/microclaw](https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [microsoft/autogen](https://github.com/microsoft/autogen/blob/8390985108cb1e3881f5f7297765758d8ad2540c/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel/blob/f63e0ed87184485933684c2178660f161731f73e/README.md) | yes | — | No reviewed input binding |
+| [microsoft/ufo](https://github.com/microsoft/UFO/blob/eae3c0a8d168c47cb10df0652e293e092eda1078/README.md) | yes | — | No reviewed input binding |
 | [milind-soni/openmausbot](https://github.com/milind-soni/OpenMausBot/blob/455e0c147ffee7f5587f3cb6ef6f0101b873f881/README.md) | yes | — | No reviewed input binding |
 | [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos/blob/f2740fc0f54dc5eabd231b0975aa934faad216a9/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/blob/058a31bc2b2e5de0e51c3f38b9a800114fa55d1b/README.md#L212) | yes | — | No reviewed input binding |

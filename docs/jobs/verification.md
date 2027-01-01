@@ -255,3 +255,42 @@ Resume at **linyilyi/street-fighter-ai** after **letta-ai/letta**. Of 211 queued
 - [leeroo-ai/kapso](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [lehengthu/agent4rec](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
 - [letta-ai/letta](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · yes
+
+## 2027-01-01 08:06 UTC · Discovery batch 8
+
+Resumed at linyilyi/street-fighter-ai after letta-ai/letta with 211 queued and 32 unresolved census IDs. Reviewed 30 consecutive IDs through mixpeek/amux. Checked pinned READMEs, including bello/README.md and ReadMe.md for llama-cpp-agent, complete trees, license evidence and 8,646 branch tips across all pages. Nine repositories lacked a commit on or after 2026-10-03. SkyAGI’s newer alternate tip also missed the cutoff. SWAT Clear declares MIT in the README. No required source was missing. An optional check of mczhuge/Mindstorm returned 404. Preserved two [confirmed NLSOM aliases](../decisions.md).
+
+Moved all 30 into the census. Lobu, Lusor, Markus, Mastra, MateClaw, PraisonAI, WarmReply, Satori, AutoGen, Semantic Kernel and UFO qualify. Nineteen fail. Totals are 1,074 candidates, 710 qualifying, 332 failing, 30 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds six screen-free routes without reviewed input bindings, one graphical requirement and four unknowns. No installations, model calls or benchmark trials.
+
+Resume at **mnfst/manifest** after **mixpeek/amux**. Of 181 queued, 175 are ahead of the cursor. Retry the [six pending IDs](../blocked.md) when evidence changes. Revisit all unresolved census IDs after the queue snapshot, then run discovery once the queue is empty. Original discovery sources follow.
+
+- [linyilyi/street-fighter-ai](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [litanlitudan/skyagi](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [lobu-ai/lobu](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [localixai/localix-cli](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [lochlannulk-ui/swat-clear](https://github.com/search?q=%22AI+teammate%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · no
+- [loupistai/loupist](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [lthoangg/openagentd](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [lumiwealth/lumibot](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [lusor-ai/lusor](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [makson179/bello](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [markeljan/web3gpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [markus-global/markus](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [mastra-ai/mastra](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [mateaix/mateclaw](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [mattabate/life-distributable](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [maximilian-winter/llama-cpp-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [melih-unsal/demogpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [memfreeme/memfree](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [mervinpraison/praisonai](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [metatron98/warmreply](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · yes
+- [metauto-ai/gptswarm](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [metauto-ai/mindstorm](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [metcalfsolutions/satori](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [microsoft/autogen](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [microsoft/jarvis](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [microsoft/semantic-kernel](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [microsoft/ufo](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [mikekelly/agentk](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [minedojo/voyager](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [mixpeek/amux](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
