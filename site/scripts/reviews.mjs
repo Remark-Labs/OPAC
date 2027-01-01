@@ -17,9 +17,13 @@ export function reviewedLicense(row, review) {
     /(?:^|\. )(?:License text identifies|README declares|LICENSE is) ((?:MIT|ISC|(?:Apache|[AL]?GPL|MPL|EPL|BSD)-[\w.-]+?|PolyForm Noncommercial \d+(?:\.\d+)*)(?: option| with a GPL add-on)?)(?=\.(?: |$)|$)/i,
   );
   if (named) return named[1];
+  const dual = notes.match(/(?:^|\. )Dual (MIT or Apache-\d+\.\d+)(?:\.|$)/);
+  if (dual) return dual[1];
   if (/LICENSE (?:contains the MIT grant|separates MIT code from)/i.test(notes))
     return "MIT";
   const reason = review?.qualifies_reason || "";
+  if (/MIT template needs a separate Intelligence license/i.test(reason))
+    return "MIT template + separate Intelligence license";
   if (/\bPolyForm Noncommercial\b/i.test(reason))
     return "PolyForm Noncommercial";
   if (/\bBusiness Source License\b/.test(reason))
@@ -72,19 +76,19 @@ export function exclusionGroup(record) {
   if (/branch tip predates|no recent commit|stale|inactive/i.test(reason))
     return "No recent commit";
   if (
-    /licen[cs]e|commercial|commons clause|functional source|reserves rights|private (?:runtime|source)|source is private|proprietary|closed modules|obfuscated code|redistribution|open.source grant/i.test(
+    /licen[cs](?:e|ing)|without (?:the )?.*agent (?:implementation|source)|commercial|commons clause|functional source|reserves rights|private (?:runtime|source)|source is private|proprietary|closed modules|obfuscated code|redistribution|open.source grant/i.test(
       reason,
     )
   )
     return "Licensing or source availability";
   if (
-    /software development|software feature|code editing|intended for programming|focused on programming|coding agent optimized|focuses on coding|coding session analysis/i.test(
+    /software development|software feature|code editing|intended for programming|focused on programming|coding agent optimized|focuses on coding|coding session analysis|targets coding tasks/i.test(
       reason,
     )
   )
     return "Software development only";
   if (
-    /constructing and invoking|incomplete|no runnable|prototype API|simulation|training engine|library and cloud runner/i.test(
+    /constructing and invoking|incomplete|no runnable|prototype API|business customer service|simulation|training engine|library and cloud runner/i.test(
       reason,
     )
   )
