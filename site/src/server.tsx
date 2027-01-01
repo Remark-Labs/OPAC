@@ -1,3 +1,4 @@
+import { Compare } from "./compare";
 import { Exclusions } from "./exclusions";
 import { About } from "./about";
 import { renderToString } from "react-dom/server";
@@ -40,6 +41,12 @@ export function generate(
         setup: setup && { status: setup.status, file: setup.file },
       })),
   };
+  write({
+    title: "Compare agents",
+    path: "/compare/",
+    html: renderToString(<Compare {...props} />),
+    props,
+  });
   write({
     title: "Open Personal Agents Census",
     path: "/",
