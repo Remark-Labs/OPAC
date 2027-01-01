@@ -1,8 +1,10 @@
-"""Build the website snapshot locally. Treat every upstream value as plain text."""
+"""Validate census sources and export CSV offline. Treat every upstream value as plain text."""
 
 import argparse
 import csv
+import io
 import json
+import math
 import re
 from collections import Counter
 from datetime import date, datetime, timedelta
@@ -100,7 +102,7 @@ def validate(repo, review):
         require(checked - committed <= timedelta(days=90), "90-day activity")
 
 
-def build(data=DATA):
+def audit_export(data, reviews):
     with (data / "agents.csv").open(encoding="utf-8", newline="") as source:
         reader = csv.DictReader(source)
         if reader.fieldnames != list(CSV_FIELDS):
@@ -108,8 +110,6 @@ def build(data=DATA):
         rows = list(reader)
     if not rows or any(None in row or None in row.values() for row in rows):
         raise ValueError("Empty or malformed CSV")
-    reviews = json.loads((data / "reviews.json").read_text(encoding="utf-8"),
-                         object_pairs_hook=unique_object)
     if not isinstance(reviews, dict):
         raise ValueError("Expected reviews keyed by repository")
     repos = {row["repo"] for row in rows}
@@ -143,14 +143,133 @@ def build(data=DATA):
     return result
 
 
+FILES = ("agents", "reviews", "queue", "benchmarks", "results")
+AGENT_FIELDS = set(CSV_FIELDS) | DEFAULTS.keys() | {
+    "id", "aliases", "verified", "baseline", "last_commit", "archived"}
+QUEUE_FIELDS = {"id", "repo", "description", "found_at", "source", "suspected_clone"}
+BENCH_FIELDS = {"id", "repo", "version", "license", "license_url", "notes"}
+RESULT_FIELDS = {"id", "agent", "benchmark", "version", "model", "settings",
+                 "score", "trials", "cost", "date", "log", "source"}
+
+
+def canonical(rows):
+    lines = [json.dumps(row, sort_keys=True, ensure_ascii=False, allow_nan=False,
+                        separators=(",", ":")) for row in sorted(rows, key=lambda r: r["id"])]
+    return "[\n" + ",\n".join(lines) + "\n]\n" if lines else "[]\n"
+
+
+def read_rows(path):
+    rows = json.loads(path.read_bytes().decode(), object_pairs_hook=unique_object)
+    if not isinstance(rows, list) or any(not isinstance(r, dict) or
+            not isinstance(r.get("id"), str) or not r["id"] for r in rows):
+        raise ValueError(f"{path}: expected records with IDs")
+    if len({r["id"] for r in rows}) != len(rows):
+        raise ValueError(f"{path}: duplicate id")
+    return rows
+
+
+def check(ok, row):
+    if not ok:
+        raise ValueError(f"Invalid record: {row.get('id')}")
+
+
+def iso_day(value):
+    return date.fromisoformat(value).isoformat() == value
+
+
+def repository(key):
+    return isinstance(key, str) and REPOSITORY.fullmatch(key) and key.split("/")[1].strip(".")
+
+
+def validate_aux(tables, identities):
+    ids = {r["id"] for r in tables["agents"]}
+    for r in tables["queue"]:
+        check(r.keys() == QUEUE_FIELDS and repository(r["repo"]) and
+              r["repo"].lower() == r["id"] and r["id"] not in identities and
+              isinstance(r["description"], str) and r["source"].startswith("https://")
+              and iso_day(r["found_at"]) and type(r["suspected_clone"]) is bool, r)
+    versions = {}
+    for r in tables["benchmarks"]:
+        check(r.keys() == BENCH_FIELDS and repository(r["repo"]) and
+              all(isinstance(v, str) and v.strip() for v in r.values()) and
+              re.fullmatch("[a-z0-9-]+", r["id"]) and
+              re.fullmatch("[0-9a-f]{40}|[0-9a-f]{64}", r["version"]) and
+              (r["license_url"] == "unknown" or r["license_url"].startswith("https://")), r)
+        versions[r["id"]] = r["version"]
+    for r in tables["results"]:
+        check(r.keys() == RESULT_FIELDS and r["agent"] in ids and
+              r["benchmark"] in versions and r["version"] == versions[r["benchmark"]] and
+              r["source"] in ("run by OPAC", "published by authors") and
+              iso_day(r["date"]) and r["log"].startswith("https://") and
+              isinstance(r["model"], str) and r["model"].strip() and
+              isinstance(r["settings"], dict) and r["settings"] and
+              type(r["trials"]) is int and r["trials"] > 0 and
+              all(type(r[k]) in (int, float) and math.isfinite(r[k])
+                  for k in ("cost", "score")) and r["cost"] >= 0, r)
+
+
+def export(rows):
+    output = io.StringIO(newline="")
+    writer = csv.DictWriter(output, fieldnames=CSV_FIELDS, extrasaction="ignore")
+    writer.writeheader()
+    for r in sorted(rows, key=lambda r: (r["baseline"] is None,
+                                        (r["baseline"] or {}).get("position"), r["id"])):
+        writer.writerow({**r, **(r["baseline"] or {})})
+    return output.getvalue().encode()
+
+
+def build(data=DATA, *, write=False):
+    tables = {name: read_rows(data / f"{name}.json") for name in FILES}
+    agents = tables["agents"]
+    reviews = {r["id"]: {k: v for k, v in r.items() if k != "id"}
+               for r in tables["reviews"]}
+    identities = set()
+    positions = []
+    csv_reviews = {}
+    exported_names = {r["id"]: (r["baseline"] or r)["repo"] for r in agents}
+    for r in agents:
+        key = r["id"]
+        check(r.keys() == AGENT_FIELDS and repository(key) and key == key.lower() and
+              repository(r["repo"]) and isinstance(r["aliases"], list) and
+              r["aliases"] == sorted(set(r["aliases"])) and
+              r["repo"].lower() in [key, *r["aliases"]], r)
+        for name in [key, *r["aliases"]]:
+            check(repository(name) and name == name.lower() and name not in identities, r)
+            identities.add(name)
+        check(r["category"] in CATEGORIES and type(r["stars"]) is int and r["stars"] >= 0
+              and all(isinstance(r[k], str) for k in CSV_FIELDS if k != "stars")
+              and (type(r["archived"]) is bool or r["archived"] == "unknown")
+              and (r["last_commit"] == "unknown" or iso_day(r["last_commit"])), r)
+        base = r["baseline"]
+        if base is not None:
+            check(base.keys() == {"position", "repo", "stars", "last_push", "live_90d"}
+                  and type(base["position"]) is int and base["repo"].lower() == key
+                  and type(base["stars"]) is int and base["stars"] >= 0, r)
+            positions.append(base["position"])
+        review = reviews.pop(key, None)
+        if review is not None:
+            validate(key, review)
+            target = review["rebrand_of"]
+            if target != "unknown":
+                check(target in exported_names and target != key, r)
+                review = dict(review, rebrand_of=exported_names[target])
+            csv_reviews[exported_names[key]] = review
+        r.update(verified=review is not None, **{k: (review or DEFAULTS)[k] for k in DEFAULTS})
+    if not agents or reviews or sorted(positions) != list(range(len(positions))):
+        raise ValueError("Empty census, unmatched reviews or broken baseline order")
+    validate_aux(tables, identities)
+    outputs = {data / f"{name}.json": canonical(rows).encode() for name, rows in tables.items()}
+    outputs[data / "agents.csv"] = export(agents)
+    for path, content in outputs.items():
+        if write:
+            path.write_bytes(content)
+        elif not path.exists() or path.read_bytes() != content:
+            raise ValueError(f"Stale or noncanonical {path.name}. Run python3 scripts/build_agents.py")
+    audit_export(data, csv_reviews)
+    return agents
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Fail if output differs")
-    args = parser.parse_args()
-    target = DATA / "agents.json"
-    content = json.dumps(build(), indent=2, ensure_ascii=False) + "\n"
-    if args.check:
-        if not target.exists() or target.read_text(encoding="utf-8") != content:
-            raise SystemExit("Stale agents.json. Run python3 scripts/build_agents.py")
-    else:
-        target.write_text(content, encoding="utf-8")
+    build(write=not parser.parse_args().check)

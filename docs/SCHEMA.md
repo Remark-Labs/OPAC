@@ -1,21 +1,25 @@
-# Website data contract
+# OPAC data contract
 
-Read `data/agents.json` as a UTF-8 JSON array. Each object represents one row of [agents.csv](../data/agents.csv), in CSV order. All keys are required. Use `repo` as the stable key within a snapshot. Compare it case-insensitively. Do not use the display name as a key.
+The sources are [agents.json](../data/agents.json) for identity and metadata and [reviews.json](../data/reviews.json) for review evidence. All five JSON files are UTF-8 arrays, ascending by unique string `id`. Use one compact object per line, keys sorted lexically at every depth, LF endings and a final newline. Empty arrays are `[]`. Use the builder for exact formatting.
+
+An agent's permanent `id` is its first lowercase GitHub owner/repo. Keep `repo` as the current case-preserving path. On a confirmed rename retain the ID and add the new lowercase path to sorted `aliases`, retaining all intervening paths. IDs and aliases are globally unique. Never recycle a path. Use ID for joins, including `rebrand_of`. A `parent_project` can be an external repository. Never key by display name.
+
+The site reads the agent array directly. The builder projects review fields into it from the corresponding review, or supplies the unverified defaults below. Edit the review source and regenerate. Every agent also has `last_commit` (UTC YYYY-MM-DD or `unknown`), `archived` (boolean or `unknown`) and `baseline`. For the original 860, baseline stores zero-based CSV position and original repo, stars, last_push and live_90d. For later rows use null. Refresh current metadata without overwriting baseline values or original judgments.
 
 ## Original fields
 
-Keep CSV values unchanged, including empty strings, except for the numeric conversion of stars. These are the original description-based judgments, even after review.
+These are the export columns in header order. Keep empty strings. Reviewed categories are separate.
 
 | Key | JSON type | Meaning |
 | --- | --- | --- |
 | `name` | string | Original display name |
 | `repo` | string | GitHub owner/repository |
 | `category` | string | Original [category](INCLUSION.md#categories) |
-| `stars` | integer | GitHub stars at collection time |
-| `last_push` | string | Original GitHub push date, YYYY-MM-DD |
+| `stars` | integer | GitHub stars at last refresh |
+| `last_push` | string | GitHub push date, YYYY-MM-DD |
 | `license` | string | Original license label, including unresolved `CHECK` |
 | `language` | string | Primary repository language |
-| `live_90d` | string | Original activity flag, e.g. `yes` |
+| `live_90d` | string | Activity flag, e.g. `yes` |
 | `benchmarks` | string | Original semicolon-separated labels or empty string |
 | `description` | string | Original GitHub description |
 | `review` | string | Original screening round |
@@ -41,13 +45,11 @@ For confirmed listings, filter on `verified === true && qualifies === "yes"`. Ke
 
 ## Rebuilding and auditing
 
-Run `python3 scripts/build_agents.py` from the repository root to regenerate the snapshot offline. Run `python3 scripts/build_agents.py --check` to validate the reviews and check that the committed snapshot matches. The builder reads data only and never runs recorded commands.
+Run `python3 scripts/build_agents.py` to format sources, sync the site projection and regenerate [agents.csv](../data/agents.csv). The CSV is a generated historical export with the original header, CRLF and original baseline order and values, followed by subsequent candidates in ID order. Never edit it directly. The separate under-10-star CSV is a historical research backlog outside the live tables.
 
-Run `python3 -m unittest discover -s scripts` to test the contract offline. Run both checks before submitting a change. Validation checks evidence references for consistency and format. Source accuracy still requires inspecting upstream text at the recorded revision.
+Run `python3 scripts/build_agents.py --check` and `python3 -m unittest discover -s scripts` before submitting. The check compares bytes, validates references and re-reads the export. Neither command executes recorded instructions.
 
-Keep the CSV header in the order shown above. Update the builder, contract and tests together before adding review fields. The builder rejects duplicate keys, unexpected fields and unknown repository references to prevent silent data loss.
-
-[reviews.json](../data/reviews.json) is a separate object keyed by CSV `repo`. Add a record only after reviewing the README. Its presence sets `verified` to true. The other nine review fields above are copied into the website snapshot. These additional audit fields stay in the review file.
+Each review has an agent `id`, the nine review values above (omit the derived `verified`) and the following audit fields. Only add one after reading the README.
 
 | Key | Meaning |
 | --- | --- |
@@ -64,3 +66,10 @@ Keep the CSV header in the order shown above. Update the builder, contract and t
 | `evidence_notes` | Optional context about licensing, earlier names or setup prerequisites. |
 
 For source inspection, open `https://github.com/{repo}/blob/{readme_commit}/README.md` or substitute the recorded README, license or installation path. Append `#L{number}` to inspect a cited line. For activity, open `https://github.com/{repo}/commit/{activity_commit}`. Review dates and decisions describe the recorded snapshot.
+
+
+## Discovery and benchmark records
+
+- [queue.json](../data/queue.json) holds unjudged repositories. Use lowercase `id`, case-preserving `repo`, verbatim `description` (empty if absent), first `source` HTTPS search or list URL, UTC discovery day `found_at`, and boolean `suspected_clone`. Flag all members of repeated nonempty description groups. Exclude known identities and aliases. Move a candidate into agents when processed. Preserve source provenance in the run log.
+- [benchmarks.json](../data/benchmarks.json) catalogs published suites. Use a lowercase kebab-case `id`, GitHub `repo`, full commit `version`, `license`, pinned `license_url` and `notes` on scope and restrictions. Use `unknown` for unresolved license evidence. Keep referenced versions immutable, adding a distinct ID for a later revision.
+- [results.json](../data/results.json) contains completed measurements only. Use a unique stable run `id`, `agent` ID, `benchmark` ID, matching `version`, exact `model`, nonempty `settings` object, numeric `score` in the suite's native scale, positive integer `trials`, nonnegative USD `cost`, UTC `date`, HTTPS `log` and `source` equal to `run by OPAC` or `published by authors`. Report these populations separately. Never convert old free-text benchmark labels to scores. Keep skipped agents and failure reasons in bench/ and the job log, never as zero scores.
