@@ -108,6 +108,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [byte271/blinkdive](https://github.com/byte271/BlinkDive/blob/909967a5e580c21fe72069fd7808a459e21f665d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow/blob/e6b034e445d027a3022c481b7d265a1950fa1166/README.md) | yes | — | No reviewed input binding |
 | [camel-ai/camel](https://github.com/camel-ai/camel/blob/e1414804a2c748e03f5c09354805317b4fadb6e9/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [canner/wrenai](https://github.com/Canner/WrenAI/blob/93af5d643d6e0c53c38e93969c0f9d7244d5b570/README.md) | yes | — | No reviewed input binding |
 | [caprista/karvyloop](https://github.com/Caprista/KarvyLoop/blob/06a07f63ecefbe61cc1636953851a3361a9c4cea/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [carbongotfound/altitude](https://github.com/carbongotfound/altitude/blob/0b153ae7fc299bc3f0fba577638c747d787062de/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/19101f8d66965221f73f8ba3e642508778564986/README.md#L314) | yes | — | No reviewed input binding |

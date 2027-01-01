@@ -542,3 +542,13 @@ Resumed at **bloxfruitisthebest93-bit/jarvis-ultimate** and checked all seven qu
 Compared all 25 previously unresolved census IDs from **ace-052/jarvis** through **yyhdbl/agentcrew** with the last snapshot. All 952 branch tips, default revisions and GitHub license identifications matched. The 23 recorded activity commits and dates still matched branch tips. Ultron brings the unverified count to three. Totals are 1,250 candidates, 758 qualifying, 466 failing and 26 unresolved. No qualifying coverage change, installations, model calls or trials.
 
 **Both groups checked through their last IDs.** After protected merge and Production verification, retry the [five deferred records](../blocked.md) on changed evidence starting with **dot-factory/dotfactory**. Revisit the 26 unresolved entries when their evidence changes. Keep discovery paused until the queue is empty, then resume inclusively at 2027-01-01T04:07:57Z.
+
+## 2027-01-01 11:32 UTC · Standalone analysis and chat interfaces
+
+Resumed at **dot-factory/dotfactory** and checked all five deferred IDs through **vine-77/jarvis**. Dotfactory returned 404. The other four still have one branch each, unchanged trees and no new interface evidence. The three available READMEs matched byte for byte, including the empty file. The Android ZIP remained unopened. All five [retry triggers](../blocked.md) and discovery URLs remain in place.
+
+Checked 26 unresolved census IDs from **ace-052/jarvis** through **yyhdbl/agentcrew**. Compared 954 branch tips, the default revisions and license identifications with the last snapshot. All 23 recorded activity revisions and timestamps still match branch tips. Only Halo’s branch list changed. One branch advanced and another appeared. Updated its latest commit day and documented access and channels. The three missing README revisions are unchanged.
+
+[Component and interface evidence](../decisions.md) resolved three reviews. WrenAI qualifies and adds one [screen-free entry without a reviewed input binding](../../bench/coverage.md). Ace-052’s Jarvis and llamananodemo fail. Totals are 1,250 candidates, 759 qualifying, 468 failing, 20 reviewed unsure and three unverified. No installation, model call or benchmark trial.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the five deferred IDs starting at **dot-factory/dotfactory** on changed evidence. Recheck the 23 unresolved census entries starting at **actionbook/actionbook** as evidence changes. Keep discovery paused until the queue is empty, then resume inclusively at 2027-01-01T04:07:57Z.
