@@ -411,3 +411,42 @@ Resume at **smaramwbc/statewave** after **sleepybq/memosync**. Of 92 queued, 85 
 - [sipyourdrink-ltd/bernstein](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [skyvern-ai/skyvern](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
 - [sleepybq/memosync](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+
+## 2027-01-01 10:04 UTC · Discovery batch 12
+
+Resumed at smaramwbc/statewave after sleepybq/memosync with 92 queued and 33 unresolved census IDs. Reviewed 30 consecutive IDs through technion-kishony-lab/data-to-paper at pinned default revisions. Inspected complete tree listings, READMEs, available licenses and all 8,003 branch tips. Thirteen default tips predated 2026-10-03. Only SWE-agent reached the cutoff on another branch. Steamship’s newer alternate tip was still too old. Its README declares MIT. Dot CLI lacks a confirmed grant and documents only a mock. Retried a supplemental document lookup after branch pagination finished and repeated the alias check after a local shell variable collision. No evidence requests remain outstanding for the batch. Preserved [six confirmed redirects](../decisions.md).
+
+Moved all 30 into the census. Jev Social, Socai, SourceWeft, Lunaria, Stigmer, Strands and SwarmClaw qualify. Twenty-three fail. Totals are 1,193 candidates, 739 qualifying, 421 failing, 31 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds three screen-free routes without reviewed input bindings and four unknowns. No installations, model calls or benchmark trials.
+
+Resume at **tenequm/pond** after **technion-kishony-lab/data-to-paper**. Of 62 queued, 55 are ahead of the cursor. Retry the [seven pending IDs](../blocked.md) when evidence changes. Revisit all 33 unresolved census IDs and any later additions after the queue snapshot. Run discovery once the queue is empty. Original discovery sources follow.
+
+- [smaramwbc/statewave](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [smol-ai/developer](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [socai-io/jev-social](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [socai-io/socai](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [sopaco/cortex-mem](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [sourceweft/sourceweft](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [sp4c3dr4g0n2/velatura](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · yes
+- [speakeasy-api/gram](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [spider-rs/spider](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [splashxmoon/friday-code](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [stackwiseai/stackwise](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [stakpak/agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [stanford-oval/storm](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [stanfordnlp/dspy](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [steamship-core/langchain-production-starter](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [steel-dev/steel-browser](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [stepanogil/autonomous-hr-chatbot](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [stevehuang0115/crewly](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [stigmer/stigmer](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [stitionai/devika](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [strands-agents/harness-sdk](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [super-agent-os/plugins](https://github.com/search?q=topics%3A%3E0+created%3A%3C2027-01-01+pushed%3A2027-01-01T03%3A09%3A00Z..2027-01-01T03%3A12%3A29Z&type=repositories) · no
+- [superagent-ai/superagent](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [swarmclawai/swarmclaw](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · yes
+- [swe-agent/swe-agent](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [taxyai/browser-extension](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [tbols2721/dot-cli](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · no
+- [team-commonly/commonly](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [team-openpm/workgpt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [technion-kishony-lab/data-to-paper](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no

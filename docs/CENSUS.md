@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 1,163 candidates, **732 qualify, 398 fail, 31 remain unsure after review and two lack READMEs**. The discovery queue has **92 unjudged candidates**, including seven awaiting upstream evidence. The 1,161 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 622 have a setup excerpt, 31 have removal steps, 110 document headless use, 12 require a screen and 610 are unknown. No installation was tested.
+Of 1,193 candidates, **739 qualify, 421 fail, 31 remain unsure after review and two lack READMEs**. The discovery queue has **62 unjudged candidates**, including seven awaiting upstream evidence. The 1,191 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 629 have a setup excerpt, 32 have removal steps, 113 document headless use, 12 require a screen and 614 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -53,3 +53,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Discovery batch 9](jobs/verification.md) added 30 reviews through Orchestrator.inc. Ten qualify and 20 fail. All ten new qualifying agents have setup excerpts. Seven document screen-free operation, two require a graphical session and one has unknown graphical requirements. Four former paths now resolve to three current repositories.
 - 2027-01-01 UTC · [Discovery batch 10](jobs/verification.md) added 30 reviews through RocketRide. Six qualify and 24 fail. All six qualifying agents have setup excerpts. Three document screen-free operation, two require a graphical session and one has unknown graphical requirements. Three former repository paths were confirmed.
 - 2027-01-01 UTC · [Discovery batch 11](jobs/verification.md) examined 30 entries through MemoSync and added 29 reviews. Six qualify, 22 fail and LlamaAgents remains unsure. SG AI Android stays queued. All six qualifying agents have setup excerpts. Four document screen-free use and two have unknown graphical requirements. Eight former paths were confirmed.
+- 2027-01-01 UTC · [Discovery batch 12](jobs/verification.md) added 30 reviews through data-to-paper. Seven qualify and 23 fail. All seven qualifying agents document setup, three support screen-free use and four have unknown graphical requirements. Lunaria also documents removal. Six repository redirects were confirmed.

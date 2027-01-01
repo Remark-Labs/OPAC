@@ -598,10 +598,14 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [smixs/agent-second-brain](https://github.com/smixs/agent-second-brain/blob/7828ed62cf76aae87bee7f2660468ab88495cf3d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [smixs/iva-agent](https://github.com/smixs/iva-agent/blob/344eb09fa989c19a8cb9e859ea2672de07445594/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [smixs/pi-durable-telegram](https://github.com/smixs/pi-durable-telegram/blob/0abc82938e89b080ab3d53d6db90fd5c85d73881/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [socai-io/jev-social](https://github.com/socai-io/jev-social/blob/285f9d92e8ca85a0de094321e9abc37513ac1ce1/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [socai-io/socai](https://github.com/socai-io/socai/blob/e0e3338333a659b1dbf047f18d9f440ccaceb39a/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [soketlabs/loop](https://github.com/soketlabs/loop/blob/18a973567b57133141c6505f4e1044f6de95a059/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sonichi/sutando](https://github.com/sonichi/sutando/blob/421b3fcb77f5e65c721728fd49e62838ae7a6cdd/README.md#L170) | yes | — | No reviewed input binding |
 | [souravberaakaspeed/xiryn](https://github.com/SouravBeraAkaSpeed/xiryn/blob/c56fd59c642ef56a4fa9e697ed218581473529ad/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [souravdey777/notchling](https://github.com/Souravdey777/notchling/blob/a06e9d722bd05a4d155b530b2b438a853e1d133b/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [sourceweft/sourceweft](https://github.com/SourceWeft/SourceWeft/blob/6708a595698de9d886bb4b668bea093fa6015753/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [sp4c3dr4g0n2/velatura](https://github.com/sp4c3dr4g0n2/lunaria/blob/4d29ec5a569072d05dd3ffaba06c23915398936c/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [spinabot/brigade](https://github.com/spinabot/brigade/blob/6aa84b6ba9c749951a2f6801f887bfdc1d86bdc8/README.md) | yes | — | No reviewed input binding |
 | [spytensor/muster](https://github.com/spytensor/muster/blob/8af7e6d38edd036d7ab028d03ce9396e1b36fe70/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sss-sunshine/qwendive](https://github.com/SSS-Sunshine/QwenDive/blob/463941aa78603da313447eddce308f0a0da810bd/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -609,12 +613,15 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [stanislawherjan1/something](https://github.com/stanislawherjan1/Something/blob/303ddaeadac0ea051057bc46c67252ff599577c4/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [staruhub/crewclaw](https://github.com/staruhub/CrewClaw/blob/9e456e51064580bab3206d0e837018cfafdb7962/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [steelman-labs/open-skydive](https://github.com/Steelman-Labs/open-skydive/blob/b7ad4c92a12f1a859230b610f3547362ce14b2f0/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [stigmer/stigmer](https://github.com/stigmer/stigmer/blob/a20607ad2341f3d84c94514e0ba274c294e8f730/README.md#L45) | yes | — | No reviewed input binding |
+| [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk/blob/ccc1de4720823835ae1a5077c42a5a79f9cb2617/README.md) | yes | — | No reviewed input binding |
 | [studio1-oss/opencrewbot](https://github.com/Studio1-OSS/OpenCrewBot/blob/4784e3abd96fc62ac5fd7a08f025102771a5bbaa/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [studio1-oss/openduet](https://github.com/Studio1-OSS/OpenDuet/blob/d0427239699dfe2d4609b0d2c93161ce0e425f18/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sudojacky/tinybot](https://github.com/SudoJacky/tinybot/blob/4d2b80c00a89531c1be931aedfc897dbe4635aea/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [suitedaces/dorabot](https://github.com/suitedaces/dorabot/blob/7b8f46d4070b1d93b3e1e26efb0d79f894eb43b1/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sujankim/jarvis-ai-platform](https://github.com/sujankim/jarvis-ai-platform/blob/8c4f0615ae0bf6d45c1ae2319ae038ac22688823/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [suren878/matrixclaw](https://github.com/Suren878/matrixclaw/blob/c684c5eb8513a95e215fd4549c858c2344385821/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [swarmclawai/swarmclaw](https://github.com/swarmclawai/swarmclaw/blob/2facffcc4e226e0f9c88cc745a07eeb3c8f51f8a/README.md#L1127) | yes | — | No reviewed input binding |
 | [swordtraveller/codey](https://github.com/swordtraveller/codey/blob/d6102a0e3e105750bdf79027fa97e336cff85b2a/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [sylinko/everywhere](https://github.com/Sylinko/Everywhere/blob/19a2f3f22856c525eff18f1a22acaf6740fc8e4d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [syntheticautonomicmind/sam](https://github.com/SyntheticAutonomicMind/SAM/blob/20e668a56d946f46543fa819e08d7013441f31bd/README.md) | unknown | — | Screen-free operation unconfirmed |
