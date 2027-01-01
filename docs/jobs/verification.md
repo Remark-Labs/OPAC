@@ -294,3 +294,42 @@ Resume at **mnfst/manifest** after **mixpeek/amux**. Of 181 queued, 175 are ahea
 - [mikekelly/agentk](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [minedojo/voyager](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
 - [mixpeek/amux](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+
+## 2027-01-01 08:34 UTC · Discovery batch 9
+
+Resumed at mnfst/manifest after mixpeek/amux with 181 queued and 32 unresolved census IDs. Reviewed 30 consecutive IDs through orchestratorinc/agent-orchestrator. Checked pinned READMEs, full tree listings, license texts, relevant component grants and 15,063 branch tips across all pages. Eight repositories had no commit on or after 2026-10-03. Agency’s newer alternate branch also missed the cutoff. Three image filenames matched the notice search and failed text retrieval. Restricted the follow-up to text documents and recovered all required notices. No decision relied on an image. Preserved [four confirmed former paths](../decisions.md).
+
+Moved all 30 into the census. LLM Agents, ALFRED, Nanobrowser, NetMonitor AI, Nodecode, Omnara, ESP32 iPhone Agent, Open Multi-Agent, ChatDev and ConnectOnion qualify. Twenty fail. Totals are 1,104 candidates, 720 qualifying, 352 failing, 30 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds seven screen-free routes without reviewed input bindings, two graphical requirements and one unknown. No installations, model calls or benchmark trials.
+
+Resume at **ordewell/ordewell** after **orchestratorinc/agent-orchestrator**. Of 151 queued, 145 are ahead of the cursor. Retry the [six pending IDs](../blocked.md) when evidence changes. Revisit all unresolved census IDs after the queue snapshot, then run discovery once the queue is empty. Original discovery sources follow.
+
+- [mnfst/manifest](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [mochow13/keen-code](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [mpaepper/llm_agents](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [mrrobot368/alfred](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · yes
+- [muvon/octomind](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [myshell-ai/ailice](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [nano-collective/nanocoder](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [nanobrowser/nanobrowser](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [neurocult/agency](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [nhscan/netmonitor-ai](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · yes
+- [nicedreamzapp/claude-code-local](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [nicepkg/gpt-runner](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [nocompiler-dev/h5i](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [nodecode-ai/nodecode](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [omnara-ai/omnara](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [onehumanbeing/esp32-iphone-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [oneirocom/magick](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [oomol-lab/open-connector](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [open-multi-agent/open-multi-agent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [openai/swarm](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [openbmb/agentverse](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [openbmb/chatdev](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [openbmb/repoagent](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [openbmb/xagent](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [openhands/openhands](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · no
+- [openonion/connectonion](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [openqodex/openqodex](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [openwong2kim/wmux](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [orbi-build/orbi](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [orchestratorinc/agent-orchestrator](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
