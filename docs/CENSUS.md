@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 986 candidates, **682 qualify, 273 fail, 29 remain unsure after review and two lack READMEs**. The discovery queue has **269 unjudged candidates**, including four awaiting upstream evidence. The 984 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 574 have a setup excerpt, 30 have removal steps, 83 document headless use, six require a screen and 593 are unknown. No installation was tested.
+Of 1,014 candidates, **691 qualify, 292 fail, 29 remain unsure after review and two lack READMEs**. The discovery queue has **241 unjudged candidates**, including six awaiting upstream evidence. The 1,012 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 583 have a setup excerpt, 30 have removal steps, 87 document headless use, seven require a screen and 597 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -47,3 +47,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Discovery batch 3](jobs/verification.md) examined 30 entries through Dorothy and added 29 reviews. Six qualify, 20 fail and three remain unsure. Jarvis Ultimate stays queued pending interface evidence. Five more qualifying agents have setup excerpts, two document headless use and one requires an unlocked screen.
 - 2027-01-01 UTC · [Discovery batch 4](jobs/verification.md) examined 30 entries through Dotfactory and added 28 reviews. Five qualify, 22 fail and KAIRO remains unsure. Ultron and Dotfactory stay queued. All five new qualifying agents document setup and screen-free use. CraftBot also documents removal.
 - 2027-01-01 UTC · [Discovery batch 5](jobs/verification.md) added 30 reviews through FSB. Atomic Agents, DB-GPT, OpenDraft and FSB qualify. Twenty-four fail and two have unresolved license questions. Three more qualifying agents have setup excerpts, two document screen-free operation and one requires a graphical session.
+- 2027-01-01 UTC · [Discovery batch 6](jobs/verification.md) examined 30 entries through IWE and added 28 reviews. Nine qualify and 19 fail. Databerry and Capy Brisa remain queued pending interface evidence. All nine qualifying agents have setup excerpts. Four document screen-free use, one requires a Windows desktop and four have unknown graphical requirements.
