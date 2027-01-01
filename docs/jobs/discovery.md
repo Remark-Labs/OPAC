@@ -8,7 +8,7 @@
 - Refreshed 860 repositories. Filled all last commit days and archive flags. Stars changed on 107, push dates on 99 and activity flags on seven. Four archived, seven stale. No failed metadata lookups. No changes to pinned eligibility.
 - GitHub returned 404 for sourcegraph/sourcegraph, dust-tt/dust and agentsmesh/agentsmesh. Retry if a current path appears. Next run begins at 2027-01-01T04:07:57Z after the queue has been processed. Compare list revisions below.
 
-- [CrawlScript/awesome-personal-ai-agents](https://github.com/CrawlScript/awesome-personal-ai-agents/blob/f31dcca667be676eb526ccaebcf3793ca6e47073/README.md) at `f31dcca667be676eb526ccaebcf3793ca6e47073`
-- [ishandutta2007/Awesome-Personal-AI-Agents](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) at `7982a0ad5b01d651c778356599b0a5b2eeab6fac`
-- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) at `9b6849024f885cc1fc4efbf6033ff19f512c386a`
-- [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) at `c95219287fb96b5ac1358cdcea9eaef0b71a3b48`
+- [CrawlScript/awesome-personal-ai-agents](https://github.com/CrawlScript/awesome-personal-ai-agents/blob/f31dcca667be676eb526ccaebcf3793ca6e47073/README.md)
+- [ishandutta2007/Awesome-Personal-AI-Agents](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md)
+- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md)
+- [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md)

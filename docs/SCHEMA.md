@@ -32,6 +32,7 @@ These are the export columns in header order. Keep empty strings. Reviewed categ
 | `qualifies` | string | `yes`, `no` or `unsure` under the [inclusion rules](INCLUSION.md) |
 | `qualifies_reason` | string | Evidence supporting the decision or the outstanding question |
 | `install_command` | string | One documented installation route, with LF between commands if needed |
+| `install_remote_execution` | boolean | Derived on agents only. True when a command fetches and executes code in one step, including shell pipelines, chained retrieval and execution, package runners and container launches. False for unknown commands, ordinary package installs or separate download and execution steps. False does not establish safety. |
 | `uninstall_command` | string | Documented removal command. Never infer it from an installer. |
 | `channels` | string array | Documented user interfaces and messaging services, e.g. `["CLI", "Telegram"]` |
 | `access_requested` | string array | Documented credentials, permissions and resources, including optional access where identified |
@@ -49,7 +50,7 @@ Run `python3 scripts/build_agents.py` to format sources, sync the site projectio
 
 Run `python3 scripts/build_agents.py --check` and `python3 -m unittest discover -s scripts` before submitting. The check compares bytes, validates references and re-reads the export. Neither command executes recorded instructions.
 
-Each review has an agent `id`, the nine review values above (omit the derived `verified`) and the following audit fields. Only add one after reading the README.
+Each review has an agent `id`, the nine review values above (omit the derived `verified` and `install_remote_execution`) and the following audit fields. Only add one after reading the README.
 
 | Key | Meaning |
 | --- | --- |

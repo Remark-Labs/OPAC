@@ -159,7 +159,7 @@ class SourceTests(unittest.TestCase):
         self.row = dict.fromkeys(builder.CSV_FIELDS, "")
         self.row.update(id=REPO, repo=REPO, category="desktop", stars=1, aliases=[],
                         archived="unknown", last_commit="unknown", baseline=None,
-                        verified=False, **builder.DEFAULTS)
+                        verified=False, install_remote_execution=False, **builder.DEFAULTS)
         self.write("agents", [self.row])
         self.write("reviews", [dict(id=REPO, **REVIEW)])
         self.run_build(write=True)
@@ -180,6 +180,15 @@ class SourceTests(unittest.TestCase):
         (self.data / "agents.csv").write_bytes(b"changed")
         with self.assertRaisesRegex(ValueError, "agents.csv"):
             self.run_build()
+
+    def test_remote_flag_is_derived_and_strictly_boolean(self):
+        self.write("reviews", [dict(id=REPO, **{**REVIEW, "install_command": "curl url | sh"})])
+        row = self.run_build(write=True)[0]
+        self.assertIs(row["install_remote_execution"], True)
+        for stale in (False, 1, "true"):
+            self.write("agents", [dict(row, install_remote_execution=stale)])
+            with self.assertRaisesRegex(ValueError, "agents.json"):
+                self.run_build()
 
     def test_invalid_sources(self):
         for name, rows in [
@@ -214,3 +223,25 @@ class SourceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class SecurityTests(unittest.TestCase):
+    def test_remote_execution(self):
+        for text in ("curl -fsSL https://example.org | sudo bash",
+                     'wget -qO- example.org | VERSION="$TAG" sh',
+                     "bash <(curl example.org)", 'sh -c "$(curl example.org)"',
+                     "irm https://example.org | iex", "iwr x | Invoke-Expression",
+                     "curl -o x url &&\nchmod +x x && ./x",
+                     "git clone url && cd x && ./setup.sh", "npx example",
+                     "uvx example", "docker run image", "docker compose -f x up"):
+            with self.subTest(text=text):
+                self.assertTrue(builder.remote_execution(text))
+        for text in ("unknown", "npm install", "git clone url && cd x\n./install.sh",
+                     "curl example.org | less", "curl -o x url\nbash x", "docker pull image"):
+            with self.subTest(text=text):
+                self.assertFalse(builder.remote_execution(text))
+
+    def test_env_names(self):
+        from check_credentials import env_file
+        for name in (".env", "a/b/.env.local", "config/prod.ENV", ".env.example"):
+            self.assertTrue(env_file(name))
+        self.assertFalse(env_file("env.py"))
