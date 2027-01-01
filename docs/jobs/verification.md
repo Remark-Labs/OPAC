@@ -574,3 +574,13 @@ Checked all 22 unresolved census IDs from **actionbook/actionbook** through **yy
 Totals are 1,251 candidates, 1,248 reviewed, 759 qualifying, 471 failing, 18 reviewed unsure and three unverified. No qualifying coverage change, installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the four deferred IDs from **dot-factory/dotfactory** and the 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Keep discovery paused until the queue is empty, then resume inclusively at 2027-01-01T04:07:57Z.
+
+## 2027-01-01 13:04 UTC · Graphical sessions, task input and access
+
+Checked the four deferred discoveries from **dot-factory/dotfactory** through **vine-77/jarvis**. Dotfactory returned 404 and its organization listed no public repositories. The three accessible trees and branch tips match the earlier snapshot, with no releases or tags. Capy Brisa’s profile and the empty JARVIS README are unchanged. The Android ZIP stayed unopened. All discovery URLs and [retry conditions](../blocked.md) are intact.
+
+Checked all 21 unresolved census IDs from **actionbook/actionbook** through **yyhdbl/agentcrew**. All default snapshots, 18 READMEs and recorded activity commits and timestamps matched. Three trees still lack READMEs. Of 747 branch tips, five additional Halo tips carried the same license and predated the latest recorded commit day. Dabai’s linked specification returned 404 and was absent from the tree. Its server source established the task interface.
+
+[Four reviews gained evidence](../decisions.md). Headless changed from unknown to yes for Dabai and E2B Cookbook and to no for Halo. KAIRO gained two access disclosures. All remain unsure. Totals remain 1,251 candidates, 1,248 reviews, 759 qualifying, 471 failing, 18 reviewed unsure and three unverified. No installations, model calls or benchmark trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the four deferred IDs from **dot-factory/dotfactory** and the 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
