@@ -1,0 +1,1289 @@
+{
+  "openclaw/openclaw": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The onboarding wizard sets up a personal assistant that accepts tasks across chat services.",
+    "install_command": "npm install -g openclaw@latest --allow-scripts=openclaw\nopenclaw onboard --install-daemon",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Web",
+      "Discord",
+      "iMessage",
+      "Slack",
+      "Teams",
+      "Telegram",
+      "WhatsApp",
+      "Signal"
+    ],
+    "access_requested": [
+      "Model credentials",
+      "Host tool execution by default",
+      "Local workspace"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "09f9ed5edfef4f897dc07c2e7e4e4362fd551c3f",
+    "activity_commit": "09f9ed5edfef4f897dc07c2e7e4e4362fd551c3f",
+    "committed_at": "2027-01-01T02:53:23Z"
+  },
+  "NousResearch/hermes-agent": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "A terminal assistant and messaging gateway share conversation history and reusable skills. The license grants MIT rights to the code.",
+    "install_command": "curl -fsSL https://hermesagent.com/install.sh | bash",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Telegram",
+      "Discord",
+      "Slack",
+      "WhatsApp",
+      "Signal",
+      "Email"
+    ],
+    "access_requested": [
+      "Provider credentials or OAuth",
+      "Optional channel tokens"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "a244aac2252b3bad7ee01ebfddbbf455b68f53b3",
+    "activity_commit": "a244aac2252b3bad7ee01ebfddbbf455b68f53b3",
+    "committed_at": "2027-01-01T02:48:19Z",
+    "evidence_notes": "LICENSE separates MIT code from Google OAuth credentials."
+  },
+  "stablyai/orca": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "Orca coordinates existing coding agents such as Claude Code and Codex in worktrees and pull request workflows.",
+    "install_command": "brew install --cask stablyai/orca/orca",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Mobile",
+      "CLI",
+      "Slack",
+      "Linear",
+      "GitHub"
+    ],
+    "access_requested": [
+      "Agent subscriptions",
+      "Project files",
+      "Optional SSH hosts"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "unknown",
+    "rebrand_of": "unknown",
+    "readme_commit": "8220792f925b617cab49049c311c277d5af606d1",
+    "activity_commit": "8220792f925b617cab49049c311c277d5af606d1",
+    "committed_at": "2027-01-01T02:35:20Z"
+  },
+  "paperclipai/paperclip": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "Paperclip manages the agents a team brings, including assignments, budgets and approvals. It is an orchestration dashboard.",
+    "install_command": "npx paperclipai@latest onboard --yes",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "CLI"
+    ],
+    "access_requested": [
+      "Agent credentials",
+      "Optional service connections"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "unknown",
+    "rebrand_of": "unknown",
+    "readme_commit": "f706fd3519414997881b25754c58551cb87d3535",
+    "activity_commit": "f706fd3519414997881b25754c58551cb87d3535",
+    "committed_at": "2027-01-01T02:46:13Z"
+  },
+  "bytedance/deer-flow": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The setup wizard starts a general agent that delegates research and content creation to sandboxed workers.",
+    "install_command": "git clone https://github.com/bytedance/deer-flow.git\ncd deer-flow\nmake setup\nmake docker-init\nmake docker-start",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "Slack",
+      "Telegram",
+      "Discord",
+      "Feishu",
+      "DingTalk"
+    ],
+    "access_requested": [
+      "Model credentials",
+      "File read/write",
+      "Command execution"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "e6b034e445d027a3022c481b7d265a1950fa1166",
+    "activity_commit": "e6b034e445d027a3022c481b7d265a1950fa1166",
+    "committed_at": "2027-01-01T02:50:16Z"
+  },
+  "lobehub/lobehub": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "The LobeHub Community License requires a commercial license to develop and distribute derivative works.",
+    "install_command": "mkdir lobehub && cd lobehub\nbash <(curl -fsSL https://lobe.li/setup.sh) -l en\ndocker compose up -d",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "Desktop",
+      "Mobile",
+      "Slack",
+      "Telegram",
+      "Discord",
+      "WeChat"
+    ],
+    "access_requested": [
+      "Optional connected agents and data sources"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "6d02cbdf054d7add3a9d896caec644000938399a",
+    "activity_commit": "6d02cbdf054d7add3a9d896caec644000938399a",
+    "committed_at": "2027-01-01T02:34:33Z",
+    "evidence_notes": "LICENSE, commercial usage clause 1(b)."
+  },
+  "Mintplex-Labs/anything-llm": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Desktop downloads include document ingestion, built-in agents and scheduled tasks without programming.",
+    "install_command": "export STORAGE_LOCATION=$HOME/anythingllm && \\\nmkdir -p $STORAGE_LOCATION && \\\ntouch \"$STORAGE_LOCATION/.env\" && \\\ndocker run -d --rm -p 3001:3001 \\\n--cap-add SYS_ADMIN \\\n-v ${STORAGE_LOCATION}:/app/server/storage \\\n-v ${STORAGE_LOCATION}/.env:/app/server/.env \\\n-e STORAGE_DIR=\"/app/server/storage\" \\\nmintplexlabs/anythingllm",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Web"
+    ],
+    "access_requested": [
+      "User-provided documents",
+      "Mounted storage and environment file for Docker",
+      "SYS_ADMIN capability for Docker"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "second-brain",
+    "rebrand_of": "unknown",
+    "readme_commit": "64b9f086c5db1158beeb8477694d64fdc4bff839",
+    "activity_commit": "64b9f086c5db1158beeb8477694d64fdc4bff839",
+    "committed_at": "2027-01-01T02:44:01Z",
+    "evidence_notes": "The linked Docker guide provides a Linux/macOS command with additional container privileges. Desktop downloads are also available.",
+    "install_source": "docker/HOW_TO_USE_DOCKER.md"
+  },
+  "openinterpreter/openinterpreter": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "The current README describes a coding agent optimized for low-cost models and identifies it as a Codex fork.",
+    "install_command": "curl -fsSL https://www.openinterpreter.com/install | sh",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Web",
+      "ACP"
+    ],
+    "access_requested": [
+      "Provider credentials"
+    ],
+    "headless": "yes",
+    "parent_project": "openai/codex",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "60fe0c1209337e5b38000907ee2ea8139923c303",
+    "activity_commit": "60fe0c1209337e5b38000907ee2ea8139923c303",
+    "committed_at": "2026-12-14T07:46:14Z"
+  },
+  "FoundationAgents/OpenManus": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "A configured CLI accepts general tasks and can control a browser. Recent activity is limited to Dependabot branches.",
+    "install_command": "git clone https://github.com/FoundationAgents/OpenManus.git\ncd OpenManus\nuv venv --python 3.12\nsource .venv/bin/activate\nuv pip install -r requirements.txt\ncp config/config.example.toml config/config.toml",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI"
+    ],
+    "access_requested": [
+      "Model API key",
+      "Optional browser access"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "3309bf4e416fb1c74b008f3e86494439a31bad53",
+    "activity_commit": "ca31156bbbc667ebe19f9bdd59dd88342382c92e",
+    "committed_at": "2026-11-02T08:38:20Z",
+    "activity_branch": "dependabot/npm_and_yarn/app/tool/chart_visualization/multi-010aad1c49",
+    "evidence_notes": "Default branch tip dated 2026-08-16."
+  },
+  "HKUDS/nanobot": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The packaged gateway accepts tasks from a web workspace, terminal or messaging channels.",
+    "install_command": "uv tool install nanobot-ai\nnanobot webui",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "CLI",
+      "Telegram",
+      "Discord",
+      "Slack",
+      "Feishu",
+      "WeChat",
+      "WhatsApp",
+      "Email"
+    ],
+    "access_requested": [
+      "Provider credentials or local model server",
+      "Workspace folder"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "e3cf538ef8ab996d72a9f4b6301eb07acf6450ec",
+    "activity_commit": "e3cf538ef8ab996d72a9f4b6301eb07acf6450ec",
+    "committed_at": "2026-12-31T09:29:52Z"
+  },
+  "zhayujie/CowAgent": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "A self-hosted assistant plans tasks, runs tools and supports scheduled work across chat services.",
+    "install_command": "curl -O https://cdn.link-ai.tech/code/cow/docker-compose.yml\ndocker compose up -d",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "Desktop",
+      "Telegram",
+      "Slack",
+      "Discord",
+      "WeChat",
+      "Feishu",
+      "DingTalk",
+      "QQ"
+    ],
+    "access_requested": [
+      "File read/write",
+      "Shell commands",
+      "Environment variables"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "98a72bbaf5049fb42ed9f9f59e4d303060bf79e5",
+    "activity_commit": "98a72bbaf5049fb42ed9f9f59e4d303060bf79e5",
+    "committed_at": "2026-12-31T12:02:25Z",
+    "evidence_notes": "Previously named chatgpt-on-wechat. No separate entry under that name."
+  },
+  "walidboulanouar/freefall": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The voice and screen assistant operates desktop apps. Its headless client still targets a graphical app.",
+    "install_command": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Voice",
+      "CLI"
+    ],
+    "access_requested": [
+      "Screen recording",
+      "Accessibility",
+      "Microphone for voice",
+      "Model credentials for hosted models",
+      "Input monitoring"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "computer-use",
+    "rebrand_of": "unknown",
+    "readme_commit": "fa158a33c32015ba89e0bc81e23e38678ca09824",
+    "activity_commit": "fa158a33c32015ba89e0bc81e23e38678ca09824",
+    "committed_at": "2026-12-30T16:32:31Z"
+  },
+  "tinyhumansai/openhuman": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Desktop releases provide the general agent alongside a Rust library, with browser tools and messaging channels.",
+    "install_command": "curl -fsSL https://raw.githubusercontent.com/tinyhumansai/openhuman/main/scripts/install.sh | bash",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Telegram",
+      "Discord",
+      "iMessage",
+      "Email"
+    ],
+    "access_requested": [
+      "Desktop apps",
+      "Browser",
+      "Optional provider keys"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "737e798ed9d649fa8f92b3440480c5ac536cf582",
+    "activity_commit": "737e798ed9d649fa8f92b3440480c5ac536cf582",
+    "committed_at": "2026-12-15T11:30:52Z"
+  },
+  "mindsdb/mindshub": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The installable workspace bundles an agent backend for research, reports and scheduled workflows.",
+    "install_command": "git clone --recurse-submodules https://github.com/mindsdb/minds.git\ncd minds\nmake setup",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Web"
+    ],
+    "access_requested": [
+      "Optional Gmail, Drive and database connections"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "3f7d3c690295c52b64f512333c59465d20bce0b9",
+    "activity_commit": "3f7d3c690295c52b64f512333c59465d20bce0b9",
+    "committed_at": "2026-10-23T21:25:31Z",
+    "evidence_notes": "README uses the mindsdb/minds clone URL. Desktop downloads are also documented."
+  },
+  "agentscope-ai/QwenPaw": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The installer includes an assistant with local model support and multiple chat integrations.",
+    "install_command": "curl -fsSL https://qwenpaw.agentscope.io/install.sh | bash",
+    "uninstall_command": "qwenpaw uninstall",
+    "channels": [
+      "Desktop",
+      "Web",
+      "TUI",
+      "DingTalk",
+      "Lark",
+      "WeChat",
+      "Discord",
+      "Telegram",
+      "iMessage",
+      "QQ"
+    ],
+    "access_requested": [
+      "Optional model API key",
+      "Workspace files",
+      "Shell commands"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "f1489f0daef7396e40e1fb9b1ca8a9f9ce4266a8",
+    "activity_commit": "f1489f0daef7396e40e1fb9b1ca8a9f9ce4266a8",
+    "committed_at": "2026-12-30T10:56:29Z"
+  },
+  "khoj-ai/khoj": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The self-hosted app runs research and scheduled briefings over documents and the web. The README notes maintenance mode.",
+    "install_command": "mkdir ~/.khoj && cd ~/.khoj\nwget https://raw.githubusercontent.com/khoj-ai/khoj/master/docker-compose.yml\n# Edit docker-compose.yml to set KHOJ_ADMIN_PASSWORD and your LLM API key(s)\ndocker compose up",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "Obsidian",
+      "Emacs",
+      "Voice"
+    ],
+    "access_requested": [
+      "Indexed documents",
+      "Admin password",
+      "Optional model keys and SMTP credentials"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "second-brain",
+    "rebrand_of": "unknown",
+    "readme_commit": "df727c9994dabfe12139b5bbcb55bf05280306e9",
+    "activity_commit": "df727c9994dabfe12139b5bbcb55bf05280306e9",
+    "committed_at": "2026-12-20T06:12:46Z"
+  },
+  "zeroclaw-labs/zeroclaw": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "A guided setup configures one assistant that responds across chat channels and triggers scheduled actions.",
+    "install_command": "curl -fsSL https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/master/install.sh | sh\n\"${CARGO_HOME:-$HOME/.cargo}/bin/zeroclaw\" quickstart",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Web",
+      "Discord",
+      "Telegram",
+      "Matrix",
+      "Email"
+    ],
+    "access_requested": [
+      "Provider credentials",
+      "Workspace files",
+      "Approved commands"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "db1b7513a2eccb3c4999750781be02cb9cd0e615",
+    "activity_commit": "db1b7513a2eccb3c4999750781be02cb9cd0e615",
+    "committed_at": "2026-12-31T21:42:36Z"
+  },
+  "milind-soni/OpenMausBot": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The standalone edition runs a team of bots with separate computers and connected apps. Enterprise features are optional.",
+    "install_command": "npm install -g openmausbot\nopenmausbot",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Web",
+      "CLI"
+    ],
+    "access_requested": [
+      "Model account or API key if configured",
+      "Optional host control and connected apps"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "own-computer",
+    "rebrand_of": "unknown",
+    "readme_commit": "455e0c147ffee7f5587f3cb6ef6f0101b873f881",
+    "activity_commit": "455e0c147ffee7f5587f3cb6ef6f0101b873f881",
+    "committed_at": "2026-12-31T19:14:25Z",
+    "evidence_notes": "LICENSING.md confirms standalone operation without enterprise/."
+  },
+  "langchain-ai/deepagents": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "General use requires constructing and invoking an agent in Python or JavaScript. The ready-made terminal product targets coding.",
+    "install_command": "uv add deepagents",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI"
+    ],
+    "access_requested": [
+      "Filesystem",
+      "Shell execution"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "86e79284bd2fe9dfa37463da2394714257206dd7",
+    "activity_commit": "86e79284bd2fe9dfa37463da2394714257206dd7",
+    "committed_at": "2026-12-31T10:45:56Z",
+    "evidence_notes": "The command installs the SDK. The CLI channel refers to Deep Agents Code."
+  },
+  "assafelovic/gpt-researcher": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The included web server generates cited research reports without writing a Python client.",
+    "install_command": "git clone https://github.com/assafelovic/gpt-researcher.git\ncd gpt-researcher\npip install -r requirements.txt\npython -m uvicorn main:app --reload",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web"
+    ],
+    "access_requested": [
+      "Model and search API keys",
+      "Optional local research files"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "4ba90d3d7280a5696f562b0bb24da476171c432f",
+    "activity_commit": "4ba90d3d7280a5696f562b0bb24da476171c432f",
+    "committed_at": "2026-12-27T12:15:27Z"
+  },
+  "nanocoai/nanoclaw": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The wizard provisions a named assistant with container isolation and pairs a chat channel.",
+    "install_command": "git clone https://github.com/nanocoai/nanoclaw.git\ncd nanoclaw\nbash nanoclaw.sh",
+    "uninstall_command": "bash nanoclaw.sh --uninstall",
+    "channels": [
+      "CLI",
+      "Slack",
+      "Mattermost",
+      "Teams",
+      "Telegram",
+      "Discord",
+      "WhatsApp",
+      "Signal",
+      "iMessage"
+    ],
+    "access_requested": [
+      "Docker",
+      "Model credentials",
+      "Channel pairing"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "9c0435a61c8350a45d79bcc6bf6cd17c223bae7b",
+    "activity_commit": "9c0435a61c8350a45d79bcc6bf6cd17c223bae7b",
+    "committed_at": "2026-12-31T16:59:29Z"
+  },
+  "sipeed/picoclaw": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The gateway connects a lightweight personal assistant to messaging channels. Recent commits are on Dependabot branches only.",
+    "install_command": "git clone https://github.com/sipeed/picoclaw.git\ncd picoclaw\ndocker compose -f docker/docker-compose.yml --profile launcher up\nvim docker/data/config.json\ndocker compose -f docker/docker-compose.yml --profile launcher up -d",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "CLI",
+      "Telegram",
+      "WeChat",
+      "Discord",
+      "Matrix"
+    ],
+    "access_requested": [
+      "Model API key",
+      "Channel credentials"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "bbf6893ca7afad27f1d00a0f5a45982a549c6ed6",
+    "activity_commit": "7ff4a3aff89e7f88b4950f8273650757df17148a",
+    "committed_at": "2026-12-31T17:12:36Z",
+    "evidence_notes": "The README explicitly describes an independent Go implementation. Default branch tip dated 2026-08-19.",
+    "activity_branch": "dependabot/github_actions/golangci/golangci-lint-action-10"
+  },
+  "langbot-app/LangBot": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Desktop and server installs handle questions, document search and routine requests in messaging apps.",
+    "install_command": "git clone https://github.com/langbot-app/LangBot\ncd LangBot/docker\ndocker compose --profile default up -d",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Slack",
+      "Discord",
+      "Telegram",
+      "WeChat",
+      "QQ",
+      "Lark",
+      "DingTalk"
+    ],
+    "access_requested": [
+      "Chat account authorization",
+      "Optional model API key"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "860f8b176dd5015097553572120191b041e561ef",
+    "activity_commit": "860f8b176dd5015097553572120191b041e561ef",
+    "committed_at": "2027-01-01T02:44:58Z"
+  },
+  "open-jarvis/OpenJarvis": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "An installer provisions a local model and personal assistant with terminal and graphical chat.",
+    "install_command": "curl -fsSL https://open-jarvis.github.io/OpenJarvis/install.sh | bash",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Web",
+      "Desktop"
+    ],
+    "access_requested": [
+      "Local model runtime",
+      "Optional file and shell tools"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "33c611d1d4e485971874b479db23ac6ad3ff8d29",
+    "activity_commit": "33c611d1d4e485971874b479db23ac6ad3ff8d29",
+    "committed_at": "2026-12-31T06:09:59Z"
+  },
+  "different-ai/openwork": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "OpenWork describes a desktop workspace built on OpenCode and an MCP integration for existing agents. It falls under the GUI exclusion.",
+    "install_command": "git clone https://github.com/different-ai/openwork.git\ncd openwork\ncorepack enable\npnpm install\npnpm dev",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "CLI",
+      "Web",
+      "Slack"
+    ],
+    "access_requested": [
+      "Local files",
+      "Provider keys or ChatGPT sign-in"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "2d29f5eafdbcbd1ffec7eb6afc9123aaeda7fa70",
+    "activity_commit": "2d29f5eafdbcbd1ffec7eb6afc9123aaeda7fa70",
+    "committed_at": "2027-01-01T01:31:48Z",
+    "evidence_notes": "OpenCode is the runtime. The desktop client is MIT licensed. The documented headless Workbot deployment also requires the separately licensed Den control plane."
+  },
+  "danielmiessler/LifeOS": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The terminal installer supplies a personal goal-tracking harness, guided interview and task workflows around Claude Code.",
+    "install_command": "curl -fsSL https://ourlifeos.ai/install.sh | bash",
+    "uninstall_command": "lifeos uninstall --apply",
+    "channels": [
+      "CLI",
+      "macOS menu bar"
+    ],
+    "access_requested": [
+      "Existing Claude Code setup",
+      "Files",
+      "Shell",
+      "Connected accounts"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "37547d595bd35cb193bb96f90a46a7763bbcaf7e",
+    "activity_commit": "37547d595bd35cb193bb96f90a46a7763bbcaf7e",
+    "committed_at": "2026-12-30T22:07:16Z",
+    "evidence_notes": "The README calls this a harness and identifies the former name PAI. There is no separate PAI entry."
+  },
+  "openbot-hub/openbot": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "The PolyForm Noncommercial license restricts commercial use. The desktop workspace runs agents under the user account by default.",
+    "install_command": "curl -fsSL https://raw.githubusercontent.com/openbot-hub/openbot/main/scripts/install-server.sh | sudo bash\nsudo openbot login",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Web",
+      "iPhone"
+    ],
+    "access_requested": [
+      "Administrator access for server installation",
+      "Files",
+      "Shell",
+      "Network",
+      "Optional screen recording and Accessibility on macOS"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "38b01aa36e4406607f97e58288e4ef56472ac86b",
+    "activity_commit": "38b01aa36e4406607f97e58288e4ef56472ac86b",
+    "committed_at": "2027-01-01T02:24:44Z",
+    "evidence_notes": "LICENSE is PolyForm Noncommercial 1.0.0. The recorded command is for the Linux server."
+  },
+  "agent0ai/agent-zero": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The standalone agent works in its own Linux workspace to research and edit documents. A Docker server can run without a desktop.",
+    "install_command": "docker run -d -p 127.0.0.1:5080:80 -v a0_usr:/a0/usr agent0ai/agent-zero",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "CLI"
+    ],
+    "access_requested": [
+      "Docker",
+      "Provider credentials or local model",
+      "Isolated terminal and browser"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "own-computer",
+    "rebrand_of": "unknown",
+    "readme_commit": "bba5a51b2577faca38e34af8a6a3dfc70bfad720",
+    "activity_commit": "bba5a51b2577faca38e34af8a6a3dfc70bfad720",
+    "committed_at": "2026-12-31T15:09:15Z",
+    "evidence_notes": "LICENSE contains the MIT grant."
+  },
+  "elizaOS/eliza": {
+    "verified_at": "2027-01-01",
+    "qualifies": "unsure",
+    "qualifies_reason": "The README describes specifications, generated contracts and QA fixtures. It does not establish how a person installs and uses the assistant.",
+    "install_command": "unknown",
+    "uninstall_command": "unknown",
+    "channels": [
+      "unknown"
+    ],
+    "access_requested": [
+      "unknown"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "unknown",
+    "rebrand_of": "unknown",
+    "readme_commit": "67b45a8fdd97b3123043c4f10437ffe9a4d9d763",
+    "activity_commit": "67b45a8fdd97b3123043c4f10437ffe9a4d9d763",
+    "committed_at": "2026-12-26T02:40:01Z"
+  },
+  "rowboatlabs/rowboat": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The downloadable desktop assistant indexes personal work, drafts email and joins shared chats on the user’s machine.",
+    "install_command": "unknown",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Web",
+      "iOS"
+    ],
+    "access_requested": [
+      "Optional Gmail, Calendar and Drive access",
+      "Optional hosted model API key"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "f51585517b0911e8db4d209e3b9e920dd483e63f",
+    "activity_commit": "f51585517b0911e8db4d209e3b9e920dd483e63f",
+    "committed_at": "2026-12-31T09:02:03Z",
+    "evidence_notes": "Harbor setup runs a collaboration server. The personal assistant is distributed as a desktop download."
+  },
+  "RightNow-AI/openfang": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The installer includes autonomous workers that run scheduled research, monitoring and media tasks.",
+    "install_command": "curl -fsSL https://openfang.sh/install | sh\nopenfang init\nopenfang start",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Web",
+      "Telegram",
+      "Discord",
+      "Slack",
+      "WhatsApp",
+      "Signal",
+      "Matrix",
+      "Email"
+    ],
+    "access_requested": [
+      "Model API keys",
+      "Tool permissions"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "0d4b8715164ab23aed749f29e12d3c7a2db82de9",
+    "activity_commit": "0d4b8715164ab23aed749f29e12d3c7a2db82de9",
+    "committed_at": "2026-12-22T10:26:32Z"
+  },
+  "leon-ai/leon": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Desktop packages include a personal assistant with its own tool execution loop and persistent memory.",
+    "install_command": "git clone --depth 1 https://github.com/leon-ai/leon.git\ncd leon\nnpm install --global pnpm@latest\npnpm install\npnpm start",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Web"
+    ],
+    "access_requested": [
+      "unknown"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "6f05dcbb0f14066c66a0a19dbca07e8811e64eb5",
+    "activity_commit": "6f05dcbb0f14066c66a0a19dbca07e8811e64eb5",
+    "committed_at": "2026-12-31T11:55:25Z"
+  },
+  "CopilotKit/OpenBot": {
+    "verified_at": "2027-01-01",
+    "qualifies": "unsure",
+    "qualifies_reason": "The application template is MIT licensed, but even local use requires a separate CopilotKit Intelligence license. Open-source terms for that runtime are unconfirmed.",
+    "install_command": "helm install openbot https://github.com/CopilotKit/OpenBot/releases/download/v1.2.13/openbot-bundle-1.2.13.tgz \\\n  --namespace openbot --create-namespace \\\n  --values openbot-values.yaml \\\n  --set openbot.computers.sharedModeAcknowledged=true \\\n  --timeout 15m",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "Desktop",
+      "iOS",
+      "Android",
+      "Slack",
+      "Teams"
+    ],
+    "access_requested": [
+      "Intelligence license",
+      "Model credentials",
+      "Shared computer access in the Helm evaluation",
+      "Trial management telemetry"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "own-computer",
+    "rebrand_of": "unknown",
+    "readme_commit": "f88ab113a914d86f1b16a8846b5d856c8cd46d3b",
+    "activity_commit": "f88ab113a914d86f1b16a8846b5d856c8cd46d3b",
+    "committed_at": "2027-01-01T02:29:55Z",
+    "evidence_notes": "The Helm example requires a prepared values file and explicitly enables shared computers. Desktop setup handles a separate free local license."
+  },
+  "yc-software/qm": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The Docker quickstart provisions an always-on agent that queries connected tools and automates recurring tasks via Slack and the web.",
+    "install_command": "npm exec --yes --package=@yc-software/qm@latest -- \\\n  qm init . --org acme --target docker\nnpm install\nnpm exec qm -- check",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Slack",
+      "Web"
+    ],
+    "access_requested": [
+      "Docker socket",
+      "Model key for hosted providers",
+      "Configured tool access"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "d03248fcb068c5385d235fc4a301f54c2b3f6e9b",
+    "activity_commit": "d03248fcb068c5385d235fc4a301f54c2b3f6e9b",
+    "committed_at": "2027-01-01T02:00:05Z",
+    "evidence_notes": "The scaffold is for an empty directory. Before starting, set the local sandbox backend in qm.config.jsonc and configure credentials using the README."
+  },
+  "HKUDS/OpenHarness": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The package includes ohmo, a personal assistant with a guided setup and chat gateway.",
+    "install_command": "pip install openharness-ai\nohmo init\nohmo config\nohmo gateway start",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Feishu",
+      "Slack",
+      "Telegram",
+      "Discord"
+    ],
+    "access_requested": [
+      "Model provider credentials or CLI subscription",
+      "Chat channel configuration"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "6007fcc371541e3d37fc617965378b532e194698",
+    "activity_commit": "6007fcc371541e3d37fc617965378b532e194698",
+    "committed_at": "2026-11-23T04:25:56Z"
+  },
+  "eigent-ai/eigent": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Local and desktop setup support research, file editing and delegating tasks to multiple agents.",
+    "install_command": "git clone https://github.com/eigent-ai/eigent.git\ncd eigent\nnpm install\nnpm run dev",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "CLI"
+    ],
+    "access_requested": [
+      "Workspace files",
+      "Hosted model credentials or local model",
+      "Account for cloud development mode"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "e5d66c9fe919b93dfc1e45e3ec7289fed7571099",
+    "activity_commit": "e5d66c9fe919b93dfc1e45e3ec7289fed7571099",
+    "committed_at": "2026-12-30T18:38:25Z",
+    "evidence_notes": "The recorded development route connects to Eigent cloud. The README also describes standalone local deployment."
+  },
+  "NVIDIA/NOCA": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The CLI accepts natural-language desktop tasks and controls a VM without modifying the agent code. It also supports research experiments.",
+    "install_command": "NOCA_TAG=v0.0.2\ncurl -fsSL \"https://github.com/NVIDIA/NOCA/releases/download/$NOCA_TAG/install.sh\" | NOCA_INSTALL_VERSION=\"$NOCA_TAG\" sh",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI"
+    ],
+    "access_requested": [
+      "Docker",
+      "Virtual machines",
+      "Model API key",
+      "Target screen, browser and terminal"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "computer-use",
+    "rebrand_of": "unknown",
+    "readme_commit": "3e901c089916543881f0ca2b10014e2e4ef0be1e",
+    "activity_commit": "3e901c089916543881f0ca2b10014e2e4ef0be1e",
+    "committed_at": "2026-12-31T02:30:03Z",
+    "evidence_notes": "The linked hosted_docs/docs/quickstart/index.mdx documents the v0.0.2 install example and headless Linux hosts.",
+    "install_source": "hosted_docs/docs/quickstart/index.mdx"
+  },
+  "TencentCloud/Octop": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The self-hosted assistant handles scheduling, notes and reports for households and small teams.",
+    "install_command": "pip install octop",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "CLI",
+      "Feishu",
+      "DingTalk",
+      "QQ",
+      "WeChat",
+      "Telegram",
+      "Discord",
+      "WeCom",
+      "Slack",
+      "WhatsApp"
+    ],
+    "access_requested": [
+      "Optional OAuth connectors",
+      "Optional browser and remote desktop control"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "bc57cc159701c7fd6905d24f5544cccd1585605b",
+    "activity_commit": "bc57cc159701c7fd6905d24f5544cccd1585605b",
+    "committed_at": "2026-12-31T12:42:18Z"
+  },
+  "simular-ai/Agent-S": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Signed desktop releases take a plain-language instruction and operate a computer by reading the screen and acting on it.",
+    "install_command": "pip install gui-agents",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "CLI"
+    ],
+    "access_requested": [
+      "Screen access",
+      "Computer control",
+      "Optional Linux VM",
+      "CLI code execution as the current user",
+      "Terminal and files in This Mac mode"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "computer-use",
+    "rebrand_of": "unknown",
+    "readme_commit": "09c7d7b02d2e05421b8dd4fdd060f73bbb4678fd",
+    "activity_commit": "09c7d7b02d2e05421b8dd4fdd060f73bbb4678fd",
+    "committed_at": "2026-12-31T22:27:01Z",
+    "install_source": "gui_agents/s3/README.md",
+    "evidence_notes": "The Agent S3 CLI guide also requires Tesseract and model configuration. Signed desktop builds are separate downloads."
+  },
+  "elie222/rakazo": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The Compose installer creates a workspace where each bot gets its own computer, routines and apps.",
+    "install_command": "mkdir -p rakazo && cd rakazo &&\ncurl -fsSLO https://raw.githubusercontent.com/elie222/rakazo/main/infra/compose/install-images.sh &&\nbash install-images.sh",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Web",
+      "Desktop",
+      "iPhone",
+      "Android"
+    ],
+    "access_requested": [
+      "Docker",
+      "Account and model API key",
+      "Configured apps"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "own-computer",
+    "rebrand_of": "unknown",
+    "readme_commit": "1b2aa0a03b7ff108737e6256f719176fc83054cc",
+    "activity_commit": "1b2aa0a03b7ff108737e6256f719176fc83054cc",
+    "committed_at": "2027-01-01T02:27:03Z"
+  },
+  "nearai/ironclaw": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Guided onboarding starts a background personal assistant with web and messaging channels. Recent commits are confined to Dependabot branches.",
+    "install_command": "git clone https://github.com/nearai/ironclaw.git\ncd ironclaw\ncorepack enable pnpm\ncargo install --locked --path crates/app/ironclaw_cli\nironclaw onboard",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Web",
+      "Telegram",
+      "Slack",
+      "HTTP webhooks"
+    ],
+    "access_requested": [
+      "Model API key",
+      "Web UI token",
+      "Permissioned tools"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "b0b999d96781516ee05e6ba961d6f3ead900da96",
+    "activity_commit": "35cf9302d0dbabc1e09ce106f33113d693369148",
+    "committed_at": "2026-11-08T20:49:59Z",
+    "activity_branch": "dependabot/cargo/everything-else-f883d6bea9",
+    "evidence_notes": "Default branch tip dated 2026-09-10."
+  },
+  "EKKOLearnAI/ekko-studio": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Ekko bundles its own agent for group conversations and visual workflows, alongside support for external agents.",
+    "install_command": "npm install -g ekko-studio\nekko-studio-web start",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Web",
+      "iOS",
+      "Android",
+      "Telegram",
+      "Discord",
+      "Slack"
+    ],
+    "access_requested": [
+      "Workspace permissions",
+      "Optional bot tokens"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "14eba9a68bfcbf737b7edb1022cf8c648743885c",
+    "activity_commit": "14eba9a68bfcbf737b7edb1022cf8c648743885c",
+    "committed_at": "2027-01-01T02:08:47Z",
+    "evidence_notes": "Formerly Hermes Studio or Hermes Web UI. Neither name is a separate census entry. Hermes Agent is an integration."
+  },
+  "makecindy/cindy": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "Desktop and phone clients can create documents, operate apps and continue tasks across devices.",
+    "install_command": "git clone https://github.com/makecindy/cindy.git\ncd cindy\ngit lfs pull\npnpm install",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "iOS",
+      "Android",
+      "WeChat",
+      "Feishu",
+      "Slack",
+      "Telegram",
+      "Discord"
+    ],
+    "access_requested": [
+      "Task files",
+      "Optional remote desktop and browser control",
+      "Optional model credentials"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "44f20003413eaffcd21a9e7a8f52a48670296be5",
+    "activity_commit": "44f20003413eaffcd21a9e7a8f52a48670296be5",
+    "committed_at": "2027-01-01T02:35:58Z",
+    "evidence_notes": "The command installs source dependencies. End users can download desktop builds."
+  },
+  "wangrongding/wechat-bot": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The messaging bot can analyze chat histories and answer messages with configured model services. Pi is an optional agent route.",
+    "install_command": "npm i\ncp .env.example .env\nnpm link",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "WeChat",
+      "Lark",
+      "Telegram",
+      "WhatsApp"
+    ],
+    "access_requested": [
+      "Messaging login or bot credentials",
+      "Optional local chat database",
+      "Provider API keys for cloud services"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "messaging",
+    "rebrand_of": "unknown",
+    "readme_commit": "9bebf0cb9118b9b37e7ebc95e96d03773e490955",
+    "activity_commit": "9bebf0cb9118b9b37e7ebc95e96d03773e490955",
+    "committed_at": "2026-12-25T02:25:49Z",
+    "evidence_notes": "Commands run from the project checkout. Local history extraction has separate permissions."
+  },
+  "spinabot/brigade": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "A terminal runtime and headless gateway run a crew of agents with shared memory, scheduled work and messaging integrations.",
+    "install_command": "npm i -g @spinabot/brigade\nbrigade",
+    "uninstall_command": "unknown",
+    "channels": [
+      "TUI",
+      "WhatsApp",
+      "Telegram",
+      "Slack",
+      "Discord",
+      "iMessage",
+      "BlueBubbles"
+    ],
+    "access_requested": [
+      "Provider sign-in or API keys",
+      "Optional app connectors",
+      "Local workspace"
+    ],
+    "headless": "yes",
+    "parent_project": "unknown",
+    "reviewed_category": "harness",
+    "rebrand_of": "unknown",
+    "readme_commit": "6aa84b6ba9c749951a2f6801f887bfdc1d86bdc8",
+    "activity_commit": "6aa84b6ba9c749951a2f6801f887bfdc1d86bdc8",
+    "committed_at": "2026-11-04T07:19:49Z"
+  },
+  "HarnessMD/munder-difflin": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "The desktop office assigns roles to existing agent CLIs. Each worker requires a separate engine and operates on the user’s computer.",
+    "install_command": "git clone https://github.com/HarnessMD/munder-difflin.git\ncd munder-difflin\nnvm use\nnpm install\nnpm run dev",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop"
+    ],
+    "access_requested": [
+      "Signed-in agent CLI",
+      "Local folder",
+      "Optional provider keys"
+    ],
+    "headless": "no",
+    "parent_project": "unknown",
+    "reviewed_category": "desktop",
+    "rebrand_of": "unknown",
+    "readme_commit": "a2fa608d65ea72e91e9d36669fb462c170e7c300",
+    "activity_commit": "a2fa608d65ea72e91e9d36669fb462c170e7c300",
+    "committed_at": "2026-12-31T07:47:07Z"
+  },
+  "OthersideAI/self-operating-computer": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The packaged operate command accepts objectives and controls the screen with mouse and keyboard actions.",
+    "install_command": "pip install self-operating-computer",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Voice"
+    ],
+    "access_requested": [
+      "Screen recording",
+      "Accessibility",
+      "Model API key for hosted models"
+    ],
+    "headless": "no",
+    "parent_project": "unknown",
+    "reviewed_category": "computer-use",
+    "rebrand_of": "unknown",
+    "readme_commit": "653dcdd1817c3ef701afb2aeed1c368eea397f0b",
+    "activity_commit": "653dcdd1817c3ef701afb2aeed1c368eea397f0b",
+    "committed_at": "2026-12-21T21:37:56Z"
+  },
+  "saadkamal/opensky": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The desktop app accepts voice or text and clicks, scrolls and types across application windows.",
+    "install_command": "git clone https://github.com/saadkamal/opensky.git\ncd opensky\nnode scripts/check-lockfile.js\nnpm ci --ignore-scripts\nnpm start",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Voice"
+    ],
+    "access_requested": [
+      "Microphone for voice",
+      "Desktop control",
+      "Optional hosted model credentials"
+    ],
+    "headless": "no",
+    "parent_project": "unknown",
+    "reviewed_category": "computer-use",
+    "rebrand_of": "unknown",
+    "readme_commit": "5a99f75c46dd0f80e3e13f8b35ebadc15e056ae8",
+    "activity_commit": "5a99f75c46dd0f80e3e13f8b35ebadc15e056ae8",
+    "committed_at": "2026-12-30T23:45:39Z"
+  },
+  "X-PLUG/MobileAgent": {
+    "verified_at": "2027-01-01",
+    "qualifies": "yes",
+    "qualifies_reason": "The v3.5 mobile runner accepts an instruction and model settings as CLI arguments and operates an Android device through ADB.",
+    "install_command": "pip install qwen_agent\npip install qwen_vl_utils\npip install numpy",
+    "uninstall_command": "unknown",
+    "channels": [
+      "CLI",
+      "Android"
+    ],
+    "access_requested": [
+      "ADB debugging",
+      "ADB keyboard",
+      "Model endpoint and API key"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "phone",
+    "rebrand_of": "unknown",
+    "readme_commit": "89f32f36745ec3cb2d5b9ad85d617060d4343c41",
+    "activity_commit": "89f32f36745ec3cb2d5b9ad85d617060d4343c41",
+    "committed_at": "2026-12-14T08:16:33Z",
+    "evidence_notes": "Mobile-Agent-v3.5/README.md lists these dependencies. The mobile runner also needs the repository checkout and a configured device.",
+    "install_source": "Mobile-Agent-v3.5/README.md"
+  },
+  "YaoApp/yao": {
+    "verified_at": "2027-01-01",
+    "qualifies": "no",
+    "qualifies_reason": "The modified Apache license imposes commercial licensing conditions and requires preservation of the certificate verification system.",
+    "install_command": "unknown",
+    "uninstall_command": "unknown",
+    "channels": [
+      "Desktop",
+      "Android",
+      "Web",
+      "API"
+    ],
+    "access_requested": [
+      "Workspace files on connected devices"
+    ],
+    "headless": "unknown",
+    "parent_project": "unknown",
+    "reviewed_category": "own-computer",
+    "rebrand_of": "unknown",
+    "readme_commit": "1a2fe31195bf7a302bc4ff799e6b1117bdaa4ac6",
+    "activity_commit": "1a2fe31195bf7a302bc4ff799e6b1117bdaa4ac6",
+    "committed_at": "2026-12-06T10:19:31Z",
+    "evidence_notes": "LICENSE adds commercial usage and verification requirements."
+  }
+}
