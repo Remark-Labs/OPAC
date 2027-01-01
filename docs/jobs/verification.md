@@ -618,3 +618,13 @@ Checked all 21 unresolved census IDs from **actionbook/actionbook** through **yy
 [Six reviews changed](../decisions.md). Eliza moved from unsure to yes. E2B Cookbook, Dabot, Dabai, Halo and AgentCrew gained access disclosures. Of 1,251 candidates, 1,248 have reviews, 760 qualify, 471 fail, 17 remain unsure after review and three are unverified. Qualifying setup excerpts increased to 650 and documented screen-free routes to 123. No installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the four deferred discoveries from **dot-factory/dotfactory** and the 20 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-01 15:04 UTC · Memory, code execution and task input
+
+Retried the four queue IDs from **dot-factory/dotfactory** through **vine-77/jarvis**. Dotfactory returned 404 and the owner listed no public repositories. Each accessible repository had one unchanged branch and no releases or tags. Capy Brisa still contains a profile and images, SG AI Android an unopened ZIP, and JARVIS an empty README and main.py. Retained all four discovery URLs and [retry conditions](../blocked.md).
+
+Rechecked all 20 unresolved census IDs from **actionbook/actionbook** through **yyhdbl/agentcrew** across 723 branch tips and 20 complete trees. All 17 reviewed README texts, source pins and activity commits and timestamps matched. Three trees still lack READMEs. Four changed Halo branch tips had the same license as the default branch. No other retrieval errors.
+
+[Five reviews gained evidence](../decisions.md). Agentlas OS, PandaDive and EveClaw document how they handle prompts, history or memories. AgentPilot warns about rerunning code when reopening chats. LlamaAgents’ bundled finance example requires a Python event. No eligibility changes. Totals remain 1,251 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and three unverified. No installations, model calls or benchmark trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the four deferred IDs from **dot-factory/dotfactory** and 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
