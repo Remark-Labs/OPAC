@@ -27,15 +27,21 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [achetronic/magec](https://github.com/achetronic/magec/blob/5e790ac31bdc136543db1c86fc73c7c9958369fd/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [adelphidata/borg](https://github.com/adelphidata/borg/blob/6a7374a9fb326d670cd0d640b538f8f1c59ec4d0/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [aden-hive/hive](https://github.com/aden-hive/hive/blob/7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [aeonfun/diel-cloud](https://github.com/aeonfun/diel-cloud/blob/7e0e55c64b64b64ff8d402700cc539c4307ab9f7/.github/README.md#L137) | yes | — | No reviewed input binding |
+| [aeonfun/miroshark](https://github.com/aeonfun/MiroShark/blob/2749d2a6dcfdea720a88ab27dba7b8e6c5be1c56/.github/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [afk-surf/comma](https://github.com/AFK-surf/Comma/blob/0026ec1fcde4c350a438618c060c95ee2ff54a3e/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero/blob/bba5a51b2577faca38e34af8a6a3dfc70bfad720/README.md) | yes | — | No reviewed input binding |
 | [agentark-ai/agentark](https://github.com/agentark-ai/AgentArk/blob/4d2e9f5a58464f532ba0cc5f2924f284d8ffd5b5/README.md#L241) | yes | — | No reviewed input binding |
 | [agentbull/open-ankole](https://github.com/AgentBull/open-ankole/blob/0c9f6bc37af89567bda60c459b3e1988fb082a5b/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [agenticenv/agent-sdk-go](https://github.com/agenticenv/agent-sdk-go/blob/68fdc115c85ae01ad874ef865226d85c046802fe/README.md#L193) | yes | — | No reviewed input binding |
 | [agentichighway/kelvinclaw](https://github.com/AgenticHighway/kelvinclaw/blob/2c0c35912f517bf6778c674dfdc9e270da2b26ee/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [agentprojectcontext/apx](https://github.com/agentprojectcontext/apx/blob/16980327692cfa6e14882cb0abbc7b63d9f84af4/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [agents-io/pokeclaw](https://github.com/agents-io/PokeClaw/blob/c9803b04eb15606df460c2eba1e5f2f364325b53/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [agents-universe/agents-universe](https://github.com/agents-universe/agents-universe/blob/b490fdeee8d23f6e284bc4c581064844525e14d4/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope/blob/818e574b50e29e6336da88c00e70a3e049cb0e19/README.md) | yes | — | No reviewed input binding |
 | [agentscope-ai/qwenpaw](https://github.com/agentscope-ai/QwenPaw/blob/f1489f0daef7396e40e1fb9b1ca8a9f9ce4266a8/README.md) | yes | — | No reviewed input binding |
+| [agentset-ai/agentset](https://github.com/agentset-ai/agentset/blob/15028e6381c77521db757a7e89a68b8a644c2dac/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [agno-agi/agno](https://github.com/agno-agi/agno/blob/f4c67f9754b6dc0fe6686e6aaa3a5b961a148ee0/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [aibanlv/aibanlv-bot](https://github.com/AIBanlv/AIBanlv-Bot/blob/5e97c8a9a733dd5dd7471ca0964caac7184d42d3/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [aidreamy/morpheus](https://github.com/aidreamy/morpheus/blob/4203be2b77a94a237f030e4e28373ae34ee8db18/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [aikingcorp-spec/vnbot](https://github.com/aikingcorp-spec/VNBot/blob/e166f61b672d4f634c8f2cd6e3c9ace9a707905a/README.md) | unknown | — | Screen-free operation unconfirmed |

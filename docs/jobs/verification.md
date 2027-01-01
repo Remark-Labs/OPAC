@@ -23,3 +23,38 @@ Resume with aeonfun/diel-cloud and the remaining 381 queue records in order. Loo
 - [ace-052/jarvis](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · unsure
 - [actionbook/actionbook](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · unsure
 - [aden-hive/hive](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+
+## 2027-01-01 05:03 UTC · Discovery batch 2
+
+Resumed at aeonfun/diel-cloud with 381 queued and 24 unresolved census IDs. Examined 26 queue entries in order through anomalyco/opencode. Read pinned README and license text, including the two .github READMEs. Checked branch tips against 2026-10-03 inclusive. FastAgency, Cody and CodeAlmanac have qualifying activity on alternate branches but fail on scope. Six repositories have no recent branch tip. Friday has no license file. The [Agno template](https://github.com/agno-agi/agentos-render/blob/928f5c252fbfa8b35d14aa95e1fd0dd020064c6d/README.md#L30-L50) and its [license](https://github.com/agno-agi/agentos-render/blob/928f5c252fbfa8b35d14aa95e1fd0dd020064c6d/LICENSE) support the Super Agent route.
+
+Added 25 reviews. Six qualify, 18 fail and Agentlas OS needs a source and license link for its phone assistant. The census now has 899 candidates, 667 qualifying, 207 failing, 23 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds three headless and three unknown entries. No installations, model calls or benchmark runs.
+
+Resume at **antonosika/gpt-engineer** after **anomalyco/opencode**. Of 356 queued, 355 are ahead of the cursor. The other entry, airplanecraft/books-computer-use-agents, returned no default ref and an empty branch list. Retry it on first publication as recorded in [blocked.md](../blocked.md). After the snapshot, recheck all unresolved census IDs, including new unsure reviews. Run discovery when the queue is empty. Original discovery links follow.
+
+- [aeonfun/diel-cloud](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [aeonfun/miroshark](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [ag2ai/ag2](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [ag2ai/fastagency](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [agent-field/agentfield](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [agent-field/codeaf](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [agentcoinorg/evo.ninja](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [agentdock/agentdock](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [agenticenv/agent-sdk-go](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [agentlas-ai/agentlas-os](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · unsure
+- [agentrhq/webcmd](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [agentscope-ai/agentscope](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [agentset-ai/agentset](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [agiresearch/openagi](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [agno-agi/agno](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [aider-ai/aider](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [airplanecraft/books-computer-use-agents](https://github.com/search?q=%22computer-use+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · pending, no branch
+- [aiwaves-cn/agents](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [ajhous44/cody](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [alibaba/open-code-review](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [almanaccode/codealmanac](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [alookai/alook](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [amirrezasalimi/friday](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [anative-lab/evoagentx](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [angelnicolasc/graymatter](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [anomalyco/opencode](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
