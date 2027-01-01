@@ -13,3 +13,5 @@
 - Comparison uses up to four distinct repository identifiers in the URL, so readers can share a selection without accounts or storage. Narrow screens scroll within the table and retain the row labels.
 - Run route and evidence validation inside the build so it also runs when no repository checks are configured. Scan the site sources explicitly for Tailwind classes because the repository-level Git ignore file includes the site directory.
 - Default to Dark even when the operating system prefers light. Store only the explicit appearance choice on this device. Resolve the saved choice before CSS paints, including on static pages where loading React would be unnecessary.
+- Make the root a search page and place the full directory at /directory/. Preserve existing root links with filters, sort or page parameters. Enter submits a directory search unless the reader deliberately selects an agent suggestion. Empty searches browse all agents.
+- Keep the existing Inter typeface and blue palette. Adapt the reference’s centered search, category counts and line art using original SVG curves and OPAC’s own data. All counts and suggestions omit excluded records.

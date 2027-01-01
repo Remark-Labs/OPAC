@@ -1,4 +1,4 @@
-import { illustration } from "./art.mjs";
+import { illustration, searchArt } from "./art.mjs";
 import { build } from "vite";
 import tailwind from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
@@ -12,6 +12,7 @@ await build({
   build: { manifest: true, rollupOptions: { input: "src/client.tsx" } },
 });
 writeFileSync("dist/census.svg", illustration());
+writeFileSync("dist/search-art.svg", searchArt());
 const manifest = JSON.parse(readFileSync("dist/.vite/manifest.json", "utf8"));
 const entry = manifest["src/client.tsx"];
 await build({

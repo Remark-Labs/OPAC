@@ -1,3 +1,4 @@
+import { Home } from "./home";
 import { Compare } from "./compare";
 import { Exclusions } from "./exclusions";
 import { About } from "./about";
@@ -50,6 +51,12 @@ export function generate(
   write({
     title: "Open Personal Agents Census",
     path: "/",
+    html: renderToString(<Home {...props} />),
+    props,
+  });
+  write({
+    title: "Agent directory",
+    path: "/directory/",
     html: renderToString(<Directory {...props} />),
     props,
   });

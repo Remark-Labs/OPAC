@@ -68,7 +68,7 @@ export function AgentPage({ a, source }: { a: Agent; source: string }) {
       <article className="details">
         <a
           className="inline-flex items-center gap-2 text-secondary mb-8"
-          href={a.excluded ? "/exclusions/" : "/"}
+          href={a.excluded ? "/exclusions/" : "/directory/"}
         >
           <ArrowLeft size={16} />
           {a.excluded ? "Exclusions" : "Directory"}

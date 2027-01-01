@@ -1,3 +1,4 @@
+import { matches, directoryPath, useSearchShortcut } from "./search";
 import { compareUrl } from "./compare";
 import { Columns2 } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
@@ -104,30 +105,13 @@ export function Directory({ agents, source }: Data) {
   const [comparing, setComparing] = useState(false);
   const [picked, setPicked] = useState<string[]>([]);
   const [state, setState] = useState(defaults);
-  const search = useRef<HTMLInputElement>(null);
+  const search = useSearchShortcut();
   const table = useRef<HTMLTableElement>(null);
   useEffect(() => {
     const restore = () => setState(readQuery());
     restore();
-    function shortcut(e: KeyboardEvent) {
-      if (
-        e.key === "/" &&
-        !e.altKey &&
-        !e.ctrlKey &&
-        !e.metaKey &&
-        !(
-          e.target instanceof HTMLInputElement ||
-          e.target instanceof HTMLSelectElement
-        )
-      ) {
-        e.preventDefault();
-        search.current?.focus();
-      }
-    }
-    addEventListener("keydown", shortcut);
     addEventListener("popstate", restore);
     return () => {
-      removeEventListener("keydown", shortcut);
       removeEventListener("popstate", restore);
     };
   }, []);
@@ -137,17 +121,13 @@ export function Directory({ agents, source }: Data) {
     const params = new URLSearchParams();
     for (const key of Object.keys(next) as (keyof typeof next)[])
       if (next[key] !== defaults[key]) params.set(key, String(next[key]));
-    history.replaceState(null, "", params.size ? "?" + params : "/");
+    history.replaceState(null, "", params.size ? "?" + params : directoryPath);
   }
   const { q, category, level, license, min, desc, sort } = state;
   const query = q.trim().toLowerCase();
   const filtered = agents.filter(
     (a) =>
-      (!query ||
-        [a.name, a.repo, a.description, a.language]
-          .join(" ")
-          .toLowerCase()
-          .includes(query)) &&
+      matches(a, query) &&
       (!category || a.category === category) &&
       (!level || a.level === level) &&
       (!license || a.license === license) &&
@@ -174,9 +154,10 @@ export function Directory({ agents, source }: Data) {
     <Layout source={source} active="Directory">
       <section className="hero">
         <div>
-          <h1>Open Personal Agents Census</h1>
+          <h1>Agent directory</h1>
           <p className="intro">
-            A searchable directory of open-source personal AI agents.
+            Search and compare {number(agents.length)} open-source personal AI
+            agents.
           </p>
           <div className="counts">
             {levels.map((l) => (

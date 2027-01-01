@@ -60,3 +60,21 @@ export function illustration() {
   }
   return svg + "</svg>";
 }
+
+// A family of flowing blue paths frames the search without animation.
+export function searchArt() {
+  const paths = [];
+  for (let i = 0; i < 54; i++) {
+    const t = i / 53;
+    const d = `M-30 ${Math.round(39 + t * 288)} C250 ${Math.round(39 + t * 108)} 340 ${Math.round(360 - t * 180)} 680 ${Math.round(332 - t * 62)} S1110 ${Math.round(40 + t * 385)} 1470 ${Math.round(94 + t * 135)}`;
+    paths.push(
+      `<path d="${d}" opacity="${(0.1 + 0.32 * Math.sin(t * Math.PI) ** 2).toFixed(2)}"/>`,
+    );
+  }
+  for (let i = 0; i < 28; i++) {
+    const t = i / 27;
+    const d = `M-30 ${Math.round(240 - t * 112)} C370 ${Math.round(420 - t * 270)} 500 ${Math.round(185 + t * 168)} 875 ${Math.round(248 + t * 78)} S1270 ${Math.round(22 + t * 160)} 1470 ${Math.round(25 + t * 290)}`;
+    paths.push(`<path d="${d}" stroke-dasharray="2 5" opacity=".32"/>`);
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" preserveAspectRatio="none" fill="none" stroke="#447cf0" stroke-width="1">${paths.join("")}</svg>`;
+}
