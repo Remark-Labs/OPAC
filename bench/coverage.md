@@ -187,6 +187,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [eggent-ai/eggent](https://github.com/eggent-ai/eggent/blob/5a552561330fc630ded96751d21875d03ec8b0f5/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [egoist/lorca](https://github.com/egoist/lorca/blob/beb84e01376c095f0199f39730f834ddf7e55180/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [eigent-ai/eigent](https://github.com/eigent-ai/eigent/blob/e5d66c9fe919b93dfc1e45e3ec7289fed7571099/README.md) | yes | — | No reviewed input binding |
+| [eigenwise/atomic-agents](https://github.com/Eigenwise/atomic-agents/blob/12403f74703204c8db13fbc1e0f269da6965f21e/README.md) | yes | — | No reviewed input binding |
 | [eikarna/kerux](https://github.com/eikarna/kerux/blob/3ed914acccdeb94d5041031290b05fa0b4069675/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ekkolearnai/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio/blob/14eba9a68bfcbf737b7edb1022cf8c648743885c/README.md) | yes | — | No reviewed input binding |
 | [elie222/rakazo](https://github.com/elie222/rakazo/blob/1b2aa0a03b7ff108737e6256f719176fc83054cc/README.md) | yes | — | No reviewed input binding |
@@ -197,6 +198,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [emreocell/praxi-bot](https://github.com/emreocell/Praxi-Bot/blob/bde7a455bb47f17ec101a87be6f0529f1f6190b7/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [endgame-labs/goated](https://github.com/Endgame-Labs/goated/blob/008533b3b197290f67737edf42a2534e6ff5ad23/README.md#L21) | yes | — | No reviewed input binding |
 | [energyboytw/eve](https://github.com/EnergyBoyTW/eve/blob/987c0f7546b37767a02c547ff59765723ba5e525/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [eosphoros-ai/db-gpt](https://github.com/eosphoros-ai/DB-GPT/blob/4f9e9602ab00f1551fcdac23c56abb7146d81ff1/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [erictechpro/jarvis](https://github.com/EricTechPro/jarvis/blob/fffa2cb284c1980c6c5fde488ddc3a253771c5c5/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ericwang915/pythonclaw](https://github.com/ericwang915/PythonClaw/blob/a18221df43817da2352f8334f568808cbaa37f8a/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [eschatialabs/localdive](https://github.com/EschatiaLabs/localdive/blob/8f13447e25ca090c733f2b4fd366f97c43bf4fce/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -211,6 +213,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [fangkuaiaaa/dsdivex](https://github.com/FangKuaiAAA/DSDiveX/blob/2585c8d46aed8d1eea9035ce8b7db2b2c74407b9/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [fantasyxxj/aibutler](https://github.com/fantasyxxj/aibutler/blob/27c20f13afcbbd163d882c0fde682e64f2888780/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [fayazara/coworkers](https://github.com/fayazara/coworkers/blob/05d315f1d797e74d0d5c2853a492566c86d01c89/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [federicodeponte/opendraft](https://github.com/federicodeponte/opendraft/blob/39b21f74b3f52c34d5d771c508c8ad80f965d35f/README.md#L35) | yes | — | No reviewed input binding |
 | [fengli-ai/jotbloom-notch-assistant](https://github.com/FengLi-AI/JotBloom-Notch-Assistant/blob/c3a8f2875415bbec05b16d439ee4be8173e46f6f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ferdousmikdad/mikuda](https://github.com/ferdousmikdad/Mikuda/blob/0b64cc5834a6dfa543f26b701c41dbf5a91a9425/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ferroxlabs/murage](https://github.com/FerroxLabs/murage/blob/b040e3cb941d37fb3c98629d743bd0faad9331cf/README.md) | unknown | — | Screen-free operation unconfirmed |
@@ -225,6 +228,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [foundationagents/openmanus](https://github.com/FoundationAgents/OpenManus/blob/3309bf4e416fb1c74b008f3e86494439a31bad53/README.md) | yes | — | No reviewed input binding |
 | [frankievalentine/lopsi-bot-eve](https://github.com/frankievalentine/lopsi-bot-eve/blob/76def45e801099238948c65f0b818c782ba2d19b/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [frigadehq/wainscot](https://github.com/FrigadeHQ/wainscot/blob/ba87a900b2f6db4ae31d35ccd07f071408f63fa7/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [fullselfbrowsing/fsb](https://github.com/fullselfbrowsing/FSB/blob/f13e43eab97486fce528893cdff3c201c7f5d645/README.md#L135) | no | — | Requires a graphical session |
 | [fursonek/wingmode](https://github.com/fursonek/wingmode/blob/51cad11578a1e890b2c25b1bb39ef0e854e10331/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [futuregene/future-os](https://github.com/futuregene/future-os/blob/90d6cf981c7644c31bf91e92963de53eef4d3577/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [ganguydhrubo/sahkarmi](https://github.com/ganguydhrubo/Sahkarmi/blob/607135a043048c44a9124abc621d476cd3469c93/README.md) | unknown | — | Screen-free operation unconfirmed |
