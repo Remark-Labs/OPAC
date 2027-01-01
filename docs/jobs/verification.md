@@ -58,3 +58,44 @@ Resume at **antonosika/gpt-engineer** after **anomalyco/opencode**. Of 356 queue
 - [anative-lab/evoagentx](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [angelnicolasc/graymatter](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
 - [anomalyco/opencode](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+
+## 2027-01-01 05:34 UTC · Discovery batch 3
+
+Resumed at antonosika/gpt-engineer after anomalyco/opencode with 356 queued and 25 unresolved census IDs. Examined 30 candidates in order through charlie85270/dorothy. Inspected pinned README and license text, including nested grants, CLI guides and runnable examples. All 30 source trees were complete. GPT Engineer, Microagents, LoongFlow, Instrukt, Bloop and pyCodeAGI had no branch tip on or after 2026-10-03. GPT Engineer’s latest tip was on an alternate branch. No source retrieval failures. Two possible former MemClaw paths returned 404 and remain unconfirmed.
+
+Added 29 reviews. AVA, SpokenHand, Ailoy, CAMEL, Career-Ops and Daybook qualify. Twenty fail. Porch Light, BountyDesk and WrenAI remain unsure. Jarvis Ultimate stays in the queue for the [documented retry](../blocked.md). Two confirmed old GitHub paths were added as aliases. Totals are 928 candidates, 673 qualifying, 227 failing, 26 reviewed unsure and two unverified. The [coverage inventory](../../bench/coverage.md) adds two headless, one screen-required and three unknown entries. No installations, model calls or benchmark runs.
+
+The [Ailoy browser example](https://github.com/brekkylab/ailoy-examples/blob/e1a02619e2d533ad9207eca568e4cf74347c1dae/browser-use/README.md#L5-L37) and its [license](https://github.com/brekkylab/ailoy-examples/blob/e1a02619e2d533ad9207eca568e4cf74347c1dae/LICENSE.md) establish the interactive route. Daybook requires the adjacent [Earwitness source](https://github.com/chandraprvkvsh/earwitness/blob/3a6ce1cd926c60bf3967c5085d1dd263f9ebeedd/LICENSE), also Apache-2.0. The [CAMEL research app](https://github.com/camel-ai/camel/blob/e1414804a2c748e03f5c09354805317b4fadb6e9/examples/usecases/multi_agent_research_assistant/README.md#L3-L85) documents independent report generation.
+
+Resume at **chesswizard/wizmoni-sdk** after **charlie85270/dorothy**. Of 327 queued, 325 are ahead of the cursor. Retry airplanecraft/books-computer-use-agents and bloxfruitisthebest93-bit/jarvis-ultimate when their evidence changes. Then revisit all unresolved census entries, including the new ones, and run discovery once the queue is empty. Original discovery links follow.
+
+- [antonosika/gpt-engineer](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [antvis/ava](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [arize-ai/phoenix](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [arvo-ai/aurora](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [atoll92/agent-standup](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [aymenfurter/microagents](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [badhope/chaintrace](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T01%3A01%3A59Z&type=repositories) · no
+- [baidu-baige/loongflow](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [balanov/uncut](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [beatapi/openclaw-provider-beatapi](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T02%3A03%3A59Z..2027-01-01T03%3A05%3A58Z&type=repositories) · no
+- [bigal1486/porch-light](https://github.com/search?q=%22personal+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · unsure
+- [birrinstore/bountydesk-hackmas](https://github.com/search?q=%22personal+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · unsure
+- [blindhandshake/blind-handshake](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T01%3A02%3A00Z..2027-01-01T02%3A03%3A58Z&type=repositories) · no
+- [blob42/instrukt](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [bloopai/bloop](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [bloxfruitisthebest93-bit/jarvis-ultimate](https://github.com/search?q=%22personal+AI+assistant%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · pending, interface undocumented
+- [bnvien/spokenhand-android](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T03%3A05%3A59Z..2027-01-01T04%3A07%3A57Z&type=repositories) · yes
+- [botpress/botpress](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [brekkylab/ailoy](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [browser-use/browser-use](https://github.com/ishandutta2007/Awesome-Personal-AI-Agents/blob/7982a0ad5b01d651c778356599b0a5b2eeab6fac/README.md) · no
+- [busabase/busabase](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [calcom/cal.diy](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · no
+- [camel-ai/camel](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · yes
+- [canecapital-ops/caneos-starter](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T02%3A03%3A59Z..2027-01-01T03%3A05%3A58Z&type=repositories) · no
+- [canner/wrenai](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) · unsure
+- [career-ops-hq/career-ops](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · yes
+- [caura-ai/caura](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [chakkaradeep/pycodeagi](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no
+- [chandraprvkvsh/daybook](https://github.com/search?q=topics%3A%3E0+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T01%3A01%3A59Z&type=repositories) · yes
+- [charlie85270/dorothy](https://github.com/kyrolabs/awesome-agents/blob/c95219287fb96b5ac1358cdcea9eaef0b71a3b48/README.md) · no

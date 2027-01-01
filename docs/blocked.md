@@ -15,3 +15,4 @@ Two repositories returned no README through GitHub's README endpoint, and neithe
 ## Pending queue evidence · 2027-01-01 UTC
 
 - [airplanecraft/books-computer-use-agents](https://github.com/airplanecraft/books-computer-use-agents) has no branch, commit or README. Keep it in the queue until a default branch and documentation establish the primary interface. Continue the other IDs from the [verification cursor](jobs/verification.md).
+- [bloxfruitisthebest93-bit/jarvis-ultimate](https://github.com/bloxfruitisthebest93-bit/jarvis-ultimate/blob/9d2bd8484b8d41ae63703c33402953932a714176/README.md) has a title and a short description. The only other path is index.html. Retry when upstream documents a primary interface, setup and licensing. Keep its discovery record in the queue while processing later IDs.
