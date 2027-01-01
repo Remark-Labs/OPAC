@@ -11,3 +11,7 @@ Two repositories returned no README through GitHub's README endpoint, and neithe
 
 - The owner must choose one model and revision and specify a spending cap before trials. The present budget is zero. Use only a free, offline configuration with no credentials. Do not start paid calls even if a positive cap is proposed. No trials or costs have been recorded.
 - WildClawBench describes live tools. An approved mock-only protocol is needed before comparable runs. Harness-Bench task 267 limits its fixture to within the upstream project. Resolve permission or exclude it and label any partial results. See the [adapter notes](../bench/README.md).
+
+## Pending queue evidence · 2027-01-01 UTC
+
+- [airplanecraft/books-computer-use-agents](https://github.com/airplanecraft/books-computer-use-agents) has no branch, commit or README. Keep it in the queue until a default branch and documentation establish the primary interface. Continue the other IDs from the [verification cursor](jobs/verification.md).

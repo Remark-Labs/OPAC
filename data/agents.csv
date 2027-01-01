@@ -873,3 +873,28 @@ second-tongue,abshamidrees/second-tongue,desktop,0,2027-01-01,MIT,TypeScript,yes
 Jarvis,Ace-052/Jarvis,desktop,0,2027-01-01,CHECK,HTML,yes,,JARVIS — Personal AI Assistant and REBIRTH Command Center,discovery 2027-01-01
 actionbook,actionbook/actionbook,computer-use,1640,2026-12-08,Apache-2.0,Rust,yes,,Let your AI agent get the sources behind logins and paywalls.,discovery 2027-01-01
 hive,aden-hive/hive,desktop,11262,2026-12-11,Apache-2.0,Python,yes,,Multi-Agent Harness for Production AI,discovery 2027-01-01
+diel-cloud,aeonfun/diel-cloud,harness,810,2026-12-30,MIT,JavaScript,yes,,"AI agents that ship PRs, find bugs and write your reports, 24/7.",discovery 2027-01-01
+MiroShark,aeonfun/MiroShark,desktop,1522,2026-12-15,AGPL-3.0,Python,yes,,"Simulate anything, for $1 & less than 10 min - Universal Swarm Intelligence Engine",discovery 2027-01-01
+ag2,ag2ai/ag2,harness,5161,2026-12-30,Apache-2.0,Python,yes,,AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x,discovery 2027-01-01
+fastagency,ag2ai/fastagency,harness,548,2026-11-17,Apache-2.0,Python,yes,,The fastest way to bring multi-agent workflows to production.,discovery 2027-01-01
+agentfield,Agent-Field/agentfield,harness,2740,2026-12-30,Apache-2.0,Go,yes,,"Build, run and scale AI agents like API and microservices",discovery 2027-01-01
+CodeAF,Agent-Field/CodeAF,harness,1011,2027-01-01,Apache-2.0,Go,yes,,Open-Source Software factory for Open Models,discovery 2027-01-01
+evo.ninja,agentcoinorg/evo.ninja,harness,1072,2024-07-19,MIT,TypeScript,no,,A versatile generalist agent.,discovery 2027-01-01
+AgentDock,AgentDock/AgentDock,desktop,1794,2026-07-14,MIT,MDX,no,,Build Anything with AI Agents,discovery 2027-01-01
+agent-sdk-go,agenticenv/agent-sdk-go,harness,72,2026-12-29,Apache-2.0,Go,yes,,"Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across process crashes.",discovery 2027-01-01
+Agentlas-OS,agentlas-ai/Agentlas-OS,harness,1422,2026-12-07,Apache-2.0,Python,yes,,"The Open-Source AI Agent OS inspired by OpenAI Dots, Meta Muse, OpenClaw, Hermes & Mem0. Autonomous 3-tier headhunting, Receipt & Verifier loops, scoped memory, and BYOM for Claude Code, Codex & Cursor.",discovery 2027-01-01
+webcmd,agentrhq/webcmd,computer-use,2821,2026-12-26,Apache-2.0,TypeScript,yes,,Self-learning agent browser,discovery 2027-01-01
+agentscope,agentscope-ai/agentscope,harness,38197,2026-12-29,Apache-2.0,Python,yes,,"Build and run agents you can see, understand and trust.",discovery 2027-01-01
+agentset,agentset-ai/agentset,second-brain,2144,2026-12-30,MIT,TypeScript,yes,,"The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more.",discovery 2027-01-01
+OpenAGI,agiresearch/OpenAGI,harness,2294,2024-11-28,MIT,Python,no,,OpenAGI: When LLM Meets Domain Experts,discovery 2027-01-01
+agno,agno-agi/agno,harness,43671,2026-12-31,Apache-2.0,Python,yes,,The proactive agent platform,discovery 2027-01-01
+aider,Aider-AI/aider,harness,50668,2026-05-22,Apache-2.0,Python,no,,aider is AI pair programming in your terminal,discovery 2027-01-01
+agents,aiwaves-cn/agents,harness,5963,2024-09-26,Apache-2.0,Python,no,,"An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents",discovery 2027-01-01
+cody,ajhous44/cody,harness,67,2026-11-12,MIT,Python,yes,,Cody the coding ai assistant,discovery 2027-01-01
+open-code-review,alibaba/open-code-review,harness,62449,2026-12-31,Apache-2.0,Go,yes,,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",discovery 2027-01-01
+codealmanac,AlmanacCode/codealmanac,second-brain,954,2026-11-16,Apache-2.0,TypeScript,yes,,"A codebase wiki for AI coding agents. Captures what the code can't say: decisions, flows, invariants, gotchas.",discovery 2027-01-01
+alook,alookai/alook,desktop,1728,2027-01-01,Apache-2.0,TypeScript,yes,,Multi-Agent Collaboration for Team and Friends,discovery 2027-01-01
+friday,amirrezasalimi/friday,desktop,67,2023-05-24,CHECK,JavaScript,no,,Friday is a developer assistant can make whole nodejs project for you with unlimited prompts,discovery 2027-01-01
+EvoAgentX,ANative-Lab/EvoAgentX,harness,3483,2026-10-31,MIT,Python,yes,,🚀 EvoAgentX: Building a Self-Evolving Ecosystem of AI Agents,discovery 2027-01-01
+graymatter,angelnicolasc/graymatter,second-brain,509,2026-12-17,MIT,Go,yes,,30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.,discovery 2027-01-01
+opencode,anomalyco/opencode,harness,238394,2027-01-01,MIT,Rust,yes,,The open source coding agent.,discovery 2027-01-01
