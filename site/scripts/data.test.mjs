@@ -60,3 +60,17 @@ test("setup parsing distinguishes untested cards, index conflicts and exclusions
   assert.equal(get().excluded, true);
   assert.equal(get().reason, "A memory layer");
 });
+test("exclusions carry inline or indexed reasons", (t) => {
+  const root = fixture(t);
+  mkdirSync(root + "/setups");
+  writeFileSync(
+    root + "/setups/x__a.md",
+    "Status: DOES NOT QUALIFY: A GUI for another agent",
+  );
+  assert.equal(loadData(root).agents[0].reason, "A GUI for another agent");
+  writeFileSync(
+    root + "/setups/INDEX.csv",
+    "repo,status,reason\nX/A,DOES NOT QUALIFY,GUI only\n",
+  );
+  assert.equal(loadData(root).agents[0].reason, "GUI only");
+});
