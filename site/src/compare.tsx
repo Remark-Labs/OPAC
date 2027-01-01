@@ -187,8 +187,15 @@ export function Compare({ agents, summary }: Data) {
             aria-label="Selected agents"
           >
             <table
-              className="comparison"
-              style={{ minWidth: 134 + selected.length * 222 }}
+              className={
+                "comparison " +
+                [
+                  "min-w-[356px]",
+                  "min-w-[578px]",
+                  "min-w-[800px]",
+                  "min-w-[1022px]",
+                ][selected.length - 1]
+              }
               aria-label="Agent comparison"
             >
               <thead>

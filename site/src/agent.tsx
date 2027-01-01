@@ -17,15 +17,42 @@ import {
 } from "./shared";
 
 function Setup({ a }: { a: Agent }) {
-  const { setup } = a;
+  const { setup, install } = a;
   return (
     <section>
       <h2>
         <FlaskConical />
         Setup
       </h2>
+      {install && a.level !== "Tested" && (
+        <div className="mb-4" data-install="">
+          <p>
+            Copied from this project's documentation. OPAC has not run it. Read
+            the project's own instructions before running anything.
+          </p>
+          {install.remote && (
+            <p>
+              <strong>
+                This command downloads and runs a script in one step.
+              </strong>
+            </p>
+          )}
+          <pre
+            className="mt-4 p-4 rounded-md border bg-muted whitespace-pre-wrap text-sm"
+            dir="ltr"
+          >
+            <code>{install.text}</code>
+          </pre>
+          <a className="source mt-4" href={install.url}>
+            Installation instructions at reviewed revision{" "}
+            <ArrowUpRight size={15} />
+          </a>
+        </div>
+      )}
       {!setup ? (
-        <p>No setup card is available. OPAC has not tested installation.</p>
+        !install && (
+          <p>No setup card is available. OPAC has not tested installation.</p>
+        )
       ) : (
         <>
           <p className="font-medium">{setup.status}</p>

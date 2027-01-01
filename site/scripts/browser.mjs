@@ -1,12 +1,20 @@
+import { readFileSync, readdirSync } from "node:fs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { preview } from "vite";
 import { chromium } from "playwright-core";
 import { loadData } from "./data.mjs";
 
+const rules = JSON.parse(readFileSync("vercel.json", "utf8")).headers;
+const headers = Object.fromEntries(
+  rules
+    .find((rule) => rule.source === "/(.*)")
+    .headers.map(({ key, value }) => [key, value]),
+);
+
 test("appearance and search across page loads", async (t) => {
   const server = await preview({
-    preview: { host: "127.0.0.1", port: 0, open: false },
+    preview: { headers, host: "127.0.0.1", port: 0, open: false },
   });
   t.after(() => server.close());
   const browser = await chromium.launch({
@@ -75,7 +83,7 @@ test("appearance and search across page loads", async (t) => {
 
 test("reference links, task lists and exclusion evidence work on narrow and wide screens", async (t) => {
   const server = await preview({
-    preview: { host: "127.0.0.1", port: 0, open: false },
+    preview: { headers, host: "127.0.0.1", port: 0, open: false },
   });
   t.after(() => server.close());
   const browser = await chromium.launch({
@@ -148,4 +156,92 @@ test("reference links, task lists and exclusion evidence work on narrow and wide
     }
   }
   assert.deepEqual(errors, []);
+});
+
+test("every generated page loads only local assets under production security headers", async (t) => {
+  const server = await preview({
+    preview: { headers, host: "127.0.0.1", port: 0, open: false },
+  });
+  t.after(() => server.close());
+  const baseURL = server.resolvedUrls.local[0];
+  const browser = await chromium.launch({
+    executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium",
+  });
+  t.after(() => browser.close());
+  const context = await browser.newContext({ baseURL });
+  const errors = [];
+  context.on("request", (r) => {
+    if (new URL(r.url()).origin !== new URL(baseURL).origin)
+      errors.push(r.url());
+  });
+  context.on("requestfailed", (r) => errors.push([r.url(), r.failure()]));
+  context.on("response", (r) => {
+    if (r.status() >= 400) errors.push([r.url(), r.status()]);
+  });
+  context.on("weberror", (e) => errors.push(e.error().message));
+  context.on("console", (m) => {
+    if (m.type() === "error") errors.push(m.text());
+  });
+  await context.addInitScript(() => {
+    document.addEventListener("securitypolicyviolation", (event) =>
+      console.error(
+        location.pathname,
+        event.violatedDirective,
+        event.blockedURI,
+      ),
+    );
+  });
+  const paths = readdirSync("dist", { recursive: true })
+    .filter((file) => /(^|\/)index\.html$/.test(file))
+    .map((file) => "/" + file.slice(0, -"index.html".length));
+  const { agents } = loadData();
+  const byPath = new Map(agents.map((a) => ["/agents/" + a.repo + "/", a]));
+  const count = paths.length;
+  assert.ok(count >= agents.length + 6);
+  await Promise.all(
+    Array.from({ length: 6 }, async () => {
+      const page = await context.newPage();
+      while (paths.length) {
+        const path = paths.pop();
+        // Chrome may start the favicon request after load. Let it finish
+        // before reusing this tab so navigation cannot cancel the request.
+        const response = await page.goto(path, { waitUntil: "networkidle" });
+        assert.equal(response.status(), 200, path);
+        assert.ok(headers["Content-Security-Policy"]);
+        for (const [key, value] of Object.entries(headers))
+          assert.equal(response.headers()[key.toLowerCase()], value, path);
+        const result = await page.evaluate(async () => {
+          await document.fonts.ready;
+          const icon = new Image();
+          icon.src = document.querySelector('link[rel~="icon"]').href;
+          await Promise.all(
+            [icon, ...document.images].map((img) => img.decode()),
+          );
+          return {
+            theme: document.documentElement.dataset.theme,
+            command: document.querySelector("[data-install] code")?.textContent,
+            description: document.querySelector("article.details p.intro")
+              ?.textContent,
+            failedFonts: [...document.fonts].filter(
+              (font) => font.status === "error",
+            ).length,
+          };
+        });
+        assert.equal(result.theme, "dark", path);
+        assert.equal(result.failedFonts, 0, path);
+        const agent = byPath.get(path);
+        if (agent) {
+          assert.equal(result.description, agent.description, path);
+          assert.equal(
+            result.command,
+            agent.level === "Tested" ? undefined : agent.install?.text,
+            path,
+          );
+        }
+      }
+      await page.close();
+    }),
+  );
+  assert.deepEqual(errors, []);
+  t.diagnostic("Loaded " + count + " pages with production headers");
 });
