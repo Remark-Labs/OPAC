@@ -1140,7 +1140,7 @@ rocketride-server,rocketride-org/rocketride-server,harness,19764,2026-12-31,MIT,
 research-toolkit,rrrrrredy/research-toolkit,harness,306,2026-12-22,MIT,Python,yes,,"Start from a topic or raw materials: source-backed research, deterministic checks, and independent review for AI agents (Skill, plugin, local CLI).",discovery 2027-01-01
 maige,RubricLab/maige,desktop,107,2026-10-24,AGPL-3.0,TypeScript,yes,,Open-source infrastructure for running natural language workflows on your codebase.,discovery 2027-01-01
 DeepAnalyze,ruc-datalab/DeepAnalyze,desktop,4899,2026-11-02,MIT,Python,yes,,DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，一键生成专业分析报告！,discovery 2027-01-01
-llama-agents,run-llama/llama-agents,harness,477,2026-12-30,MIT,Python,yes,,"Llama Agents + Workflows are an event-driven, async-first, step-based way to control the execution flow of AI applications like agents.",discovery 2027-01-01
+llama-agents,run-llama/llama-agents,harness,477,2027-01-01,MIT,Python,yes,,"Llama Agents + Workflows are an event-driven, async-first, step-based way to control the execution flow of AI applications like agents.",discovery 2027-01-01
 llama_index,run-llama/llama_index,second-brain,53424,2026-12-30,MIT,Python,yes,,LlamaIndex is the document processing platform for AI,discovery 2027-01-01
 Maestro,RunMaestro/Maestro,desktop,3704,2027-01-01,AGPL-3.0,TypeScript,yes,,Agent Orchestration Command Center,discovery 2027-01-01
 jarvis-monarca,S1BARIT4/jarvis-monarca,desktop,0,2027-01-01,MIT,TypeScript,yes,,"Jarvis Monarca: tu propio Jarvis, asistente de voz con IA que ve tu pantalla, controla tu PC con Windows y te responde por Telegram. AI voice assistant with Telegram.",discovery 2027-01-01
@@ -1223,6 +1223,7 @@ vanna,vanna-ai/vanna,desktop,23761,2026-02-02,MIT,Python,no,,🤖 Chat with your
 balonote,vbrunotech/balonote,second-brain,1,2027-01-01,AGPL-3.0,Rust,yes,,"End-to-end encrypted notes app in Rust, with desktop, web, iOS and Android apps and a sync server you can host yourself.",discovery 2027-01-01
 open-rag-eval,vectara/open-rag-eval,harness,428,2026-10-08,Apache-2.0,Python,yes,,"RAG evaluation without the need for ""golden answers""",discovery 2027-01-01
 py-vectara-agentic,vectara/py-vectara-agentic,harness,114,2025-11-10,Apache-2.0,Python,no,,"A python library for creating AI assistants with Vectara, using Agentic RAG",discovery 2027-01-01
+JARVIS,Vine-77/JARVIS,computer-use,0,2027-01-01,CHECK,Python,yes,,"AI-powered computer-use agent that can see, understand, and control your computer to autonomously execute tasks through natural language instructions.",discovery 2027-01-01
 openvibe,vitalops/openvibe,harness,1455,2026-07-03,CHECK,Python,no,,Python Imeplementation of Opencode,discovery 2027-01-01
 clawmetry,vivekchand/clawmetry,desktop,447,2027-01-01,MIT,Python,yes,,"Observability and governance for digital agents and physical AI. Monitor Claude Code, Codex, Cursor and OpenClaw: sessions, tool calls, tokens and spend. Connect robot intent, telemetry and operator policies in scoped pilots for humanoids, robot dogs and drones.",discovery 2027-01-01
 OpenViking,volcengine/OpenViking,second-brain,44349,2027-01-01,"AGPL-3.0 (server and VikingBot), Apache-2.0 (CLI)",Python,yes,,"Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",discovery 2027-01-01

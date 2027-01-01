@@ -638,3 +638,15 @@ Checked all 20 unresolved census entries from **actionbook/actionbook** through 
 [Six reviews gained evidence](../decisions.md). Actionbook’s Dify workflow uses a cloud browser. Porch Light separates visitor previews from saved owner briefings. KAIRO, Godmode, AelionBot and Altair gained details on storage or sharing. No eligibility changes. Of 1,251 candidates, 1,248 have reviews, 760 qualify, 471 fail, 17 remain unsure after review and three remain unverified. No installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the four deferred discoveries from **dot-factory/dotfactory** and the 20 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-01 23:24 UTC · Browser control and activity refresh
+
+Retried the four queued IDs from **dot-factory/dotfactory** through **vine-77/jarvis**. Dotfactory returned 404. Its owner listed no public repositories and searches for the name and description found no confirmed successor. The three accessible repositories each had one branch and no tags or releases. Capy Brisa still contains a profile and images. SG AI Android still contains only an unopened ZIP. Retained the [three deferred discoveries](../blocked.md) with their original URLs.
+
+- [vine-77/jarvis](https://github.com/search?q=%22computer-use+agent%22+in%3Aname%2Cdescription+created%3A2027-01-01T00%3A00%3A00Z..2027-01-01T04%3A07%3A57Z&type=repositories) · discovered 2027-01-01 UTC. The [only tip](https://github.com/Vine-77/JARVIS/blob/4aa1c7f31bd349225d771fe1c9a462596b08e3b0/browser_test.py#L52-L73) dated 2027-01-01T13:44:52Z establishes browser control. Moved it to the census as [unverified](../decisions.md) because the README remains empty.
+
+Rechecked all 20 previously unresolved IDs from **actionbook/actionbook** through **yyhdbl/agentcrew** across 727 branch tips and 20 complete trees. All 17 reviewed README texts, default revisions and activity pins and timestamps matched. Three trees still lack READMEs. Six changed Halo tips retained the same license. The [LlamaAgents dependency update](https://github.com/run-llama/llama-agents/commit/c8f87f869fb204dbde5ae315f3dca16afa16abf0) changed only GitHub automation. Updated its latest commit and push days from December 30 to January 1, retaining the pinned review. Retried interrupted GitHub reads successfully.
+
+Totals are 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage change, installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and 21 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
