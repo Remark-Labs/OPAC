@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-01 UTC
 
-Of 1,104 candidates, **720 qualify, 352 fail, 30 remain unsure after review and two lack READMEs**. The discovery queue has **151 unjudged candidates**, including six awaiting upstream evidence. The 1,102 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 610 have a setup excerpt, 31 have removal steps, 103 document headless use, 10 require a screen and 607 are unknown. No installation was tested.
+Of 1,134 candidates, **726 qualify, 376 fail, 30 remain unsure after review and two lack READMEs**. The discovery queue has **121 unjudged candidates**, including six awaiting upstream evidence. The 1,132 reviews support 145 category corrections (118 qualifying) and no confirmed rebrands. Among qualifying agents, 616 have a setup excerpt, 31 have removal steps, 106 document headless use, 12 require a screen and 608 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -51,3 +51,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Discovery batch 7](jobs/verification.md) added 30 reviews through Letta. Eight qualify, 21 fail and AgentPilot remains unsure. All eight new qualifying agents have setup excerpts. Three document screen-free use and five have unknown graphical requirements. AITalk also documents removal.
 - 2027-01-01 UTC · [Discovery batch 8](jobs/verification.md) added 30 reviews through amux. Eleven qualify and 19 fail. Nine more qualifying agents have setup excerpts. Six document screen-free use, one requires a graphical session and four have unknown graphical requirements. Two older paths now resolve to Mindstorm.
 - 2027-01-01 UTC · [Discovery batch 9](jobs/verification.md) added 30 reviews through Orchestrator.inc. Ten qualify and 20 fail. All ten new qualifying agents have setup excerpts. Seven document screen-free operation, two require a graphical session and one has unknown graphical requirements. Four former paths now resolve to three current repositories.
+- 2027-01-01 UTC · [Discovery batch 10](jobs/verification.md) added 30 reviews through RocketRide. Six qualify and 24 fail. All six qualifying agents have setup excerpts. Three document screen-free operation, two require a graphical session and one has unknown graphical requirements. Three former repository paths were confirmed.
