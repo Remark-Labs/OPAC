@@ -628,3 +628,13 @@ Rechecked all 20 unresolved census IDs from **actionbook/actionbook** through **
 [Five reviews gained evidence](../decisions.md). Agentlas OS, PandaDive and EveClaw document how they handle prompts, history or memories. AgentPilot warns about rerunning code when reopening chats. LlamaAgents’ bundled finance example requires a Python event. No eligibility changes. Totals remain 1,251 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and three unverified. No installations, model calls or benchmark trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the four deferred IDs from **dot-factory/dotfactory** and 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-01 15:33 UTC · Browser workflows, session data and external services
+
+Retried the four queued IDs through **vine-77/jarvis**. **dot-factory/dotfactory** returned 404 and the owner listed no public repositories. Each accessible repository had one unchanged branch and no tags or releases. Capy Brisa still has only a profile and images, SG AI Android an unopened ZIP and JARVIS an empty README and main.py. Preserved the four discovery URLs and [retry conditions](../blocked.md).
+
+Checked all 20 unresolved census entries from **actionbook/actionbook** through **yyhdbl/agentcrew** across 723 branch tips and 20 complete trees. The 17 reviewed README texts, default revisions, activity commits and timestamps matched. The other three trees still lack READMEs. Halo’s [changed branch](https://github.com/openkursar/hello-halo/blob/d652983163054cbe2f89cb81edd88badc6b75f17/LICENSE#L25-L30) has the same license as the default revision. No other retrieval errors.
+
+[Six reviews gained evidence](../decisions.md). Actionbook’s Dify workflow uses a cloud browser. Porch Light separates visitor previews from saved owner briefings. KAIRO, Godmode, AelionBot and Altair gained details on storage or sharing. No eligibility changes. Of 1,251 candidates, 1,248 have reviews, 760 qualify, 471 fail, 17 remain unsure after review and three remain unverified. No installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the four deferred discoveries from **dot-factory/dotfactory** and the 20 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
