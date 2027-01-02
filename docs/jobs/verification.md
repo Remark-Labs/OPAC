@@ -650,3 +650,13 @@ Rechecked all 20 previously unresolved IDs from **actionbook/actionbook** throug
 Totals are 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage change, installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and 21 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-02 00:56 UTC · Access and retained data
+
+Retried all three queued IDs from **dot-factory/dotfactory** through **sgappverse/sg-ai-android**. Dotfactory returned 404. Its owner had no public repositories and a name and description search found no confirmed redirect. The other two repositories each had one branch and no releases or tags. All four Capy Brisa revisions describe a profile or contain the profile template. SG AI Android’s only commit contains a ZIP, which stayed unopened. The owner’s [app catalog](https://github.com/sgappverse/sgappverse.github.io/blob/34f6669e9e9f447cdc2428d2175ece8ccaf95415/apps.js#L8-L32) lists only Royal Chess. Retained the [three blockers](../blocked.md) and their original discovery URLs.
+
+Rechecked all 21 unresolved census IDs from **actionbook/actionbook** through **yyhdbl/agentcrew**. The inclusive cutoff was 2026-10-04. All 728 branch tips matched the previous snapshot, including the prior queue record for Vine-77/JARVIS. Inspected 21 complete trees. The 17 reviewed README texts, default revisions, activity pins and timestamps matched. Three trees still lack READMEs and Vine-77/JARVIS still has an empty one. No other upstream retrieval errors.
+
+[Six reviews gained evidence](../decisions.md) for Actionbook, Agentlas OS, PandaDive, E2B Cookbook, AgentPilot and Sugabots. All remain unsure. Totals are unchanged at 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
