@@ -182,6 +182,7 @@ Every row is unrun. Follow the agent link to the pinned README. A binding descri
 | [dulaldas/envoyclaw](https://github.com/DulalDas/envoyclaw/blob/31a0fbe2a1290bb8f42615bed2010a28e4e7faf8/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [dusk-futile/mubsir](https://github.com/dusk-futile/mubsir/blob/8bb4edf78382160d15fb80de4886ee6abf5e53d2/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [dzhng/duet-agent](https://github.com/dzhng/duet-agent/blob/05d00ff1326fc81feebc194e1ccc574ba9f15591/README.md) | unknown | — | Screen-free operation unconfirmed |
+| [e2b-dev/e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook/blob/e93fef8f033cccfbf1c38853650d0308b0bd8c71/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [e2b-dev/open-computer-use](https://github.com/e2b-dev/open-computer-use/blob/ee1025911c36e1f28bb3400c7d81170a8482f35d/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [e2b-dev/surf](https://github.com/e2b-dev/surf/blob/17f26de4aee7679d04febb91b69be11623211e6f/README.md) | unknown | — | Screen-free operation unconfirmed |
 | [eastreams/loong](https://github.com/eastreams/loong/blob/3ab7936638e4772c1db95ebee7f5f643852697c2/README.md) | unknown | — | Screen-free operation unconfirmed |
