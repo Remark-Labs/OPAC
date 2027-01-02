@@ -930,3 +930,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. Th
 [Updated three reviews](../decisions.md). Halo accepts tasks from Android and iOS. AelionBot queues messages on the phone. AgentPilot’s audio output leaves spoken task input unconfirmed. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three pending entries from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 14:33 UTC · Local web clients and HTTP task input
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. The owner had no public repositories or events. Six name matches and no “Define AI teammates” description matches yielded no confirmed redirect. Capy Brisa still publishes only a profile and four images. SG AI Android has a single commit with a ZIP and no README (404). Left the archive unopened. The owner’s [catalog](https://github.com/sgappverse/sgappverse.github.io/blob/34f6669e9e9f447cdc2428d2175ece8ccaf95415/apps.js#L8-L32) still lists only Royal Chess. Each accessible repository has one branch and no tags or releases. Preserved all [three pending IDs](../blocked.md) and their discovery URLs.
+
+Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. All 675 branch tips, 20 tree path lists, inspected README and license texts and 16 reviewed source and activity pairs matched the previous pass. All 16 meet the inclusive 2026-10-04 cutoff. Three READMEs remain absent and one empty. Agentlas Desktop and Terminal and all 12 LlamaAgents starters retained their source revisions. No other retrieval errors.
+
+[Updated three reviews](../decisions.md). Porch Light takes receipt and draft requests over HTTP. Dabot accepts tasks in a local browser. AgentCrew’s client relies on Electron. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three pending entries from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
