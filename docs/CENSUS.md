@@ -2,7 +2,7 @@
 
 ## Current snapshot · 2027-01-02 UTC
 
-Of 1,252 candidates, **760 qualify, 471 fail, 17 remain unsure after review and four are unverified**. Three READMEs are missing and one is empty. The discovery queue has **three unjudged candidates**, all awaiting upstream evidence. The 1,248 reviews support 146 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 650 have a setup excerpt, 33 have removal steps, 123 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
+Of 1,252 candidates, **761 qualify, 471 fail, 16 remain unsure after review and four are unverified**. Three READMEs are missing and one is empty. The discovery queue has **three unjudged candidates**, all awaiting upstream evidence. The 1,248 reviews support 147 category corrections (120 qualifying) and no confirmed rebrands. Among qualifying agents, 650 have a setup excerpt, 33 have removal steps, 123 document headless use, 12 require a screen and 626 are unknown. No installation was tested.
 
 ## Original README review
 
@@ -77,3 +77,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-02 UTC · [Rechecked three queued and 21 unresolved entries](jobs/verification.md). Confirmed AutoGPT as Godmode’s parent and clarified data access or permissions in five reviews. No changes to eligibility totals, qualifying coverage or the three pending discoveries.
 - 2027-01-02 UTC · [Rechecked three queued and 21 unresolved entries](jobs/verification.md). Clarified saved task sharing in PandaDive, recorded browser input in Dabot, persistent app connections in EveClaw and background model requests in AgentCrew. Eligibility totals, qualifying coverage and the queue are unchanged.
 - 2027-01-02 UTC · [Rechecked three queued and 21 unresolved entries](jobs/verification.md). Five reviews gained evidence about telemetry, file summaries, chat titles or sandbox access. No changes to eligibility, qualifying coverage or the three pending discoveries.
+- 2027-01-02 UTC · [Rechecked three queued and 21 unresolved entries](jobs/verification.md). E2B Cookbook qualifies through AI Analyst, adding one desktop correction and one qualifying agent with unknown screen requirements. Setup and removal counts are unchanged. Porch Light and EveClaw gained evidence on cross-session data. Three discoveries remain queued.
