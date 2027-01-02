@@ -690,3 +690,13 @@ Rechecked all 21 unresolved IDs from **actionbook/actionbook** through **yyhdbl/
 [Three reviews gained evidence](../decisions.md) for Porch Light, Godmode and Sugabots. All remain unsure. Totals remain 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage change, installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-02 02:33 UTC · Folder uploads, call transcripts and license notices
+
+Retried all three queued IDs from **dot-factory/dotfactory** through **sgappverse/sg-ai-android**. Dotfactory returned 404. The owner had no public repositories or events. Six name matches and no description matches for “Define AI teammates” yielded no confirmed redirect. Capy Brisa still has a profile and four images. SG AI Android still has only an unopened ZIP. Both retained one branch, no tags and no releases. The SG app catalog revision matched. Preserved all three [deferred records](../blocked.md) and discovery URLs.
+
+Rechecked all 21 unresolved IDs from **actionbook/actionbook** through **yyhdbl/agentcrew** against the inclusive 2026-10-04 cutoff. Checked 725 branch tips and 21 complete trees. Three Sugabots branches disappeared and [main advanced](https://github.com/nitrictech/sugabots/commit/83c48f52035728ced86eff81e8570a00bbbaea90) by three commits. Updated both review pins and the activity timestamp. The other 16 reviewed source and activity pairs matched. All 17 reviewed READMEs matched. Three remain absent and one empty. Agentlas Desktop and Terminal and all 12 external LlamaAgents starters retained their revisions. A search for licensing terms in 658 selected text files across seven repositories found no new application grant. No other retrieval errors.
+
+[Four reviews gained evidence](../decisions.md). Sugabots, Dabot, EveClaw and AgentCrew remain unsure. Totals remain 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage change, installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and 21 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
