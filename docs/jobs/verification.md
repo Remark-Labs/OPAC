@@ -720,3 +720,13 @@ Rechecked all 21 unresolved IDs from **actionbook/actionbook** through **yyhdbl/
 [Four reviews gained evidence](../decisions.md). Actionbook, AgentPilot, EveClaw and Halo remain unsure. Totals remain 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage changes, installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and the 21 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-02 04:03 UTC · Godmode ancestry, exports and permissions
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. Its owner showed no public repositories or events. Six name matches and zero description matches for “Define AI teammates” yielded no confirmed transfer. Capy Brisa retained its profile and four images. SG AI Android retained one unopened ZIP and the separate app catalog was unchanged. Each accessible repository had one unchanged branch and no tags or releases. Kept all three [pending IDs](../blocked.md) and their original discovery URLs.
+
+Rechecked all 21 unresolved IDs from **actionbook/actionbook** through **yyhdbl/agentcrew**. The 725 branch tips, 21 complete tree path lists, 17 reviewed READMEs and recorded source and activity pairs matched. All 17 activity dates meet the inclusive 2026-10-04 cutoff. Three READMEs remain missing and one empty. Agentlas Desktop and Terminal and the 12 external LlamaAgents starters retained their revisions. No other retrieval errors.
+
+[Five reviews changed](../decisions.md). Confirmed Godmode’s parent and search provider, documented KAIRO backups and AelionBot feedback, and clarified Dabai and Sugabots permissions. No rebrand or eligibility change. Totals remain 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage change, installation, model call or trial.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three pending IDs from **dot-factory/dotfactory** and the 21 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
