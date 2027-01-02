@@ -1070,3 +1070,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. Al
 [Updated three reviews](../decisions.md) on messaging permissions, shared sessions and temporary files. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
 
 **Both groups complete.** After protected merge and exact Production verification, retry changed evidence from **dot-factory/dotfactory** for the three queued IDs and **actionbook/actionbook** for the 20 unresolved IDs. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 21:33 UTC · Windows installer downloads, Linux build effects and local speech requirements
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. Its owner had no public repositories or events. Six repository name matches and two description searches yielded no confirmed move. Capy Brisa still had a profile and four images. SG AI Android had only a ZIP and no README (404). Left the archive unopened. Both accessible projects had one branch and no tags or releases. Retained the [three pending records](../blocked.md) with their original discovery URLs.
+
+Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. All 675 branch tips, 20 tree path lists, available README texts and checked license files matched the last pass. Verified 16 source and activity pairs against the inclusive 2026-10-04 cutoff, including AgentPilot’s 0.6.0 branch. Three READMEs remain missing and one empty. Agentlas Desktop and Terminal and all 12 LlamaAgents starters retained their revisions. No other retrieval errors.
+
+[Updated three reviews](../decisions.md) with installer and speech prerequisites. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs. The data check and 29 offline tests passed. The local setup badge check lacked built pages. The required site job runs it after building in CI.
+
+**Both groups complete.** After protected merge and exact Production verification, retry changed evidence from **dot-factory/dotfactory** for the three queued IDs and **actionbook/actionbook** for the 20 unresolved IDs. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
