@@ -880,3 +880,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. Al
 [Updated three reviews](../decisions.md) for PandaDive, AelionBot and Altair. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installs, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three queued IDs from **dot-factory/dotfactory** and 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 12:03 UTC · Chat permissions, reminders and mailbox access
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. Its owner showed no public repositories or events. Six name matches and no description matches for “Define AI teammates” established no redirect. Capy Brisa still has a profile and four images. SG AI Android still has only an unopened ZIP. Its owner’s [catalog](https://github.com/sgappverse/sgappverse.github.io/blob/34f6669e9e9f447cdc2428d2175ece8ccaf95415/apps.js#L8-L32) lists Royal Chess alone. Each accessible repository has one branch and no releases or tags. Preserved the [three deferred IDs](../blocked.md) and their discovery URLs.
+
+Rechecked all 20 unresolved entries from **actionbook/actionbook** through **yyhdbl/agentcrew**. All 675 branch tips, 20 tree path lists, checked README and license texts and 16 reviewed source and activity pairs matched the prior pass. All 16 meet the inclusive 2026-10-04 cutoff. Three READMEs remain absent and one empty. Agentlas Desktop, Terminal and the 12 LlamaAgents starters retained their revisions. No other retrieval errors.
+
+[Updated three reviews](../decisions.md) for AelionBot, EveClaw and Halo. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. No change to qualifying coverage. No installs, model calls or benchmark runs.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three queued IDs from **dot-factory/dotfactory** and 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
