@@ -710,3 +710,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** against the inc
 [Five reviews gained evidence](../decisions.md). PandaDive, E2B Cookbook, AelionBot, Dabai and AgentCrew remain unsure. Totals remain 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage change, installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-02 03:38 UTC · Browser defaults, assistant messages and remote access
+
+Retried all three queued IDs from **dot-factory/dotfactory** through **sgappverse/sg-ai-android**. Dotfactory returned 404. The owner had no public repositories or events. Six name matches and no description matches for “Define AI teammates” yielded no confirmed redirect. Capy Brisa still has only a profile and four images. SG AI Android still contains one unopened ZIP. Both have one unchanged branch, no tags and no releases. The SG app catalog revision matched. Preserved all three [pending records](../blocked.md) and their discovery URLs.
+
+Rechecked all 21 unresolved IDs from **actionbook/actionbook** through **yyhdbl/agentcrew** against the inclusive 2026-10-04 cutoff. All 725 branch tips, 21 complete tree path lists, 17 reviewed README texts and recorded source and activity pairs matched. Three READMEs remain absent and one empty. Agentlas Desktop and Terminal and all 12 external LlamaAgents starters retained their revisions. The bundled LlamaAgents [arithmetic tools](https://github.com/run-llama/llama-agents/blob/cd0e61755737746598a5cfd9a96e055e28a65ad2/examples/agent.ipynb#L282-L304) take a [question in Python](https://github.com/run-llama/llama-agents/blob/cd0e61755737746598a5cfd9a96e055e28a65ad2/examples/agent.ipynb#L345-L350). That example does not establish a task interface without programming. No other retrieval errors.
+
+[Four reviews gained evidence](../decisions.md). Actionbook, AgentPilot, EveClaw and Halo remain unsure. Totals remain 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage changes, installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and the 21 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
