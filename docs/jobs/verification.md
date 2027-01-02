@@ -1060,3 +1060,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. Al
 [Updated four reviews](../decisions.md) with evidence on model credentials, service defaults and tokenizer requirements. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
 
 **Both groups complete.** After protected merge and exact Production verification, retry changed evidence from **dot-factory/dotfactory** for the three queued IDs and **actionbook/actionbook** for the 20 unresolved IDs. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 21:04 UTC · WeCom group sessions, Telegram senders and quoted files
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. Its owner had no public repositories or events. Six name matches and searches for two distinctive description phrases yielded no confirmed move. Capy Brisa still contained only a profile and four images. SG AI Android had no README (404) and only a ZIP, left unopened. Both accessible projects had one branch and no tags or releases. Preserved all [three pending records](../blocked.md) and their discovery URLs.
+
+Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. All 675 branch tips, 20 tree path lists, available README texts and checked license files matched the previous pass. Confirmed all 16 source and activity pairs against the inclusive 2026-10-04 cutoff, including AgentPilot’s 0.6.0 activity branch. Three READMEs remain missing and one empty. Agentlas Desktop and Terminal and the 12 LlamaAgents starters retained their revisions. No other retrieval errors.
+
+[Updated three reviews](../decisions.md) on messaging permissions, shared sessions and temporary files. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
+
+**Both groups complete.** After protected merge and exact Production verification, retry changed evidence from **dot-factory/dotfactory** for the three queued IDs and **actionbook/actionbook** for the 20 unresolved IDs. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
