@@ -760,3 +760,13 @@ Rechecked all 21 unresolved IDs from **actionbook/actionbook** through **yyhdbl/
 [Three reviews changed](../decisions.md). The [original Cookbook discovery](https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md) qualifies through [AI Analyst](https://github.com/e2b-dev/ai-analyst/blob/815b0420621a7a0126c7281272df336ae0ac9df6/README.md#L8-L17). Its interactive workspace adds one desktop correction. Setup and screen-free evidence from unrelated examples was excluded. Porch Light and EveClaw gained evidence about shared data. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four remain unverified. No installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three queued IDs from **dot-factory/dotfactory** and 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 06:03 UTC · License history, saved keys, location and speech
+
+Retried all three queued IDs from **dot-factory/dotfactory** through **sgappverse/sg-ai-android**. Dotfactory returned 404. Its owner had no public repositories or events. Six name matches and no description matches for “Define AI teammates” yielded no confirmed redirect. Capy Brisa still has a profile and four images. SG AI Android still has only an unopened ZIP. Both have one unchanged branch and no releases or tags. The owner’s app catalog revision matched. Preserved the [three pending records](../blocked.md) and their discovery URLs.
+
+Rechecked all 20 unresolved entries from **actionbook/actionbook** through **yyhdbl/agentcrew**. All 675 branch tips, 20 complete tree path lists, reviewed README and license texts and 16 source and activity pairs matched. All 16 activity dates meet the inclusive 2026-10-04 cutoff. Three READMEs remain missing and one is empty. Agentlas Desktop and Terminal and all 12 external LlamaAgents starters retained their revisions. No other retrieval errors.
+
+[Four reviews gained evidence](../decisions.md) on license history and data sent to external services. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four remain unverified. No qualifying coverage changes, installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three queued IDs from **dot-factory/dotfactory** and 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
