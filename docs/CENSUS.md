@@ -1,6 +1,6 @@
 # OPAC census
 
-## Current snapshot · 2027-01-01 UTC
+## Current snapshot · 2027-01-02 UTC
 
 Of 1,252 candidates, **760 qualify, 471 fail, 17 remain unsure after review and four are unverified**. Three READMEs are missing and one is empty. The discovery queue has **three unjudged candidates**, all awaiting upstream evidence. The 1,248 reviews support 146 category corrections (119 qualifying) and no confirmed rebrands. Among qualifying agents, 650 have a setup excerpt, 33 have removal steps, 123 document headless use, 12 require a screen and 625 are unknown. No installation was tested.
 
@@ -67,3 +67,4 @@ This is a dated review of the original candidate set. It cannot establish how ma
 - 2027-01-01 UTC · [Rechecked four queued and 20 unresolved entries](jobs/verification.md). Five reviews gained evidence on memory, code execution or task input. All five remain unsure. Census totals, qualifying coverage and the four deferred discoveries are unchanged.
 - 2027-01-01 UTC · [Rechecked four queued and 20 unresolved entries](jobs/verification.md). Six reviews gained evidence on browser services, storage or data sharing. All six remain unsure. Census totals, qualifying coverage and the four deferred discoveries are unchanged.
 - 2027-01-01 UTC · [Rechecked four queued and 20 unresolved entries](jobs/verification.md). Vine-77/JARVIS entered the census as an unverified computer-use candidate, reducing the queue to three. LlamaAgents gained a newer commit and push date. Review totals and qualifying coverage are unchanged.
+- 2027-01-02 UTC · [Rechecked three queued and 21 unresolved entries](jobs/verification.md). Six reviews gained evidence about browser access, local storage, shared files or provider keys. No changes to eligibility, qualifying coverage or the queue.
