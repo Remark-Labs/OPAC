@@ -970,3 +970,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. Al
 [Updated two reviews](../decisions.md). Dabot accepts ACP and ASP requests. AelionBot uses different approval defaults on the command line and desktop. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three pending entries from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 16:33 UTC · Data retained after chat clearing and backup restoration
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. Its owner showed no public repositories or events. Six name matches and no description matches for “Define AI teammates” gave no confirmed redirect. Capy Brisa still has a profile and four images. SG AI Android’s only commit contains a ZIP, which stayed unopened. The README returned 404 and the [publisher’s catalog](https://github.com/sgappverse/sgappverse.github.io/blob/34f6669e9e9f447cdc2428d2175ece8ccaf95415/apps.js#L8-L32) lists only Royal Chess. Both accessible projects have one branch and no tags or releases. Kept the [three pending records](../blocked.md) with their original discovery URLs.
+
+Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. All 675 branch tips, 20 tree path lists, inspected README and license texts and 16 reviewed source and activity pairs matched the last pass. All 16 meet the inclusive 2026-10-04 cutoff. Three READMEs are missing and one is empty. Agentlas Desktop and Terminal and the 12 LlamaAgents starters retained their revisions. No other retrieval errors.
+
+[Updated three reviews](../decisions.md). KAIRO can send workspace details after chat clearing. AelionBot and AgentCrew keep local copies of data replaced during a restore. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three pending entries from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
