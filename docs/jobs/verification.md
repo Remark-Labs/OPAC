@@ -1010,3 +1010,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. Al
 [Updated three reviews](../decisions.md) on folder monitoring, webhook run history and scheduled work. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three pending entries from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 18:33 UTC · File access before and after sending a message
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. Its owner had no public repositories or events. Six name matches and no description matches for “Define AI teammates” or “share local memory across sessions” gave no confirmed redirect. Capy Brisa still has a profile and four images. SG AI Android’s README returned 404 and the only file was a ZIP, left unopened. Both accessible entries had one branch and no tags or releases. Preserved all [three pending records](../blocked.md) with their discovery URLs.
+
+Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. All 675 branch tips, 20 tree path lists and inspected README and license texts matched the previous pass. All 16 review source and activity pairs matched, with activity on or after the inclusive 2026-10-04 cutoff. Three READMEs are missing and one is empty. Agentlas Desktop and Terminal and all 12 LlamaAgents starters retained their revisions. No other retrieval errors.
+
+[Updated four reviews](../decisions.md) on draft attachments, shared downloads and folder permissions. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. The builder caught an outdated evidence label for EveClaw. Updated the label while retaining its README line 26 citation and reran validation. No installations, model calls or benchmark runs.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three pending entries from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
