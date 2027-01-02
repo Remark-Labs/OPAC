@@ -910,3 +910,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. Al
 [Updated three reviews](../decisions.md) covering Altair’s outgoing WhatsApp access and web token storage, EveClaw’s incoming events and Actionbook’s research plugin. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three pending records from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 13:33 UTC · Webhooks and internal events
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. The owner had no public repositories or events. Six name matches and no “Define AI teammates” description matches gave no redirect evidence. Capy Brisa still has a profile and four images. SG AI Android has one commit with an unopened ZIP and no README (404). Its owner’s [catalog](https://github.com/sgappverse/sgappverse.github.io/blob/34f6669e9e9f447cdc2428d2175ece8ccaf95415/apps.js#L8-L32) lists Royal Chess alone. Both accessible repositories have one branch and no tags or releases. Retained the [three pending IDs](../blocked.md) and discovery URLs.
+
+Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. All 675 branch tips, 20 tree path lists, checked README and license texts and 16 reviewed source and activity pairs matched the previous pass. All 16 meet the inclusive 2026-10-04 cutoff. Three READMEs remain absent and one empty. Agentlas Desktop, Terminal and the 12 LlamaAgents starters retained their revisions. No other retrieval errors.
+
+[Updated four reviews](../decisions.md). Two accept webhook input. Dabot passes selected task and CRM fields to bots. Dabai reserves a directory for a future mobile client. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three pending IDs from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
