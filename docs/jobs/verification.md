@@ -990,3 +990,13 @@ Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. Al
 [Updated three reviews](../decisions.md) on client revocation, account removal and shared remote access. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three pending entries from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 17:33 UTC · Saved model keys after settings changes
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android** in ID order. Dotfactory returned 404. The owner had no public repositories or events. Six name matches and zero description matches for “Define AI teammates” gave no confirmed redirect. Capy Brisa still has only a profile and four images. SG AI Android’s README returned 404 and the only file is an unopened ZIP. Both accessible repositories have one branch and no tags or releases. Preserved all [three pending records](../blocked.md) and discovery URLs.
+
+Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** in ID order. All 675 branch tips, 20 tree path lists and inspected README and license texts matched the previous pass. All 16 source and activity pairs matched the reviews and met the inclusive 2026-10-04 activity cutoff. Three READMEs are missing and one is empty. Agentlas Desktop and Terminal and all 12 LlamaAgents starters retained their revisions. No other upstream retrieval errors.
+
+[Updated three reviews](../decisions.md) on model key retention and connection checks. Of 1,252 candidates, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. Qualifying coverage is unchanged. No installations, model calls or benchmark runs.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three pending entries from **dot-factory/dotfactory** and the 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
