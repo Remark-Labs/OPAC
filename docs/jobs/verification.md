@@ -810,3 +810,13 @@ Rechecked all 20 unresolved entries from **actionbook/actionbook** through **yyh
 [Three reviews gained evidence](../decisions.md) on task changes, notifications, saved replies and file transfers. Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. No qualifying coverage changes, installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three queued IDs from **dot-factory/dotfactory** and 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
+
+## 2027-01-02 08:33 UTC · LlamaAgents alias, notebook inputs and package grants
+
+Retried all three queued IDs from **dot-factory/dotfactory** through **sgappverse/sg-ai-android**. Dotfactory returned 404. Its owner had no public repositories or events. Six name matches and no description matches for “Define AI teammates” yielded no confirmed redirect. Capy Brisa still has a profile and four images. SG AI Android contains only an unopened ZIP and its owner’s app catalog revision matched. Both accessible repositories have one unchanged branch and no releases or tags. Preserved the [three pending records](../blocked.md) and original discovery URLs.
+
+Rechecked all 20 unresolved entries from **actionbook/actionbook** through **yyhdbl/agentcrew**. All 675 branch tips, 20 complete tree path lists, previously reviewed README and license texts and 16 source and activity pairs matched. All 16 meet the inclusive 2026-10-04 cutoff. Three READMEs remain absent and one is empty. Agentlas Desktop and Terminal and the 12 external LlamaAgents starters retained their revisions. The LlamaAgents contributor link returned 404. No other retrieval errors.
+
+[Confirmed one additional alias and clarified two reviews](../decisions.md). Of 1,252 candidates, 1,248 have reviews, 761 qualify, 471 fail, 16 remain unsure after review and four are unverified. No qualifying coverage changes, installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three queued IDs from **dot-factory/dotfactory** and 20 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery only when the queue is empty, from 2027-01-01T04:07:57Z inclusive.
