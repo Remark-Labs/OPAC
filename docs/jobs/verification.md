@@ -700,3 +700,13 @@ Rechecked all 21 unresolved IDs from **actionbook/actionbook** through **yyhdbl/
 [Four reviews gained evidence](../decisions.md). Sugabots, Dabot, EveClaw and AgentCrew remain unsure. Totals remain 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage change, installations, model calls or trials.
 
 **Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and 21 unresolved entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
+
+## 2027-01-02 03:03 UTC · Saved permissions, dictation and browser tasks
+
+Retried **dot-factory/dotfactory** through **sgappverse/sg-ai-android**. Dotfactory returned 404. Its owner had no public repositories or events. Six name matches and zero description matches for “Define AI teammates” yielded no confirmed redirect. Capy Brisa retained its profile and four images. SG AI Android retained only an unopened ZIP. Both had one unchanged branch, no tags and no releases. The SG catalog revision matched. Kept all three [pending records](../blocked.md) and discovery URLs.
+
+Rechecked **actionbook/actionbook** through **yyhdbl/agentcrew** against the inclusive 2026-10-04 cutoff. All 725 branch tips, 21 complete tree path lists, 17 reviewed README texts and recorded source and activity pairs matched. Three READMEs remain absent and one empty. Agentlas Desktop and Terminal and all 12 external LlamaAgents starters retained their revisions. Screened 94 source and README files under 28 E2B packages declaring MIT or ISC for command-line and interactive task input. The Pi extension still targets code changes. No new qualifying task was established. No other retrieval errors.
+
+[Five reviews gained evidence](../decisions.md). PandaDive, E2B Cookbook, AelionBot, Dabai and AgentCrew remain unsure. Totals remain 1,252 candidates, 1,248 reviews, 760 qualifying, 471 failing, 17 reviewed unsure and four unverified. No qualifying coverage change, installations, model calls or trials.
+
+**Both groups complete.** After protected merge and exact Production verification, retry the three deferred discoveries from **dot-factory/dotfactory** and 21 unresolved census entries from **actionbook/actionbook** on changed evidence. Resume discovery when the queue is empty, inclusively from 2027-01-01T04:07:57Z.
